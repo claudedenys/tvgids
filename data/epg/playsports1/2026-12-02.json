@@ -58,11 +58,35 @@
     }
   },
   {
-    "id": "playsports1:1796191200000:1prlzbg",
+    "id": "playsports1:1796191200000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1796191200000,
+    "end": 1796192400000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:c4c6fdecccb92477e2205840d8d8577dc140ddab",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1796192400000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796191200000,
-    "end": 1796196240000,
+    "start": 1796192400000,
+    "end": 1796198700000,
     "description": "Vanuit The City Ground in Nottingham, England.",
     "category": [
       "Sport",
@@ -88,11 +112,11 @@
     }
   },
   {
-    "id": "playsports1:1796196240000:1prlzbg",
+    "id": "playsports1:1796198700000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796196240000,
-    "end": 1796203500000,
+    "start": 1796198700000,
+    "end": 1796204700000,
     "description": "Vanuit het Portman Road Stadium in Ipswich, Engeland.",
     "category": [
       "Sport",
@@ -118,10 +142,10 @@
     }
   },
   {
-    "id": "playsports1:1796203500000:1prlzbg",
+    "id": "playsports1:1796204700000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796203500000,
+    "start": 1796204700000,
     "end": 1796210700000,
     "description": "Vanuit Old Trafford in Manchester, Engeland.",
     "category": [

@@ -468,7 +468,7 @@
     "competition": null,
     "sport": "Wielrennen",
     "start": 1796144400000,
-    "end": 1796148900000,
+    "end": 1796149320000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -483,15 +483,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796148900000:ogmgyh",
+    "id": "sport:playsports4:1796149320000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796148900000,
-    "end": 1796154300000,
+    "start": 1796149320000,
+    "end": 1796154720000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -506,15 +506,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796162940000:3y5tln",
+    "id": "sport:playsports4:1796163360000:3y5tln",
     "externalId": null,
     "title": "GP van Portugal: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796162940000,
-    "end": 1796168700000,
+    "start": 1796163360000,
+    "end": 1796169120000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Portugal, gereden in Portimão, Portugal.",
     "source": "epg",
@@ -882,9 +882,32 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796105700000,
-    "end": 1796112000000,
+    "end": 1796111940000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796111940000:borussia monchengladbach - borussia dortmund",
+    "externalId": null,
+    "title": "Borussia Mönchengladbach - Borussia Dortmund",
+    "home": "Borussia Mönchengladbach",
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1796111940000,
+    "end": 1796112000000,
+    "status": "aankomend",
+    "description": "Vanuit het Borussia-Park in Mönchengladbach, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -928,6 +951,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796118000000,
+    "end": 1796118060000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796118060000:fc schalke 04 - vfb stuttgart",
+    "externalId": null,
+    "title": "FC Schalke 04 - VfB Stuttgart",
+    "home": "FC Schalke 04",
+    "away": "VfB Stuttgart",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1796118060000,
     "end": 1796124000000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
@@ -951,6 +997,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796124000000,
+    "end": 1796124180000,
+    "status": "aankomend",
+    "description": "Vanuit Stamford Bridge in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796124180000:chelsea - leeds united",
+    "externalId": null,
+    "title": "Chelsea - Leeds United",
+    "home": "Chelsea",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796124180000,
     "end": 1796130600000,
     "status": "aankomend",
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
@@ -974,9 +1043,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796130600000,
-    "end": 1796137200000,
+    "end": 1796137080000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796137080000:werder bremen - hsv",
+    "externalId": null,
+    "title": "Werder Bremen - HSV",
+    "home": "Werder Bremen",
+    "away": "HSV",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1796137080000,
+    "end": 1796137200000,
+    "status": "aankomend",
+    "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -997,9 +1089,32 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796137200000,
-    "end": 1796143800000,
+    "end": 1796143740000,
     "status": "aankomend",
     "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796143740000:manchester city - fulham",
+    "externalId": null,
+    "title": "Manchester City - Fulham",
+    "home": "Manchester City",
+    "away": "Fulham",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796143740000,
+    "end": 1796143800000,
+    "status": "aankomend",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1334,15 +1449,15 @@
     ]
   },
   {
-    "id": "sport:match:1796154300000:limburg united - aalst",
+    "id": "sport:match:1796154720000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1796154300000,
-    "end": 1796162940000,
+    "start": 1796154720000,
+    "end": 1796163360000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
