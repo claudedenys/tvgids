@@ -410,7 +410,7 @@
     "title": "NOS Journaal",
     "start": 1796040000000,
     "end": 1796041200000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Hoger beroep Quincy Promes * Rechts wint Spaanse verkiezingen * Brand...",
     "category": [
       "Actueel"
     ],
@@ -424,7 +424,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -558,7 +559,7 @@
     "end": 1796052600000,
     "description": "Wat eet ik vanavond?",
     "category": [],
-    "image": "https://tvgidsassets.nl/v392/upload/k/carrousel/kook-mee-met-max-797936132.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -771,7 +772,7 @@
     "title": "Opsporing verzocht",
     "start": 1796069700000,
     "end": 1796072400000,
-    "description": "Opsporingsprogramma in samenwerking met politie en justitie.",
+    "description": "Met in deze uitzending: * De live-uitzending draait grotendeels om Antoinette Bont, die in 1995 op 24-jarige...",
     "category": [],
     "image": "https://tvgidsassets.nl/v392/upload/o/carrousel/opsporing-verzocht-in-1-minuut-794437232.jpg",
     "icon": null,
@@ -790,7 +791,7 @@
     "title": "Nieuwsuur",
     "start": 1796072400000,
     "end": 1796075100000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Afrika's rijkste man wil verder groeien De Nigeriaanse zakenman Aliko Dangote is de...",
     "category": [
       "Actueel"
     ],
@@ -804,7 +805,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },

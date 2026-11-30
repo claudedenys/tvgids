@@ -64,7 +64,7 @@
     "channel": "playsports4",
     "title": "Play Sports",
     "start": 1796182440000,
-    "end": 1796193600000,
+    "end": 1796193000000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "playsports4:1796193600000:3y5tln",
+    "id": "playsports4:1796193000000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1796193600000,
-    "end": 1796197440000,
+    "start": 1796193000000,
+    "end": 1796197560000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
       "Sport",
@@ -118,11 +118,11 @@
     }
   },
   {
-    "id": "playsports4:1796197440000:arbc9d",
+    "id": "playsports4:1796197560000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1796197440000,
-    "end": 1796206620000,
+    "start": 1796197560000,
+    "end": 1796204280000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
@@ -145,6 +145,30 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F691060~~2FSH063235100000"
+    }
+  },
+  {
+    "id": "playsports4:1796204280000:48zb9",
+    "channel": "playsports4",
+    "title": "Geen uitzending",
+    "start": 1796204280000,
+    "end": 1796206620000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:00a856363384ccb9a8d6c45f54086d33b0332583",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

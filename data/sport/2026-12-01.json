@@ -31,9 +31,55 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796150100000,
-    "end": 1796153400000,
+    "end": 1796150160000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1796150160000:amnfa6",
+    "externalId": null,
+    "title": "Aflevering 88",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796150160000,
+    "end": 1796153280000,
+    "status": "aankomend",
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1796153280000:qjkkk5",
+    "externalId": null,
+    "title": "Keep it in the Family",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796153280000,
+    "end": 1796153400000,
+    "status": "aankomend",
+    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -55,6 +101,29 @@
     "sport": "Voetbal",
     "start": 1796153400000,
     "end": 1796154900000,
+    "status": "aankomend",
+    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1796163240000:qjkkk5",
+    "externalId": null,
+    "title": "Keep it in the Family",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796163240000,
+    "end": 1796163300000,
     "status": "aankomend",
     "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "source": "epg",
@@ -284,7 +353,7 @@
     "competition": "Formule 1",
     "sport": "Motorsport",
     "start": 1796153100000,
-    "end": 1796156700000,
+    "end": 1796156760000,
     "status": "aankomend",
     "description": "In de Formule 1-podcast The Paddock fileren Dennis Xhaët en Sam Dejonghe het hele raceweekend. Dat doen ze telkens samen met een extra kenner, specialist of liefhebber van de autosport.",
     "source": "epg",
@@ -299,15 +368,15 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796156700000:arbc9d",
+    "id": "sport:playsports3:1796156760000:arbc9d",
     "externalId": null,
     "title": "GP van Qatar: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796156700000,
-    "end": 1796157540000,
+    "start": 1796156760000,
+    "end": 1796157480000,
     "status": "aankomend",
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "source": "epg",
@@ -928,32 +997,9 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796112000000,
-    "end": 1796118000000,
-    "status": "aankomend",
-    "description": "Vanuit het Borussia-Park in Mönchengladbach, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1796118000000:fc schalke 04 - vfb stuttgart",
-    "externalId": null,
-    "title": "FC Schalke 04 - VfB Stuttgart",
-    "home": "FC Schalke 04",
-    "away": "VfB Stuttgart",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1796118000000,
     "end": 1796118060000,
     "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "description": "Vanuit het Borussia-Park in Mönchengladbach, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -974,32 +1020,9 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796118060000,
-    "end": 1796124000000,
-    "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1796124000000:chelsea - leeds united",
-    "externalId": null,
-    "title": "Chelsea - Leeds United",
-    "home": "Chelsea",
-    "away": "Leeds United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1796124000000,
     "end": 1796124180000,
     "status": "aankomend",
-    "description": "Vanuit Stamford Bridge in Londen, Engeland.",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1043,6 +1066,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796130600000,
+    "end": 1796130660000,
+    "status": "aankomend",
+    "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796130660000:newcastle united - arsenal",
+    "externalId": null,
+    "title": "Newcastle United - Arsenal",
+    "home": "Newcastle United",
+    "away": "Arsenal",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796130660000,
     "end": 1796137080000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
@@ -1066,7 +1112,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796137080000,
-    "end": 1796137200000,
+    "end": 1796137140000,
     "status": "aankomend",
     "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
     "source": "epg",
@@ -1081,14 +1127,14 @@
     ]
   },
   {
-    "id": "sport:match:1796137200000:werder bremen - hsv",
+    "id": "sport:match:1796137140000:werder bremen - hsv",
     "externalId": null,
     "title": "Werder Bremen - HSV",
     "home": "Werder Bremen",
     "away": "HSV",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1796137200000,
+    "start": 1796137140000,
     "end": 1796143740000,
     "status": "aankomend",
     "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
@@ -1112,7 +1158,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796143740000,
-    "end": 1796143800000,
+    "end": 1796143860000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
@@ -1127,14 +1173,14 @@
     ]
   },
   {
-    "id": "sport:match:1796143800000:manchester city - fulham",
+    "id": "sport:match:1796143860000:manchester city - fulham",
     "externalId": null,
     "title": "Manchester City - Fulham",
     "home": "Manchester City",
     "away": "Fulham",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796143800000,
+    "start": 1796143860000,
     "end": 1796150100000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
@@ -1181,7 +1227,7 @@
     "competition": null,
     "sport": "Voetbal",
     "start": 1796162100000,
-    "end": 1796163300000,
+    "end": 1796163240000,
     "status": "aankomend",
     "description": "Man. City nam na tien uiterst succesvolle jaren afscheid van Pep Guardiola, die de Cityzens een decennium lang naar zijn hand zette. Hoe pakt zijn opvolger, Enzo Maresca, het aan?",
     "source": "epg",
@@ -1403,14 +1449,14 @@
     ]
   },
   {
-    "id": "sport:match:1796157540000:kaa gent - rode ster belgrado",
+    "id": "sport:match:1796157480000:kaa gent - rode ster belgrado",
     "externalId": null,
     "title": "KAA Gent - Rode Ster Belgrado",
     "home": "KAA Gent",
     "away": "Rode Ster Belgrado",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1796157540000,
+    "start": 1796157480000,
     "end": 1796163840000,
     "status": "aankomend",
     "description": "Vanuit de Planet Group arena in Gent, België.",
@@ -1434,7 +1480,7 @@
     "competition": "Eredivisie",
     "sport": "Voetbal",
     "start": 1796163840000,
-    "end": 1796170140000,
+    "end": 1796170200000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Feyenoord - Excelsior uit de 13e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",

@@ -417,7 +417,7 @@
     "title": "Goedemorgen Nederland",
     "start": 1796022600000,
     "end": 1796023800000,
-    "description": "Ochtendshow. Actualiteit met een focus op politiek, economie, veiligheid en de Nederlandse identiteit.",
+    "description": "<span class=\"label label--updated\">Update</span> Te gast zijn journalist Tom Staal als ochtendmens, misdaadjournalist Mick van Wely, schrijver Elle van Rijn over de...",
     "category": [
       "Actueel"
     ],
@@ -431,7 +431,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -465,7 +466,7 @@
     "title": "Goedemorgen Nederland",
     "start": 1796024400000,
     "end": 1796025600000,
-    "description": "Ochtendshow. Actualiteit met een focus op politiek, economie, veiligheid en de Nederlandse identiteit.",
+    "description": "<span class=\"label label--updated\">Update</span> Te gast zijn journalist Tom Staal als ochtendmens, misdaadjournalist Mick van Wely, schrijver Elle van Rijn over de...",
     "category": [
       "Actueel"
     ],
@@ -479,7 +480,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -513,7 +515,7 @@
     "title": "Goedemorgen Nederland",
     "start": 1796026200000,
     "end": 1796027400000,
-    "description": "Ochtendshow. Actualiteit met een focus op politiek, economie, veiligheid en de Nederlandse identiteit.",
+    "description": "<span class=\"label label--updated\">Update</span> Te gast zijn journalist Tom Staal als ochtendmens, misdaadjournalist Mick van Wely, schrijver Elle van Rijn over de...",
     "category": [
       "Actueel"
     ],
@@ -527,7 +529,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -818,8 +821,8 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1796040000000,
-    "end": 1796041500000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "end": 1796041200000,
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Hoger beroep Quincy Promes * Rechts wint Spaanse verkiezingen * Brand...",
     "category": [
       "Actueel"
     ],
@@ -833,15 +836,16 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
   {
-    "id": "npo1:1796041500000:fmxwos",
+    "id": "npo1:1796041200000:fmxwos",
     "channel": "npo1",
     "title": "Kook mee met MAX",
-    "start": 1796041500000,
+    "start": 1796041200000,
     "end": 1796042100000,
     "description": "Wat eet ik vanavond?",
     "category": [],
@@ -865,7 +869,7 @@
     "title": "NOS Journaal",
     "start": 1796042100000,
     "end": 1796043600000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "Met in deze uitzending: * Hoger beroep Quincy Promes * Rechts wint Spaanse verkiezingen * Brand...",
     "category": [
       "Actueel"
     ],
@@ -1038,9 +1042,9 @@
     "title": "Pauw, De Wit & Moggré",
     "start": 1796049300000,
     "end": 1796052600000,
-    "description": "Met in deze uitzending: * Het Openbaar Ministerie eiste afgelopen dinsdag levenslang, 30 jaar en 28 jaar cel tegen...",
+    "description": "Met in deze uitzending: * Het was een spannende week voor VVD-leider Dilan Yesilgöz.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v392/upload/p/carrousel/pauw-de-wit-797935742.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1102,7 +1106,7 @@
     "channel": "npo1",
     "title": "Tijd voor MAX",
     "start": 1796055000000,
-    "end": 1796057760000,
+    "end": 1796057700000,
     "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
     "category": [],
     "image": "https://tvgidsassets.nl/v392/upload/t/carrousel/tijd-voor-max-798206042.jpg",
@@ -1117,10 +1121,10 @@
     }
   },
   {
-    "id": "npo1:1796057760000:12b58co",
+    "id": "npo1:1796057700000:12b58co",
     "channel": "npo1",
     "title": "Politieke partijen",
-    "start": 1796057760000,
+    "start": 1796057700000,
     "end": 1796057820000,
     "description": "Zendtijd voor politieke partijen in Nederland.",
     "category": [],
@@ -1190,7 +1194,7 @@
     "title": "Sportjournaal",
     "start": 1796058900000,
     "end": 1796059800000,
-    "description": "Aandacht voor het laatste sportnieuws.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Voetbal: play-offs WK-kwalificatie: vooraf Slovenie?..",
     "category": [
       "Sport"
     ],
@@ -1204,7 +1208,8 @@
     "meta": {
       "labels": [
         "program",
-        "sport"
+        "sport",
+        "updated"
       ]
     }
   },
@@ -1214,7 +1219,7 @@
     "title": "EenVandaag",
     "start": 1796059800000,
     "end": 1796061900000,
-    "description": "Nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Illegale vuurwerkopslag * Waarom mist zo moeilijk te voorspellen is.....",
     "category": [
       "Actueel"
     ],
@@ -1228,7 +1233,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -1256,7 +1262,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1796065200000,
-    "end": 1796066820000,
+    "end": 1796066880000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -1277,10 +1283,10 @@
     }
   },
   {
-    "id": "npo1:1796066820000:ykugmw",
+    "id": "npo1:1796066880000:ykugmw",
     "channel": "npo1",
     "title": "Weer",
-    "start": 1796066820000,
+    "start": 1796066880000,
     "end": 1796067600000,
     "description": "Een uitgebreide vooruitblik naar het weer van de komende dagen en ruimte voor verdieping van weergebeurtenissen.",
     "category": [
@@ -1369,8 +1375,8 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1796078100000,
-    "end": 1796079180000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "end": 1796079240000,
+    "description": "<span class=\"label label--updated\">Update</span> Met sport: * Basketbal: WK-kwalificatie: Kroatie?..",
     "category": [
       "Actueel"
     ],
@@ -1384,15 +1390,16 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
   {
-    "id": "npo1:1796079180000:cv01lx",
+    "id": "npo1:1796079240000:cv01lx",
     "channel": "npo1",
     "title": "Opsporing verzocht in 1 minuut",
-    "start": 1796079180000,
+    "start": 1796079240000,
     "end": 1796079600000,
     "description": "Opsporingsprogramma in samenwerking met politie en justitie.",
     "category": [],

@@ -34,7 +34,7 @@
     "channel": "playsports4",
     "title": "MotoGP",
     "start": 1796258280000,
-    "end": 1796262240000,
+    "end": 1796263200000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
       "Sport",
@@ -57,30 +57,6 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F77c7529d-5bab-4dd1-a351-4ea158d1d4c9"
-    }
-  },
-  {
-    "id": "playsports4:1796262240000:48zb9",
-    "channel": "playsports4",
-    "title": "Geen uitzending",
-    "start": 1796262240000,
-    "end": 1796263200000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:c25697f60f8f1e92bfb49aba41bc548f2634af3e",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
     }
   },
   {
@@ -176,7 +152,7 @@
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
     "start": 1796290440000,
-    "end": 1796299500000,
+    "end": 1796297160000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
@@ -199,6 +175,30 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F691060~~2FSH063235100000"
+    }
+  },
+  {
+    "id": "playsports4:1796297160000:48zb9",
+    "channel": "playsports4",
+    "title": "Geen uitzending",
+    "start": 1796297160000,
+    "end": 1796299500000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:b5c20784f6d0356b2dbd32c0a2fded4b5464cf75",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
@@ -326,7 +326,7 @@
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
     "start": 1796332380000,
-    "end": 1796341440000,
+    "end": 1796339100000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
