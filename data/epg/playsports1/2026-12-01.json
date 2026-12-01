@@ -62,7 +62,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1796105700000,
-    "end": 1796111940000,
+    "end": 1796112000000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
@@ -78,36 +78,6 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33617594~~2FEP033948601913,imi:9e271f22cf174548fbfa0a69babbc31d9b3cc5d7",
       "episodeName": "Bayern München - 1. FC Köln",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
-    }
-  },
-  {
-    "id": "playsports1:1796111940000:11wg5yb",
-    "channel": "playsports1",
-    "title": "Bundesliga",
-    "start": 1796111940000,
-    "end": 1796112000000,
-    "description": "Vanuit het Borussia-Park in Mönchengladbach, Duitsland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617543~~2FEP033948601911%2Cimi%3Aceb14b62595742983ba064ab8d62cb9ca82411dc/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026112111,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617543~~2FEP033948601911,imi:ceb14b62595742983ba064ab8d62cb9ca82411dc",
-      "episodeName": "Borussia Mönchengladbach - Borussia Dortmund",
       "genres": [
         "Sport",
         "Voetbal"
@@ -212,7 +182,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796130600000,
-    "end": 1796130660000,
+    "end": 1796137140000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -238,71 +208,11 @@
     }
   },
   {
-    "id": "playsports1:1796130660000:1prlzbg",
-    "channel": "playsports1",
-    "title": "Premier League",
-    "start": 1796130660000,
-    "end": 1796137080000,
-    "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584546~~2FEP033946612534%2Cimi%3A349afb934071507b76462c189c73375b6288c294/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026112134,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584546~~2FEP033946612534,imi:349afb934071507b76462c189c73375b6288c294",
-      "episodeName": "Newcastle United - Arsenal",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports1:1796137080000:11wg5yb",
-    "channel": "playsports1",
-    "title": "Bundesliga",
-    "start": 1796137080000,
-    "end": 1796137140000,
-    "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617266~~2FEP033948601907%2Cimi%3Af4e0563a64d64bf680c6917c894a9dc2e35dd9ff/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026112207,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617266~~2FEP033948601907,imi:f4e0563a64d64bf680c6917c894a9dc2e35dd9ff",
-      "episodeName": "Werder Bremen - HSV",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
-    }
-  },
-  {
     "id": "playsports1:1796137140000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1796137140000,
-    "end": 1796143740000,
+    "end": 1796143860000,
     "description": "Vanuit het Weserstadion in Bremen, Duitsland.",
     "category": [
       "Sport",
@@ -328,41 +238,11 @@
     }
   },
   {
-    "id": "playsports1:1796143740000:1prlzbg",
-    "channel": "playsports1",
-    "title": "Premier League",
-    "start": 1796143740000,
-    "end": 1796143860000,
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584512~~2FEP033946612531%2Cimi%3A7db91e05bab150a66bb9cdde57ffa0da9ebef90c/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026112131,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584512~~2FEP033946612531,imi:7db91e05bab150a66bb9cdde57ffa0da9ebef90c",
-      "episodeName": "Manchester City - Fulham",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
     "id": "playsports1:1796143860000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796143860000,
-    "end": 1796150100000,
+    "end": 1796150160000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -385,36 +265,6 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports1:1796150100000:amnfa6",
-    "channel": "playsports1",
-    "title": "Premier League Review",
-    "start": 1796150100000,
-    "end": 1796150160000,
-    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073%2Cimi%3Aa3985369b54f6188e3f859d830b5eb7999ba79f5/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 102026,
-    "episode": 88,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073,imi:a3985369b54f6188e3f859d830b5eb7999ba79f5",
-      "episodeName": "Aflevering 88",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
     }
   },
   {
@@ -452,7 +302,7 @@
     "channel": "playsports1",
     "title": "Premier League Stories",
     "start": 1796153280000,
-    "end": 1796153400000,
+    "end": 1796154900000,
     "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "category": [
       "Docu",
@@ -467,36 +317,6 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208,imi:d436b3af4c697f6baf402e8e8da049a42cadfb77",
-      "episodeName": "Keep it in the Family",
-      "genres": [
-        "Docu",
-        "Voetbal"
-      ],
-      "productionDate": "2025",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F2085cf52-5d6d-425e-a6a6-c47bbaeaf340"
-    }
-  },
-  {
-    "id": "playsports1:1796153400000:qjkkk5",
-    "channel": "playsports1",
-    "title": "Premier League Stories",
-    "start": 1796153400000,
-    "end": 1796154900000,
-    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
-    "category": [
-      "Docu",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208%2Cimi%3A8a3bcb870b25bd7eb56db39f14581031a78e84f6/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 5,
-    "episode": 8,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208,imi:8a3bcb870b25bd7eb56db39f14581031a78e84f6",
       "episodeName": "Keep it in the Family",
       "genres": [
         "Docu",
@@ -572,7 +392,7 @@
     "channel": "playsports1",
     "title": "Premier League Stories",
     "start": 1796163240000,
-    "end": 1796163300000,
+    "end": 1796164800000,
     "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "category": [
       "Docu",
@@ -587,36 +407,6 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208,imi:7d8df477715eff9ad83c51b62ff90e4b1ac48f77",
-      "episodeName": "Keep it in the Family",
-      "genres": [
-        "Docu",
-        "Voetbal"
-      ],
-      "productionDate": "2025",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F2085cf52-5d6d-425e-a6a6-c47bbaeaf340"
-    }
-  },
-  {
-    "id": "playsports1:1796163300000:qjkkk5",
-    "channel": "playsports1",
-    "title": "Premier League Stories",
-    "start": 1796163300000,
-    "end": 1796164800000,
-    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
-    "category": [
-      "Docu",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208%2Cimi%3A0a6da0138ffdd4584506627c81c9f05eb364e762/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 5,
-    "episode": 8,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30311520~~2FEP043309820208,imi:0a6da0138ffdd4584506627c81c9f05eb364e762",
       "episodeName": "Keep it in the Family",
       "genres": [
         "Docu",

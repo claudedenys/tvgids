@@ -208,7 +208,7 @@
     "channel": "vrtcanvas",
     "title": "Herfstbeelden",
     "start": 1796299200000,
-    "end": 1796310000000,
+    "end": 1796301900000,
     "description": "Programma met beelden van de herfst.",
     "category": [
       "Entertainment"
@@ -229,6 +229,36 @@
       "productionDate": "2014",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F8efcd011-22b0-41bf-9ee2-6d54fe6a614f"
+    }
+  },
+  {
+    "id": "vrtcanvas:1796301900000:1osex29",
+    "channel": "vrtcanvas",
+    "title": "Sporza: WK Voetbal U-17 2026",
+    "start": 1796301900000,
+    "end": 1796310000000,
+    "description": "Verslag van de wedstrijd Italië - België, gespeeld in de achtste finale op het WK onder 17 2026 mannen in Qatar.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34587551~~2FEP067459740001%2Cimi%3A6f1e4f3364ef135f10c3e01eba50a6eb2f99bf24/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 59740000,
+    "episode": 2026120301,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34587551~~2FEP067459740001,imi:6f1e4f3364ef135f10c3e01eba50a6eb2f99bf24",
+      "episodeName": "Italië O17 - België O17",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F33882786~~2FSH067459740000"
     }
   },
   {

@@ -1,26 +1,30 @@
 [
   {
-    "id": "vtm3:1796342100000:48zb9",
+    "id": "vtm3:1796341800000:1jveca3",
     "channel": "vtm3",
-    "title": "Geen uitzending",
-    "start": 1796342100000,
-    "end": 1796360400000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "title": "The Big Bang Theory",
+    "start": 1796341800000,
+    "end": 1796343300000,
+    "description": "Sheldon en Amy wachten op belangrijk nieuws van de Nobelprijscommissie. Penny en Leonard proberen hun geheim te bewaren. Ondertussen laten Bernadette en Wolowitz hun kinderen voor de eerste keer achter.",
+    "category": [
+      "Sitcom"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F16914267~~2FEP027710420277%2Cimi%3Af01f64226f4e501350e9c534b089d61d56326f16/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 12,
+    "episode": 23,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:2ba8411d28e643853ef8ce77debc27c668ede66c",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F16914267~~2FEP027710420277,imi:f01f64226f4e501350e9c534b089d61d56326f16",
+      "episodeName": "The Change Constant",
+      "genres": [
+        "Sitcom"
+      ],
+      "productionDate": "2018",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F97146692-ebf3-4467-a896-33711ae5d596"
     }
   },
   {
