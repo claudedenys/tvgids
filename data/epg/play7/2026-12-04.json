@@ -1,10 +1,10 @@
 [
   {
-    "id": "play7:1796339700000:ko96b4",
+    "id": "play7:1796339400000:ko96b4",
     "channel": "play7",
     "title": "The Fabric of Christmas",
-    "start": 1796339700000,
-    "end": 1796346300000,
+    "start": 1796339400000,
+    "end": 1796345400000,
     "description": "Brandweerman Liam en handwerklerares Amy maken samen een kerstquilt voor de bruiloft van Liams zus. Hun ontluikende romance wordt bedreigd door Liams voornemen om na de bruiloft naar Zuid-Amerika te reizen.",
     "category": [
       "Film",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play7:1796346300000:h43suv",
+    "id": "play7:1796345400000:h43suv",
     "channel": "play7",
     "title": "Bockies Haardvuur",
-    "start": 1796346300000,
-    "end": 1796356800000,
+    "start": 1796345400000,
+    "end": 1796351100000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -48,6 +48,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:2abcca2746c47760e904ab36eca5c159cbd1951d",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1796351100000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1796351100000,
+    "end": 1796356800000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ad4ecb041f635b2acac0a05733533520285a62ca2/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:d4ecb041f635b2acac0a05733533520285a62ca2",
       "episodeName": null,
       "genres": [
         "Entertainment"

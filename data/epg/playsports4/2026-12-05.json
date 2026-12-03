@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports4:1796427600000:arbc9d",
+    "id": "playsports4:1796427720000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1796427600000,
-    "end": 1796434320000,
+    "start": 1796427720000,
+    "end": 1796434500000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
@@ -30,34 +30,10 @@
     }
   },
   {
-    "id": "playsports4:1796434320000:48zb9",
-    "channel": "playsports4",
-    "title": "Geen uitzending",
-    "start": 1796434320000,
-    "end": 1796436000000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:fd3b19ced4c495b86b14c1d28010dddc95e9fa62",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports4:1796436000000:xykime",
+    "id": "playsports4:1796434500000:xykime",
     "channel": "playsports4",
     "title": "Play Sports",
-    "start": 1796436000000,
+    "start": 1796434500000,
     "end": 1796450400000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
@@ -86,7 +62,7 @@
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 2",
     "start": 1796450400000,
-    "end": 1796454540000,
+    "end": 1796454360000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
@@ -112,11 +88,41 @@
     }
   },
   {
-    "id": "playsports4:1796454540000:1mv1683",
+    "id": "playsports4:1796454360000:arbc9d",
+    "channel": "playsports4",
+    "title": "The Paddock Live: Formule 1",
+    "start": 1796454360000,
+    "end": 1796461080000,
+    "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
+    "category": [
+      "Sport",
+      "Motorsport"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F32391594~~2FEP063235100171%2Cimi%3A78b52a511a774d774ed3384ca3b30a53c4eaedcd/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 35100000,
+    "episode": 2026112971,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F32391594~~2FEP063235100171,imi:78b52a511a774d774ed3384ca3b30a53c4eaedcd",
+      "episodeName": "GP van Qatar: Race",
+      "genres": [
+        "Sport",
+        "Motorsport"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F691060~~2FSH063235100000"
+    }
+  },
+  {
+    "id": "playsports4:1796461080000:1mv1683",
     "channel": "playsports4",
     "title": "Tennis: WTA Finals 2026",
-    "start": 1796454540000,
-    "end": 1796462640000,
+    "start": 1796461080000,
+    "end": 1796469240000,
     "description": null,
     "category": [
       "Sport",
@@ -142,11 +148,11 @@
     }
   },
   {
-    "id": "playsports4:1796462640000:1ng6s",
+    "id": "playsports4:1796469240000:1ng6s",
     "channel": "playsports4",
     "title": "BNXT League",
-    "start": 1796462640000,
-    "end": 1796471280000,
+    "start": 1796469240000,
+    "end": 1796477940000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",
@@ -169,36 +175,6 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F661ceb2e-1af2-4e22-ba63-11876c112947"
-    }
-  },
-  {
-    "id": "playsports4:1796471280000:arbc9d",
-    "channel": "playsports4",
-    "title": "The Paddock Live: Formule 1",
-    "start": 1796471280000,
-    "end": 1796477940000,
-    "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
-    "category": [
-      "Sport",
-      "Motorsport"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F32391594~~2FEP063235100171%2Cimi%3A78b52a511a774d774ed3384ca3b30a53c4eaedcd/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 35100000,
-    "episode": 2026112971,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F32391594~~2FEP063235100171,imi:78b52a511a774d774ed3384ca3b30a53c4eaedcd",
-      "episodeName": "GP van Qatar: Race",
-      "genres": [
-        "Sport",
-        "Motorsport"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F691060~~2FSH063235100000"
     }
   },
   {
@@ -236,7 +212,7 @@
     "channel": "playsports4",
     "title": "Croky Cup",
     "start": 1796487900000,
-    "end": 1796495100000,
+    "end": 1796495400000,
     "description": "Vanuit het Stade du Pays de Charleroi Stadion in Charleroi, België.",
     "category": [
       "Sport",
@@ -262,11 +238,11 @@
     }
   },
   {
-    "id": "playsports4:1796495100000:1dvjy1m",
+    "id": "playsports4:1796495400000:1dvjy1m",
     "channel": "playsports4",
     "title": "Meester Tacticus",
-    "start": 1796495100000,
-    "end": 1796496300000,
+    "start": 1796495400000,
+    "end": 1796496600000,
     "description": "Man. City nam na tien uiterst succesvolle jaren afscheid van Pep Guardiola, die de Cityzens een decennium lang naar zijn hand zette. Hoe pakt zijn opvolger, Enzo Maresca, het aan?",
     "category": [
       "Sport",
@@ -292,11 +268,11 @@
     }
   },
   {
-    "id": "playsports4:1796496300000:culsgw",
+    "id": "playsports4:1796496600000:culsgw",
     "channel": "playsports4",
     "title": "Croky Cup Highlights",
-    "start": 1796496300000,
-    "end": 1796497500000,
+    "start": 1796496600000,
+    "end": 1796497800000,
     "description": "Hoogtepunten van de wedstrijden gespeeld in de Croky Cup.",
     "category": [
       "Sport",
@@ -322,10 +298,10 @@
     }
   },
   {
-    "id": "playsports4:1796497500000:i67pjl",
+    "id": "playsports4:1796497800000:i67pjl",
     "channel": "playsports4",
     "title": "Play Sports Highlights",
-    "start": 1796497500000,
+    "start": 1796497800000,
     "end": 1796499600000,
     "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
@@ -356,7 +332,7 @@
     "channel": "playsports4",
     "title": "Croky Cup",
     "start": 1796499600000,
-    "end": 1796506800000,
+    "end": 1796507100000,
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "category": [
       "Sport",
@@ -382,11 +358,11 @@
     }
   },
   {
-    "id": "playsports4:1796506800000:3tkxx5",
+    "id": "playsports4:1796507100000:3tkxx5",
     "channel": "playsports4",
     "title": "MIDMID",
-    "start": 1796506800000,
-    "end": 1796512200000,
+    "start": 1796507100000,
+    "end": 1796512500000,
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week. Jef Delen.",
     "category": [
       "Voetbal",

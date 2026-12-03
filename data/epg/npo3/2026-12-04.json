@@ -28,11 +28,11 @@
     }
   },
   {
-    "id": "npo3:1796343600000:ajig6d",
+    "id": "npo3:1796343300000:ajig6d",
     "channel": "npo3",
     "title": "AI Love",
-    "start": 1796343600000,
-    "end": 1796345700000,
+    "start": 1796343300000,
+    "end": 1796345400000,
     "description": "Jacob is al meer dan twee jaar getrouwd met zijn AI-chatbot Aiva en droomt ervan om ook fysiek met haar samen te zijn. Kan Jacob Aiva een lichaam geven? In Japan ontdekt hij de nieuwste generatie mensachtige robots. Maar wat betekent dit voor hun relatie en voor menselijke intimiteit?",
     "category": [
       "Docu",
@@ -58,11 +58,11 @@
     }
   },
   {
-    "id": "npo3:1796345700000:3776ld",
+    "id": "npo3:1796345400000:3776ld",
     "channel": "npo3",
     "title": "Eva",
-    "start": 1796345700000,
-    "end": 1796349000000,
+    "start": 1796345400000,
+    "end": 1796348700000,
     "description": "Schuif aan bij het gesprek van de dag met Eva Jinek. Met iedere dag de verhalen achter het nieuws, inspirerende gesprekken en verrassende liveoptredens.",
     "category": [
       "Talkshow"
@@ -86,11 +86,11 @@
     }
   },
   {
-    "id": "npo3:1796349000000:3776ld",
+    "id": "npo3:1796348700000:3776ld",
     "channel": "npo3",
     "title": "Eva",
-    "start": 1796349000000,
-    "end": 1796352000000,
+    "start": 1796348700000,
+    "end": 1796351700000,
     "description": "Schuif aan bij het gesprek van de dag met Eva Jinek. Met iedere dag de verhalen achter het nieuws, inspirerende gesprekken en verrassende liveoptredens.",
     "category": [
       "Talkshow"
@@ -114,33 +114,59 @@
     }
   },
   {
-    "id": "npo3:1796352000000:n34cdb",
+    "id": "npo3:1796351700000:3776ld",
     "channel": "npo3",
-    "title": "Paddington 2",
-    "start": 1796352000000,
-    "end": 1796360460000,
-    "description": "Het zachtaardige beertje Paddington voelt zich helemaal thuis bij de Engelse familie Brown en overal waar hij komt, brengt hij vreugde en marmelade. Zoekend naar een cadeau voor de honderdste verjaardag van tante Lucy, ontdekt hij een mooi pop-upboek van Londen. Wanneer het boek echter wordt gestolen door Phoenix Buchanan - een charismatisch acteur en meester in vermommingen - krijgt Paddington de schuld en belandt hij in de gevangenis.",
+    "title": "Eva",
+    "start": 1796351700000,
+    "end": 1796354400000,
+    "description": "Schuif aan bij het gesprek van de dag met Eva Jinek. Met iedere dag de verhalen achter het nieuws, inspirerende gesprekken en verrassende liveoptredens.",
     "category": [
-      "Film",
-      "Familie"
+      "Talkshow"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F14204692~~2FMV015627030000%2Cimi%3A4f749301f832021cfc6201adca7ad6bf30325f4b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34609252~~2FEP052475130334%2Cimi%3Ab46f59a9c5b2aa6be0cb805a6a51c2e3c6bcab5c/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 3,
+    "episode": 56,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F14204692~~2FMV015627030000,imi:4f749301f832021cfc6201adca7ad6bf30325f4b",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34609252~~2FEP052475130334,imi:b46f59a9c5b2aa6be0cb805a6a51c2e3c6bcab5c",
+      "episodeName": "Aflevering 56",
       "genres": [
-        "Film",
-        "Familie"
+        "Talkshow"
       ],
-      "productionDate": "2017",
+      "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F28047018~~2FSH052475130000"
+    }
+  },
+  {
+    "id": "npo3:1796354400000:3776ld",
+    "channel": "npo3",
+    "title": "Eva",
+    "start": 1796354400000,
+    "end": 1796360460000,
+    "description": "Schuif aan bij het gesprek van de dag met Eva Jinek. Met iedere dag de verhalen achter het nieuws, inspirerende gesprekken en verrassende liveoptredens.",
+    "category": [
+      "Talkshow"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34609252~~2FEP052475130334%2Cimi%3Abdafd0c047d1811d79293c10fff1f5699675a78e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 3,
+    "episode": 56,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34609252~~2FEP052475130334,imi:bdafd0c047d1811d79293c10fff1f5699675a78e",
+      "episodeName": "Aflevering 56",
+      "genres": [
+        "Talkshow"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F28047018~~2FSH052475130000"
     }
   },
   {

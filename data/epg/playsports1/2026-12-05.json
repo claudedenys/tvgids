@@ -4,7 +4,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1796427360000,
-    "end": 1796433840000,
+    "end": 1796433660000,
     "description": "Vanuit de Stuttgart Arena in Stuttgart, Duitsland.",
     "category": [
       "Sport",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "playsports1:1796433840000:xykime",
+    "id": "playsports1:1796433660000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1796433840000,
+    "start": 1796433660000,
     "end": 1796449200000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A7074d4d4c974e639ffe475f60b895ab2c944d420/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A8006c73c28161850fbcc005033e3bed2e7c574c2/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:7074d4d4c974e639ffe475f60b895ab2c944d420",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:8006c73c28161850fbcc005033e3bed2e7c574c2",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -62,7 +62,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796449200000,
-    "end": 1796455680000,
+    "end": 1796455560000,
     "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
     "category": [
       "Sport",
@@ -88,17 +88,17 @@
     }
   },
   {
-    "id": "playsports1:1796455680000:1prlzbg",
+    "id": "playsports1:1796455560000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796455680000,
+    "start": 1796455560000,
     "end": 1796462100000,
     "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541%2Cimi%3Aed7790d6eab80c567851fd31c03a8ef667653e31/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541%2Cimi%3A2513c4cb3b53a80b1ab850d04808dade48c55dc8/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -106,7 +106,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541,imi:ed7790d6eab80c567851fd31c03a8ef667653e31",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541,imi:2513c4cb3b53a80b1ab850d04808dade48c55dc8",
       "episodeName": "Sunderland - Tottenham Hotspur",
       "genres": [
         "Sport",
@@ -393,21 +393,21 @@
     "title": "Premier League",
     "start": 1796499900000,
     "end": 1796500500000,
-    "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
+    "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554%2Cimi%3A55f86c386531a0c343587afef65a12a017f8873a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562%2Cimi%3A4c255ded42ea145edb15579ebaa7ba40b724f872/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
-    "episode": 2026120254,
+    "episode": 2026120562,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554,imi:55f86c386531a0c343587afef65a12a017f8873a",
-      "episodeName": "Newcastle United - Manchester United",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562,imi:4c255ded42ea145edb15579ebaa7ba40b724f872",
+      "episodeName": "Chelsea - Liverpool",
       "genres": [
         "Sport",
         "Voetbal"

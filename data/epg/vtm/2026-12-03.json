@@ -34,7 +34,7 @@
     "channel": "vtm",
     "title": "Gooische Vrouwen",
     "start": 1796256900000,
-    "end": 1796260800000,
+    "end": 1796260500000,
     "description": "Een seance, die begint als een spelletje, mondt uit in een rituele reiniging. Willemijn meldt zich aan op een datingsite. Claire wordt geconfronteerd met het verleden, en Anouk denkt dat ze helderziend is.",
     "category": [
       "Dramaserie",
@@ -60,11 +60,41 @@
     }
   },
   {
-    "id": "vtm:1796260800000:10nqaiu",
+    "id": "vtm:1796260500000:1uwp5ik",
+    "channel": "vtm",
+    "title": "Gooische Vrouwen",
+    "start": 1796260500000,
+    "end": 1796263800000,
+    "description": "Als een aantrekkelijke Franse zanger Claires villa huurt, zijn de dames flink onder de indruk.",
+    "category": [
+      "Dramaserie",
+      "Romantiek"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F14602708~~2FEP027631870029%2Cimi%3Ace99ac246f642674cb30a0ae02854eec36309178/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 3,
+    "episode": 5,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F14602708~~2FEP027631870029,imi:ce99ac246f642674cb30a0ae02854eec36309178",
+      "episodeName": "De Franse zanger",
+      "genres": [
+        "Dramaserie",
+        "Romantiek"
+      ],
+      "productionDate": "2007",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F3c24ca32-21fb-4ca9-a054-449771fd8bea"
+    }
+  },
+  {
+    "id": "vtm:1796263800000:10nqaiu",
     "channel": "vtm",
     "title": "De Branche-Expert",
-    "start": 1796260800000,
-    "end": 1796263500000,
+    "start": 1796263800000,
+    "end": 1796266500000,
     "description": "Wie met een vraag zit over een specifiek onderwerp, krijgt vaak pas het juiste antwoord als ze bij iemand langsgaan die er dagelijks mee bezig is. Daarom trekken onze presentatoren door heel Vlaanderen.",
     "category": [
       "Entertainment"
@@ -88,35 +118,11 @@
     }
   },
   {
-    "id": "vtm:1796263500000:48zb9",
+    "id": "vtm:1796266500000:48zb9",
     "channel": "vtm",
     "title": "Geen uitzending",
-    "start": 1796263500000,
-    "end": 1796267100000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:6d729ae94687a72d59c17aec8e5c9067a447a8d4",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "vtm:1796267100000:48zb9",
-    "channel": "vtm",
-    "title": "Geen uitzending",
-    "start": 1796267100000,
-    "end": 1796274000000,
+    "start": 1796266500000,
+    "end": 1796270100000,
     "description": null,
     "category": [],
     "image": null,
@@ -128,6 +134,30 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:afd354accc42c296d1f7ea1768035e4c773b09f8",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "vtm:1796270100000:48zb9",
+    "channel": "vtm",
+    "title": "Geen uitzending",
+    "start": 1796270100000,
+    "end": 1796274000000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:6d729ae94687a72d59c17aec8e5c9067a447a8d4",
       "episodeName": null,
       "genres": [],
       "productionDate": null,
