@@ -122,7 +122,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1796635860000,
-    "end": 1796642220000,
+    "end": 1796642160000,
     "description": "Vanuit de Stuttgart Arena in Stuttgart, Duitsland.",
     "category": [
       "Sport",
@@ -138,6 +138,36 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33617787~~2FEP033948601922,imi:479c5dc69d19be84bbbc3a152422188936224306",
       "episodeName": "VfB Stuttgart - Eintracht Frankfurt",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+    }
+  },
+  {
+    "id": "playsports1:1796642160000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1796642160000,
+    "end": 1796642220000,
+    "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617684~~2FEP033948601917%2Cimi%3Af2ac560e9c050b26e19c1f1e74a050c1c51820b3/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026112917,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617684~~2FEP033948601917,imi:f2ac560e9c050b26e19c1f1e74a050c1c51820b3",
+      "episodeName": "Borussia Dortmund - Bayer Leverkusen",
       "genres": [
         "Sport",
         "Voetbal"
@@ -182,7 +212,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796648580000,
-    "end": 1796655000000,
+    "end": 1796648640000,
     "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
     "category": [
       "Sport",
@@ -208,11 +238,41 @@
     }
   },
   {
+    "id": "playsports1:1796648640000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1796648640000,
+    "end": 1796655000000,
+    "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584606~~2FEP033946612540%2Cimi%3A1ecfb5306b17e9143c1cc0e6762d6c7f2283de72/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026112940,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584606~~2FEP033946612540,imi:1ecfb5306b17e9143c1cc0e6762d6c7f2283de72",
+      "episodeName": "Brighton & Hove Albion - Newcastle United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
     "id": "playsports1:1796655000000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796655000000,
-    "end": 1796661480000,
+    "end": 1796655120000,
     "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
     "category": [
       "Sport",
@@ -238,11 +298,41 @@
     }
   },
   {
+    "id": "playsports1:1796655120000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1796655120000,
+    "end": 1796661480000,
+    "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541%2Cimi%3A2513c4cb3b53a80b1ab850d04808dade48c55dc8/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026112941,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584690~~2FEP033946612541,imi:2513c4cb3b53a80b1ab850d04808dade48c55dc8",
+      "episodeName": "Sunderland - Tottenham Hotspur",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
     "id": "playsports1:1796661480000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796661480000,
-    "end": 1796667900000,
+    "end": 1796661660000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -268,11 +358,41 @@
     }
   },
   {
+    "id": "playsports1:1796661660000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1796661660000,
+    "end": 1796667900000,
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584596~~2FEP033946612539%2Cimi%3A2719be0c99d426b5231c75f271828c718085b15b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026112939,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584596~~2FEP033946612539,imi:2719be0c99d426b5231c75f271828c718085b15b",
+      "episodeName": "Arsenal - Manchester City",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
     "id": "playsports1:1796667900000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796667900000,
-    "end": 1796674320000,
+    "end": 1796668140000,
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "category": [
       "Sport",
@@ -298,11 +418,41 @@
     }
   },
   {
+    "id": "playsports1:1796668140000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1796668140000,
+    "end": 1796674320000,
+    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584784~~2FEP033946612546%2Cimi%3A1114b41f7177e5a8b89ed78b11c54699b4d13f02/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026120246,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584784~~2FEP033946612546,imi:1114b41f7177e5a8b89ed78b11c54699b4d13f02",
+      "episodeName": "Brentford - Arsenal",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
     "id": "playsports1:1796674320000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796674320000,
-    "end": 1796680680000,
+    "end": 1796674380000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -325,6 +475,66 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1796674380000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1796674380000,
+    "end": 1796680620000,
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584845~~2FEP033946612550%2Cimi%3A2c4d742fe32baa03467e8a380123dbaf60a2cd6b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026120250,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584845~~2FEP033946612550,imi:2c4d742fe32baa03467e8a380123dbaf60a2cd6b",
+      "episodeName": "Manchester City - Leeds United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1796680620000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1796680620000,
+    "end": 1796680680000,
+    "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617684~~2FEP033948601917%2Cimi%3A9ca10177d757b562bebe4811cf60abeb9bf1ab1e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026112917,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617684~~2FEP033948601917,imi:9ca10177d757b562bebe4811cf60abeb9bf1ab1e",
+      "episodeName": "Borussia Dortmund - Bayer Leverkusen",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
     }
   },
   {

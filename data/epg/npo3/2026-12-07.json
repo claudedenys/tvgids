@@ -1,10 +1,40 @@
 [
   {
-    "id": "npo3:1796601600000:ycmt2q",
+    "id": "npo3:1796598900000:1daackl",
+    "channel": "npo3",
+    "title": "NOS Studio Sport",
+    "start": 1796598900000,
+    "end": 1796601900000,
+    "description": "Livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag, met interviews en reportages.",
+    "category": [
+      "Sport",
+      "Interview"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34638524~~2FEP010807140921%2Cimi%3Acf0e67da5b1e02de4aec32ddf73824d9b87e86f9/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 2026120621,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34638524~~2FEP010807140921,imi:cf0e67da5b1e02de4aec32ddf73824d9b87e86f9",
+      "episodeName": null,
+      "genres": [
+        "Sport",
+        "Interview"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Ffb01cad5-bcbc-41f8-947d-6d2ca5002035"
+    }
+  },
+  {
+    "id": "npo3:1796601900000:ycmt2q",
     "channel": "npo3",
     "title": "NOS Studio Sport Voetbal",
-    "start": 1796601600000,
-    "end": 1796619600000,
+    "start": 1796601900000,
+    "end": 1796619660000,
     "description": "Met uitgebreide samenvattingen van alle eredivisiewedstrijden. Inclusief doelpunten, hoogtepunten en analyses.",
     "category": [
       "Sport",
@@ -30,10 +60,10 @@
     }
   },
   {
-    "id": "npo3:1796619600000:vk2ib9",
+    "id": "npo3:1796619660000:vk2ib9",
     "channel": "npo3",
     "title": "Kiwi & Strit",
-    "start": 1796619600000,
+    "start": 1796619660000,
     "end": 1796619900000,
     "description": "Kiwi en Strit willen een taart maken, maar dat blijkt nog niet zo mee te vallen.",
     "category": [

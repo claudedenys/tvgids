@@ -115,14 +115,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796608980000:xykime",
+    "id": "sport:playsports3:1796608860000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796608980000,
+    "start": 1796608860000,
     "end": 1796624700000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -721,9 +721,32 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1796635860000,
-    "end": 1796642220000,
+    "end": 1796642160000,
     "status": "aankomend",
     "description": "Vanuit de Stuttgart Arena in Stuttgart, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796642160000:borussia dortmund - bayer leverkusen",
+    "externalId": null,
+    "title": "Borussia Dortmund - Bayer Leverkusen",
+    "home": "Borussia Dortmund",
+    "away": "Bayer Leverkusen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1796642160000,
+    "end": 1796642220000,
+    "status": "aankomend",
+    "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -767,6 +790,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796648580000,
+    "end": 1796648640000,
+    "status": "aankomend",
+    "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796648640000:brighton & hove albion - newcastle united",
+    "externalId": null,
+    "title": "Brighton & Hove Albion - Newcastle United",
+    "home": "Brighton & Hove Albion",
+    "away": "Newcastle United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796648640000,
     "end": 1796655000000,
     "status": "aankomend",
     "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
@@ -790,6 +836,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796655000000,
+    "end": 1796655120000,
+    "status": "aankomend",
+    "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796655120000:sunderland - tottenham hotspur",
+    "externalId": null,
+    "title": "Sunderland - Tottenham Hotspur",
+    "home": "Sunderland",
+    "away": "Tottenham Hotspur",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796655120000,
     "end": 1796661480000,
     "status": "aankomend",
     "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
@@ -813,6 +882,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796661480000,
+    "end": 1796661660000,
+    "status": "aankomend",
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796661660000:arsenal - manchester city",
+    "externalId": null,
+    "title": "Arsenal - Manchester City",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796661660000,
     "end": 1796667900000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
@@ -836,6 +928,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796667900000,
+    "end": 1796668140000,
+    "status": "aankomend",
+    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796668140000:brentford - arsenal",
+    "externalId": null,
+    "title": "Brentford - Arsenal",
+    "home": "Brentford",
+    "away": "Arsenal",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796668140000,
     "end": 1796674320000,
     "status": "aankomend",
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
@@ -859,9 +974,55 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796674320000,
-    "end": 1796680680000,
+    "end": 1796674380000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796674380000:manchester city - leeds united",
+    "externalId": null,
+    "title": "Manchester City - Leeds United",
+    "home": "Manchester City",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796674380000,
+    "end": 1796680620000,
+    "status": "aankomend",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796680620000:borussia dortmund - bayer leverkusen",
+    "externalId": null,
+    "title": "Borussia Dortmund - Bayer Leverkusen",
+    "home": "Borussia Dortmund",
+    "away": "Bayer Leverkusen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1796680620000,
+    "end": 1796680680000,
+    "status": "aankomend",
+    "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -897,15 +1058,15 @@
     ]
   },
   {
-    "id": "sport:match:1796596320000:celta de vigo - bournemouth",
+    "id": "sport:match:1796596200000:celta de vigo - bournemouth",
     "externalId": null,
     "title": "Celta de Vigo - Bournemouth",
     "home": "Celta de Vigo",
     "away": "Bournemouth",
     "competition": "UEFA Europa League",
     "sport": "Voetbal",
-    "start": 1796596320000,
-    "end": 1796602620000,
+    "start": 1796596200000,
+    "end": 1796602500000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Celta de Vigo - Bournemouth, gespeeld in de competitiefase van de UEFA Europa League.",
     "source": "epg",
@@ -920,15 +1081,15 @@
     ]
   },
   {
-    "id": "sport:match:1796602620000:crystal palace - real sociedad",
+    "id": "sport:match:1796602500000:crystal palace - real sociedad",
     "externalId": null,
     "title": "Crystal Palace - Real Sociedad",
     "home": "Crystal Palace",
     "away": "Real Sociedad",
     "competition": "UEFA Europa League",
     "sport": "Voetbal",
-    "start": 1796602620000,
-    "end": 1796608980000,
+    "start": 1796602500000,
+    "end": 1796608860000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Crystal Palace - Real Sociedad, gespeeld in de competitiefase van de UEFA Europa League.",
     "source": "epg",
@@ -1150,14 +1311,14 @@
     ]
   },
   {
-    "id": "sport:match:1796601060000:limburg united - aalst",
+    "id": "sport:match:1796601360000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1796601060000,
+    "start": 1796601360000,
     "end": 1796610000000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
