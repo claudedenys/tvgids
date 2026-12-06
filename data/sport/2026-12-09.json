@@ -207,52 +207,6 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796795700000:1va4v2m",
-    "externalId": null,
-    "title": "Eredivisie",
-    "home": null,
-    "away": null,
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796795700000,
-    "end": 1796802000000,
-    "status": "aankomend",
-    "description": "Live verslag van wedstrijden uit de Nederlandse Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:playsports3:1796814540000:1va4v2m",
-    "externalId": null,
-    "title": "Eredivisie",
-    "home": null,
-    "away": null,
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796814540000,
-    "end": 1796820840000,
-    "status": "aankomend",
-    "description": "Live verslag van wedstrijden uit de Nederlandse Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
     "id": "sport:playsports3:1796827200000:3tkxx5",
     "externalId": null,
     "title": "Jef Delen",
@@ -1250,7 +1204,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796854800000,
-    "end": 1796862300000,
+    "end": 1796861220000,
     "status": "aankomend",
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "source": "epg",
@@ -1274,6 +1228,29 @@
     "sport": "Voetbal",
     "start": 1796772300000,
     "end": 1796779200000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:match:1796795700000:feyenoord - ajax",
+    "externalId": null,
+    "title": "Feyenoord - Ajax",
+    "home": "Feyenoord",
+    "away": "Ajax",
+    "competition": "Eredivisie",
+    "sport": "Voetbal",
+    "start": 1796795700000,
+    "end": 1796802000000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1322,6 +1299,29 @@
     "end": 1796814540000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:match:1796814540000:feyenoord - ajax",
+    "externalId": null,
+    "title": "Feyenoord - Ajax",
+    "home": "Feyenoord",
+    "away": "Ajax",
+    "competition": "Eredivisie",
+    "sport": "Voetbal",
+    "start": 1796814540000,
+    "end": 1796820840000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"

@@ -868,31 +868,33 @@
     }
   },
   {
-    "id": "npo3:1796544900000:1ltn7gx",
+    "id": "npo3:1796544900000:scggb7",
     "channel": "npo3",
-    "title": "Wordt aangekondigd",
+    "title": "Bollie & Billie",
     "start": 1796544900000,
     "end": 1796545500000,
-    "description": "De programmering wordt nog aangekondigd.",
+    "description": "Bill vindt een bot. Hij komt de museumbewaker tegen op straat, die wanhopig op zoek is naar een verloren bot van compsognathus. Is het bot dat Bill heeft gevonden het bot van de compsognathus?",
     "category": [
-      "Entertainment"
+      "Kids",
+      "Animatie"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba%2Cimi%3A10b45c4af98bb7cdbf38815c0e63adea8eee5350/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F13009628~~2FEP028037380013%2Cimi%3Ae339beb7ed8db6a9c25d040d3537964adfce09a4/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 1,
+    "episode": 4,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba,imi:10b45c4af98bb7cdbf38815c0e63adea8eee5350",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F13009628~~2FEP028037380013,imi:e339beb7ed8db6a9c25d040d3537964adfce09a4",
+      "episodeName": "Een heel oud bot",
       "genres": [
-        "Entertainment"
+        "Kids",
+        "Animatie"
       ],
-      "productionDate": null,
+      "productionDate": "2016",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F43015aa6-b690-4f3f-a3fc-e59e4f542736"
     }
   },
   {

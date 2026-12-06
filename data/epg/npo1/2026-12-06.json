@@ -5,7 +5,7 @@
     "title": "Studio sport",
     "start": 1796510400000,
     "end": 1796512200000,
-    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * zwemmen WK kortebaan in Peking * schaatsen WB-wedstrijden in H'veen.....",
+    "description": "Met in deze uitzending: * zwemmen WK kortebaan in Peking * schaatsen WB-wedstrijden in H'veen...",
     "category": [
       "Sport"
     ],
@@ -19,8 +19,7 @@
     "meta": {
       "labels": [
         "program",
-        "sport",
-        "updated"
+        "sport"
       ]
     }
   },
@@ -173,7 +172,7 @@
     "title": "NOS Journaal",
     "start": 1796522700000,
     "end": 1796536200000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "Met in deze uitzending: * Overlast Ter Apel houdt aan * Familie Jan G.",
     "category": [
       "Actueel"
     ],
@@ -330,7 +329,7 @@
     "title": "NOS Journaal",
     "start": 1796554800000,
     "end": 1796555400000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Brand Utrecht onder controle * Israël doodt...",
     "category": [
       "Actueel"
     ],
@@ -344,7 +343,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -354,7 +354,7 @@
     "title": "Buitenhof",
     "start": 1796555400000,
     "end": 1796559000000,
-    "description": "Interviewprogramma waar de actualiteit met vooraanstaande opiniemakers en politici besproken wordt, live...",
+    "description": "Met in deze uitzending: * Als een duveltje uit een doosje liet VVD-prominent Frans Weekers weten dat hij zich wilde...",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/b/carrousel/buitenhof-802344262.jpg",
     "icon": null,
@@ -396,7 +396,7 @@
     "category": [
       "Sport"
     ],
-    "image": "https://tvgidsassets.nl/v394/upload/s/carrousel/schaatsen-world-tour-shorttrack-802954692.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -417,11 +417,11 @@
     "title": "Studio sport live - Schaatsen: Wereldbeker Heerenveen",
     "start": 1796563800000,
     "end": 1796569500000,
-    "description": "Met livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "description": "Op het Nederlandse kwalificatietoernooi voor de wereldbekers werd Johan Talsma verrassend tweede op de 500 meter.",
     "category": [
       "Sport"
     ],
-    "image": "https://tvgidsassets.nl/v394/upload/s/carrousel/studio-sport-live-schaatsen-wereldbeker-heerenveen-799467712.jpg",
+    "image": "https://tvgidsassets.nl/v394/upload/j/carrousel/johantalsemawereldbekerschaatsennossport.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -432,7 +432,8 @@
       "labels": [
         "program",
         "live",
-        "sport"
+        "sport",
+        "tip"
       ]
     }
   },
@@ -441,7 +442,7 @@
     "channel": "npo1",
     "title": "Studio sport live - Schaatsen: Wereldbeker Heerenveen",
     "start": 1796569500000,
-    "end": 1796573700000,
+    "end": 1796571300000,
     "description": "Met livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
     "category": [
       "Sport"
@@ -457,6 +458,30 @@
       "labels": [
         "program",
         "live",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1796571300000:1h2jqyt",
+    "channel": "npo1",
+    "title": "Studio sport live",
+    "start": 1796571300000,
+    "end": 1796573700000,
+    "description": "Livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "category": [
+      "Sport"
+    ],
+    "image": null,
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "sport"
       ]
     }
@@ -515,7 +540,7 @@
     "title": "Studio sport",
     "start": 1796577000000,
     "end": 1796579700000,
-    "description": "Met livebeelden en samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * algemeen bekendmaking genomineerden sporter/team/coach van 2026 * voetbal - loting.....",
     "category": [
       "Sport"
     ],
@@ -529,7 +554,8 @@
     "meta": {
       "labels": [
         "program",
-        "sport"
+        "sport",
+        "updated"
       ]
     }
   },
