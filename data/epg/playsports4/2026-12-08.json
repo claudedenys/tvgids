@@ -62,7 +62,7 @@
     "channel": "playsports4",
     "title": "BNXT League",
     "start": 1796709600000,
-    "end": 1796718360000,
+    "end": 1796718240000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "playsports4:1796718360000:ogmgyh",
+    "id": "playsports4:1796718240000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796718360000,
-    "end": 1796723220000,
+    "start": 1796718240000,
+    "end": 1796723160000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -118,11 +118,11 @@
     }
   },
   {
-    "id": "playsports4:1796723220000:ogmgyh",
+    "id": "playsports4:1796723160000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796723220000,
-    "end": 1796728680000,
+    "start": 1796723160000,
+    "end": 1796728620000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -148,11 +148,11 @@
     }
   },
   {
-    "id": "playsports4:1796728680000:arbc9d",
+    "id": "playsports4:1796728620000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1796728680000,
-    "end": 1796735400000,
+    "start": 1796728620000,
+    "end": 1796735340000,
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "category": [
       "Sport",
@@ -178,10 +178,10 @@
     }
   },
   {
-    "id": "playsports4:1796735400000:3y5tln",
+    "id": "playsports4:1796735340000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1796735400000,
+    "start": 1796735340000,
     "end": 1796741700000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
@@ -268,63 +268,33 @@
     }
   },
   {
-    "id": "playsports4:1796758800000:11wg5yb",
+    "id": "playsports4:1796758800000:i67pjl",
     "channel": "playsports4",
-    "title": "Bundesliga",
+    "title": "Play Sports Highlights",
     "start": 1796758800000,
-    "end": 1796759100000,
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3Aae9d275aadb37c4c8595a9291cc4ac7210aac4b7/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026120629,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:ae9d275aadb37c4c8595a9291cc4ac7210aac4b7",
-      "episodeName": "FC Schalke 04 - Borussia Dortmund",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
-    }
-  },
-  {
-    "id": "playsports4:1796759100000:1va4v2m",
-    "channel": "playsports4",
-    "title": "Eredivisie",
-    "start": 1796759100000,
     "end": 1796759400000,
-    "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560892~~2FEP035850992076%2Cimi%3A6f8bb559e9bb3ddb0292d6fbe70649ed20f865e5/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F590398006%2Cimi%3A728d81efb5bb2760f4bd313f64a4da040d449d64/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026120676,
+    "season": 50390000,
+    "episode": 590398006,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560892~~2FEP035850992076,imi:6f8bb559e9bb3ddb0292d6fbe70649ed20f865e5",
-      "episodeName": "Ajax - FC Utrecht",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F590398006,imi:728d81efb5bb2760f4bd313f64a4da040d449d64",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
@@ -362,7 +332,7 @@
     "channel": "playsports4",
     "title": "Premier League",
     "start": 1796766900000,
-    "end": 1796767500000,
+    "end": 1796767560000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -388,11 +358,11 @@
     }
   },
   {
-    "id": "playsports4:1796767500000:1ng6s",
+    "id": "playsports4:1796767560000:1ng6s",
     "channel": "playsports4",
     "title": "BNXT League",
-    "start": 1796767500000,
-    "end": 1796776140000,
+    "start": 1796767560000,
+    "end": 1796776260000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",

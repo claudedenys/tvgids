@@ -74,7 +74,7 @@
     "title": "EenVandaag",
     "start": 1796692200000,
     "end": 1796693700000,
-    "description": "Nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "Met in deze uitzending: * Kunnen politieke partijen verboden worden met een nieuwe wet?",
     "category": [
       "Actueel"
     ],
@@ -145,10 +145,10 @@
     }
   },
   {
-    "id": "npo1:1796706600000:1dw9gp4",
+    "id": "npo1:1796706300000:1dw9gp4",
     "channel": "npo1",
     "title": "MAX geheugentrainer",
-    "start": 1796706600000,
+    "start": 1796706300000,
     "end": 1796707800000,
     "description": "Naarmate iemand ouder wordt, wil het geheugen nog wel eens iets minder scherp worden.",
     "category": [],
@@ -488,7 +488,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1796716800000,
-    "end": 1796717400000,
+    "end": 1796717700000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -508,10 +508,10 @@
     }
   },
   {
-    "id": "npo1:1796717400000:1umycym",
+    "id": "npo1:1796717700000:1umycym",
     "channel": "npo1",
     "title": "Goedemorgen Nederland",
-    "start": 1796717400000,
+    "start": 1796717700000,
     "end": 1796718600000,
     "description": "Ochtendshow. Actualiteit met een focus op politiek, economie, veiligheid en de Nederlandse identiteit.",
     "category": [
@@ -698,9 +698,9 @@
     "title": "Tijd voor MAX",
     "start": 1796724900000,
     "end": 1796727600000,
-    "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
+    "description": "Met in deze uitzending: * Regisseur Simon Bavinck maakte een documentaire over Wintercircus Royal, waarin...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v394/upload/t/carrousel/tijd-voor-max-800711692.jpg",
+    "image": "https://tvgidsassets.nl/v394/upload/t/carrousel/tijd-voor-max-808707902.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -936,7 +936,7 @@
     "channel": "npo1",
     "title": "Pauw & De Wit",
     "start": 1796742300000,
-    "end": 1796745540000,
+    "end": 1796745420000,
     "description": "Talkshow over de actualiteit.",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/pauw-de-wit-800769332.jpg",
@@ -954,10 +954,10 @@
     }
   },
   {
-    "id": "npo1:1796745540000:1ttndez",
+    "id": "npo1:1796745420000:1ttndez",
     "channel": "npo1",
     "title": "Socutera",
-    "start": 1796745540000,
+    "start": 1796745420000,
     "end": 1796745600000,
     "description": "Al ruim 75 jaar werkt Humanitas aan een samenleving waarin plaats is voor iedereen.",
     "category": [],
@@ -1004,10 +1004,29 @@
     "channel": "npo1",
     "title": "Tijd voor MAX",
     "start": 1796746200000,
-    "end": 1796749020000,
+    "end": 1796748900000,
     "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/t/carrousel/tijd-voor-max-800711692.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": []
+    }
+  },
+  {
+    "id": "npo1:1796748900000:12b58co",
+    "channel": "npo1",
+    "title": "Politieke partijen",
+    "start": 1796748900000,
+    "end": 1796749020000,
+    "description": "Zendtijd voor politieke partijen in Nederland.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/politieke-partijen-809036292.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1023,32 +1042,10 @@
     "channel": "npo1",
     "title": "Politieke partijen",
     "start": 1796749020000,
-    "end": 1796749140000,
-    "description": "Zendtijd voor politieke partijen in Nederland.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/politieke-partijen-807501422.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
-        "rerun"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1796749140000:12b58co",
-    "channel": "npo1",
-    "title": "Politieke partijen",
-    "start": 1796749140000,
     "end": 1796749200000,
     "description": "Zendtijd voor politieke partijen in Nederland.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/politieke-partijen-807501422.jpg",
+    "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/politieke-partijen-809036292.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1056,10 +1053,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": [
-        "program",
-        "rerun"
-      ]
+      "labels": []
     }
   },
   {
@@ -1158,7 +1152,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1796756400000,
-    "end": 1796758020000,
+    "end": 1796758080000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -1179,10 +1173,10 @@
     }
   },
   {
-    "id": "npo1:1796758020000:ykugmw",
+    "id": "npo1:1796758080000:ykugmw",
     "channel": "npo1",
     "title": "Weer",
-    "start": 1796758020000,
+    "start": 1796758080000,
     "end": 1796758800000,
     "description": "Een uitgebreide vooruitblik naar het weer van de komende dagen en ruimte voor verdieping van weergebeurtenissen.",
     "category": [
@@ -1207,7 +1201,7 @@
     "channel": "npo1",
     "title": "Floortje over de oceaan",
     "start": 1796758800000,
-    "end": 1796762100000,
+    "end": 1796762700000,
     "description": "In Floortje over de Oceaan zien we hoe zeeschildpadden hun eieren op het strand leggen, maar de eieren en de jonkies...",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/f/carrousel/floortje-over-de-oceaan-800442102.jpg",
@@ -1225,11 +1219,11 @@
     }
   },
   {
-    "id": "npo1:1796762100000:1jbp12l",
+    "id": "npo1:1796762700000:1jbp12l",
     "channel": "npo1",
     "title": "De grote Top 2000 quiz",
-    "start": 1796762100000,
-    "end": 1796765700000,
+    "start": 1796762700000,
+    "end": 1796766000000,
     "description": "Onder leiding van Merel Westrik en Leo Blokhuis nemen bekende kandidaten het tegen elkaar op.",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/d/carrousel/de-grote-top-2000-quiz-800688302.jpg",
@@ -1244,11 +1238,11 @@
     }
   },
   {
-    "id": "npo1:1796765700000:1f3cpph",
+    "id": "npo1:1796766000000:1f3cpph",
     "channel": "npo1",
     "title": "Pauw & De Wit",
-    "start": 1796765700000,
-    "end": 1796768700000,
+    "start": 1796766000000,
+    "end": 1796769300000,
     "description": "Talkshow over de actualiteit.",
     "category": [],
     "image": "https://tvgidsassets.nl/v394/upload/p/carrousel/pauw-de-wit-800769332.jpg",
@@ -1263,11 +1257,11 @@
     }
   },
   {
-    "id": "npo1:1796768700000:1qmbii9",
+    "id": "npo1:1796769300000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1796768700000,
-    "end": 1796770500000,
+    "start": 1796769300000,
+    "end": 1796770800000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -1283,28 +1277,6 @@
       "labels": [
         "program",
         "actueel"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1796770500000:3776ld",
-    "channel": "npo1",
-    "title": "Eva",
-    "start": 1796770500000,
-    "end": 1796773800000,
-    "description": "Talkshow met Eva Jinek waarin de actualiteiten en cultuur centraal staan.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v394/upload/e/carrousel/eva-800618552.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
-        "rerun"
       ]
     }
   }

@@ -1,56 +1,32 @@
 [
   {
-    "id": "playsports3:1796772300000:1va4v2m",
+    "id": "playsports3:1796772300000:15p1p85",
     "channel": "playsports3",
-    "title": "Eredivisie",
+    "title": "Croky Cup",
     "start": 1796772300000,
-    "end": 1796779200000,
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "end": 1796780160000,
+    "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064%2Cimi%3Aed3f75feda98aeb3911a8930ea062a4d33f42c2a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34243797~~2FEP037052220139%2Cimi%3A11ae8cd559f5a8c575f951122e527284a88265f8/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026112964,
+    "season": 52220000,
+    "episode": 2026120539,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064,imi:ed3f75feda98aeb3911a8930ea062a4d33f42c2a",
-      "episodeName": "Feyenoord - Ajax",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34243797~~2FEP037052220139,imi:11ae8cd559f5a8c575f951122e527284a88265f8",
+      "episodeName": "Beerschot - KRC Genk",
       "genres": [
         "Sport",
         "Voetbal"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
-    }
-  },
-  {
-    "id": "playsports3:1796779200000:48zb9",
-    "channel": "playsports3",
-    "title": "Geen uitzending",
-    "start": 1796779200000,
-    "end": 1796780160000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:714bd9fd60bf5989f9b4321643c16b41ec7627c8",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fa250326f-0738-4d66-8fdf-3825435d29a2"
     }
   },
   {
@@ -58,7 +34,7 @@
     "channel": "playsports3",
     "title": "Play Sports",
     "start": 1796780160000,
-    "end": 1796795700000,
+    "end": 1796796000000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -82,71 +58,95 @@
     }
   },
   {
-    "id": "playsports3:1796795700000:1va4v2m",
+    "id": "playsports3:1796796000000:48zb9",
     "channel": "playsports3",
-    "title": "Eredivisie",
-    "start": 1796795700000,
-    "end": 1796802000000,
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "title": "Geen uitzending",
+    "start": 1796796000000,
+    "end": 1796798400000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:1cc53b51d753ff87045a2ba93c2050a42f467589",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports3:1796798400000:15p1p85",
+    "channel": "playsports3",
+    "title": "Croky Cup",
+    "start": 1796798400000,
+    "end": 1796805240000,
+    "description": "Vanuit het Regenboogstadion in Waregem, België.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064%2Cimi%3A0a83b9774adf37ee126868e1cdac6309fed19946/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34243913~~2FEP037052220138%2Cimi%3A2a88124a9cf203b91ed4e89a75173d836cbe5f14/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026112964,
+    "season": 52220000,
+    "episode": 2026120538,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064,imi:0a83b9774adf37ee126868e1cdac6309fed19946",
-      "episodeName": "Feyenoord - Ajax",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34243913~~2FEP037052220138,imi:2a88124a9cf203b91ed4e89a75173d836cbe5f14",
+      "episodeName": "Zulte Waregem - Cercle Brugge",
       "genres": [
         "Sport",
         "Voetbal"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fa250326f-0738-4d66-8fdf-3825435d29a2"
     }
   },
   {
-    "id": "playsports3:1796802000000:1va4v2m",
+    "id": "playsports3:1796805240000:15p1p85",
     "channel": "playsports3",
-    "title": "Eredivisie",
-    "start": 1796802000000,
-    "end": 1796808300000,
-    "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "title": "Croky Cup",
+    "start": 1796805240000,
+    "end": 1796812200000,
+    "description": "Vanuit het Stade Joseph Marien in Vorst, België.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560755~~2FEP035850992070%2Cimi%3A3b2df84816ba19877e128da9c70fdf3289f9b424/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34243890~~2FEP037052220137%2Cimi%3A2d945e877438e0e39c47608f7bccbdae2c5f011a/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026120570,
+    "season": 52220000,
+    "episode": 2026120437,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560755~~2FEP035850992070,imi:3b2df84816ba19877e128da9c70fdf3289f9b424",
-      "episodeName": "AZ - PSV",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34243890~~2FEP037052220137,imi:2d945e877438e0e39c47608f7bccbdae2c5f011a",
+      "episodeName": "Union SG - KVC Westerlo",
       "genres": [
         "Sport",
         "Voetbal"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fa250326f-0738-4d66-8fdf-3825435d29a2"
     }
   },
   {
-    "id": "playsports3:1796808300000:1va4v2m",
+    "id": "playsports3:1796812200000:1va4v2m",
     "channel": "playsports3",
     "title": "Eredivisie",
-    "start": 1796808300000,
-    "end": 1796814540000,
+    "start": 1796812200000,
+    "end": 1796818500000,
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -172,41 +172,11 @@
     }
   },
   {
-    "id": "playsports3:1796814540000:1va4v2m",
+    "id": "playsports3:1796818500000:1va4v2m",
     "channel": "playsports3",
     "title": "Eredivisie",
-    "start": 1796814540000,
-    "end": 1796820840000,
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064%2Cimi%3Abc2be1a5e3513d5d5f9265dcb870c779bc480ce0/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026112964,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560550~~2FEP035850992064,imi:bc2be1a5e3513d5d5f9265dcb870c779bc480ce0",
-      "episodeName": "Feyenoord - Ajax",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
-    }
-  },
-  {
-    "id": "playsports3:1796820840000:1va4v2m",
-    "channel": "playsports3",
-    "title": "Eredivisie",
-    "start": 1796820840000,
-    "end": 1796827200000,
+    "start": 1796818500000,
+    "end": 1796825700000,
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -229,6 +199,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
+    }
+  },
+  {
+    "id": "playsports3:1796825700000:1w47a4n",
+    "channel": "playsports3",
+    "title": "UEFA Champions League Magazine",
+    "start": 1796825700000,
+    "end": 1796827200000,
+    "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34643672~~2FEP027933070239%2Cimi%3A11c2a78ac94132d000d99166cd3b6a2350f8e02e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 26,
+    "episode": 14,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34643672~~2FEP027933070239,imi:11c2a78ac94132d000d99166cd3b6a2350f8e02e",
+      "episodeName": "Aflevering 14",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F308750~~2FSH027933070000"
     }
   },
   {

@@ -368,15 +368,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796882400000:ogmgyh",
+    "id": "sport:playsports4:1796884320000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796882400000,
-    "end": 1796887440000,
+    "start": 1796884320000,
+    "end": 1796889360000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -391,15 +391,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796887440000:ogmgyh",
+    "id": "sport:playsports4:1796889360000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796887440000,
-    "end": 1796892780000,
+    "start": 1796889360000,
+    "end": 1796894760000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -414,15 +414,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796892780000:3y5tln",
+    "id": "sport:playsports4:1796894760000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796892780000,
-    "end": 1796899080000,
+    "start": 1796894760000,
+    "end": 1796901060000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
@@ -437,14 +437,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796908920000:arbc9d",
+    "id": "sport:playsports4:1796910840000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796908920000,
+    "start": 1796910840000,
     "end": 1796917920000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
@@ -483,6 +483,29 @@
     ]
   },
   {
+    "id": "sport:playsports4:1796931600000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796931600000,
+    "end": 1796932500000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 4"
+    ],
+    "channels": [
+      "Play Sports 4"
+    ],
+    "channelIds": [
+      "playsports4"
+    ]
+  },
+  {
     "id": "sport:playsports4:1796940300000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
@@ -491,7 +514,7 @@
     "competition": "Formule 1",
     "sport": "Motorsport",
     "start": 1796940300000,
-    "end": 1796949300000,
+    "end": 1796947500000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -1089,7 +1112,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796943000000,
-    "end": 1796950260000,
+    "end": 1796949000000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "source": "epg",
@@ -1104,17 +1127,17 @@
     ]
   },
   {
-    "id": "sport:match:1796858700000:feyenoord - ajax",
+    "id": "sport:match:1796858700000:rsc charleroi - stvv",
     "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
+    "title": "RSC Charleroi - STVV",
+    "home": "RSC Charleroi",
+    "away": "STVV",
+    "competition": null,
     "sport": "Voetbal",
     "start": 1796858700000,
-    "end": 1796865600000,
+    "end": 1796866560000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit het Stade du Pays de Charleroi Stadion in Charleroi, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1127,17 +1150,17 @@
     ]
   },
   {
-    "id": "sport:match:1796882400000:feyenoord - ajax",
+    "id": "sport:match:1796883600000:raal la louviere - standard",
     "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
+    "title": "RAAL La Louvière - Standard",
+    "home": "RAAL La Louvière",
+    "away": "Standard",
+    "competition": null,
     "sport": "Voetbal",
-    "start": 1796882400000,
-    "end": 1796888700000,
+    "start": 1796883600000,
+    "end": 1796892900000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit de Easi Arena in La Louvière, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1150,17 +1173,17 @@
     ]
   },
   {
-    "id": "sport:match:1796888700000:az - psv",
+    "id": "sport:match:1796892900000:royal antwerp fc - oh leuven",
     "externalId": null,
-    "title": "AZ - PSV",
-    "home": "AZ",
-    "away": "PSV",
-    "competition": "Eredivisie",
+    "title": "Royal Antwerp FC - OH Leuven",
+    "home": "Royal Antwerp FC",
+    "away": "OH Leuven",
+    "competition": null,
     "sport": "Voetbal",
-    "start": 1796888700000,
-    "end": 1796895000000,
+    "start": 1796892900000,
+    "end": 1796899800000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit het Bosuilstadion in Antwerpen, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1173,17 +1196,17 @@
     ]
   },
   {
-    "id": "sport:match:1796895000000:ajax - fc utrecht",
+    "id": "sport:match:1796899800000:union rochefortoise - kv mechelen",
     "externalId": null,
-    "title": "Ajax - FC Utrecht",
-    "home": "Ajax",
-    "away": "FC Utrecht",
-    "competition": "Eredivisie",
+    "title": "Union Rochefortoise - KV Mechelen",
+    "home": "Union Rochefortoise",
+    "away": "KV Mechelen",
+    "competition": "Beker van België",
     "sport": "Voetbal",
-    "start": 1796895000000,
-    "end": 1796901300000,
+    "start": 1796899800000,
+    "end": 1796906700000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Verslag van de wedstrijden gespeeld in de Croky Cup, oftewel de beker van België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1196,37 +1219,14 @@
     ]
   },
   {
-    "id": "sport:match:1796901300000:feyenoord - ajax",
-    "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796901300000,
-    "end": 1796907600000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:match:1796907600000:az - psv",
+    "id": "sport:match:1796906700000:az - psv",
     "externalId": null,
     "title": "AZ - PSV",
     "home": "AZ",
     "away": "PSV",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796907600000,
+    "start": 1796906700000,
     "end": 1796913900000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
@@ -1311,15 +1311,15 @@
     ]
   },
   {
-    "id": "sport:match:1796899080000:shelton - alcaraz (finale)",
+    "id": "sport:match:1796901060000:shelton - alcaraz (finale)",
     "externalId": null,
     "title": "Shelton - Alcaraz (Finale)",
     "home": "Shelton",
     "away": "Alcaraz (Finale)",
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1796899080000,
-    "end": 1796908920000,
+    "start": 1796901060000,
+    "end": 1796910840000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
@@ -1345,52 +1345,6 @@
     "end": 1796931600000,
     "status": "aankomend",
     "description": "Vanuit het Skonto Stadium in Riga, Letland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796931600000:fc schalke 04 - borussia dortmund",
-    "externalId": null,
-    "title": "FC Schalke 04 - Borussia Dortmund",
-    "home": "FC Schalke 04",
-    "away": "Borussia Dortmund",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1796931600000,
-    "end": 1796931780000,
-    "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796931780000:az - psv",
-    "externalId": null,
-    "title": "AZ - PSV",
-    "home": "AZ",
-    "away": "PSV",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796931780000,
-    "end": 1796932500000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"

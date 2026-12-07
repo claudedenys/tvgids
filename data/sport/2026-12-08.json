@@ -115,15 +115,15 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796693460000:xykime",
+    "id": "sport:playsports3:1796692980000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796693460000,
-    "end": 1796709600000,
+    "start": 1796692980000,
+    "end": 1796711400000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -345,15 +345,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796718360000:ogmgyh",
+    "id": "sport:playsports4:1796718240000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796718360000,
-    "end": 1796723220000,
+    "start": 1796718240000,
+    "end": 1796723160000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -368,15 +368,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796723220000:ogmgyh",
+    "id": "sport:playsports4:1796723160000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796723220000,
-    "end": 1796728680000,
+    "start": 1796723160000,
+    "end": 1796728620000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -391,15 +391,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796728680000:arbc9d",
+    "id": "sport:playsports4:1796728620000:arbc9d",
     "externalId": null,
     "title": "GP van Qatar: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796728680000,
-    "end": 1796735400000,
+    "start": 1796728620000,
+    "end": 1796735340000,
     "status": "aankomend",
     "description": "Vanaf het Losail International Circuit in Doha, Ad Dawhah, Qatar.",
     "source": "epg",
@@ -414,14 +414,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796735400000:3y5tln",
+    "id": "sport:playsports4:1796735340000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796735400000,
+    "start": 1796735340000,
     "end": 1796741700000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
@@ -448,6 +448,29 @@
     "end": 1796751300000,
     "status": "aankomend",
     "description": "Verslag van de Nitto ATP Finals 2026, gespeeld in Turijn, Italië.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 4"
+    ],
+    "channels": [
+      "Play Sports 4"
+    ],
+    "channelIds": [
+      "playsports4"
+    ]
+  },
+  {
+    "id": "sport:playsports4:1796758800000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796758800000,
+    "end": 1796759400000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -874,14 +897,14 @@
     ]
   },
   {
-    "id": "sport:match:1796687100000:hsv - bayern munchen",
+    "id": "sport:match:1796687040000:hsv - bayern munchen",
     "externalId": null,
     "title": "HSV - Bayern München",
     "home": "HSV",
     "away": "Bayern München",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1796687100000,
+    "start": 1796687040000,
     "end": 1796693280000,
     "status": "aankomend",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
@@ -1127,15 +1150,15 @@
     ]
   },
   {
-    "id": "sport:match:1796687100000:psv - feyenoord",
+    "id": "sport:match:1796686980000:psv - feyenoord",
     "externalId": null,
     "title": "PSV - Feyenoord",
     "home": "PSV",
     "away": "Feyenoord",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796687100000,
-    "end": 1796693460000,
+    "start": 1796686980000,
+    "end": 1796692980000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - Feyenoord uit de 10e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1296,7 +1319,7 @@
     "competition": null,
     "sport": "Basketbal",
     "start": 1796709600000,
-    "end": 1796718360000,
+    "end": 1796718240000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
@@ -1322,52 +1345,6 @@
     "end": 1796758800000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Villarreal CF - Sabah FK, gespeeld in de competitiefase van de UEFA Champions League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796758800000:fc schalke 04 - borussia dortmund",
-    "externalId": null,
-    "title": "FC Schalke 04 - Borussia Dortmund",
-    "home": "FC Schalke 04",
-    "away": "Borussia Dortmund",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1796758800000,
-    "end": 1796759100000,
-    "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796759100000:ajax - fc utrecht",
-    "externalId": null,
-    "title": "Ajax - FC Utrecht",
-    "home": "Ajax",
-    "away": "FC Utrecht",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796759100000,
-    "end": 1796759400000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -1411,7 +1388,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796766900000,
-    "end": 1796767500000,
+    "end": 1796767560000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
@@ -1426,15 +1403,15 @@
     ]
   },
   {
-    "id": "sport:match:1796767500000:limburg united - aalst",
+    "id": "sport:match:1796767560000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1796767500000,
-    "end": 1796776140000,
+    "start": 1796767560000,
+    "end": 1796776260000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",

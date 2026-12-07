@@ -88,11 +88,35 @@
     }
   },
   {
-    "id": "playsports4:1796882400000:ogmgyh",
+    "id": "playsports4:1796882400000:48zb9",
+    "channel": "playsports4",
+    "title": "Geen uitzending",
+    "start": 1796882400000,
+    "end": 1796884320000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:43fa33d0ba5059c324a1dc04d5292eaa2a5270dd",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports4:1796884320000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796882400000,
-    "end": 1796887440000,
+    "start": 1796884320000,
+    "end": 1796889360000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -118,11 +142,11 @@
     }
   },
   {
-    "id": "playsports4:1796887440000:ogmgyh",
+    "id": "playsports4:1796889360000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796887440000,
-    "end": 1796892780000,
+    "start": 1796889360000,
+    "end": 1796894760000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -148,11 +172,11 @@
     }
   },
   {
-    "id": "playsports4:1796892780000:3y5tln",
+    "id": "playsports4:1796894760000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1796892780000,
-    "end": 1796899080000,
+    "start": 1796894760000,
+    "end": 1796901060000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
       "Sport",
@@ -178,11 +202,11 @@
     }
   },
   {
-    "id": "playsports4:1796899080000:10r9e8y",
+    "id": "playsports4:1796901060000:10r9e8y",
     "channel": "playsports4",
     "title": "Tennis: Rolex Paris Masters 2026",
-    "start": 1796899080000,
-    "end": 1796908920000,
+    "start": 1796901060000,
+    "end": 1796910840000,
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "category": [
       "Sport",
@@ -208,10 +232,10 @@
     }
   },
   {
-    "id": "playsports4:1796908920000:arbc9d",
+    "id": "playsports4:1796910840000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1796908920000,
+    "start": 1796910840000,
     "end": 1796917920000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [
@@ -298,63 +322,33 @@
     }
   },
   {
-    "id": "playsports4:1796931600000:11wg5yb",
+    "id": "playsports4:1796931600000:i67pjl",
     "channel": "playsports4",
-    "title": "Bundesliga",
+    "title": "Play Sports Highlights",
     "start": 1796931600000,
-    "end": 1796931780000,
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3A54d47cba65c01d154ae70ad15d3ba0a801e52132/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026120629,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:54d47cba65c01d154ae70ad15d3ba0a801e52132",
-      "episodeName": "FC Schalke 04 - Borussia Dortmund",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
-    }
-  },
-  {
-    "id": "playsports4:1796931780000:1va4v2m",
-    "channel": "playsports4",
-    "title": "Eredivisie",
-    "start": 1796931780000,
     "end": 1796932500000,
-    "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33560755~~2FEP035850992070%2Cimi%3Afcafc9ae2187f58b243caa4f5b9277d6b94b860b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F590398008%2Cimi%3A18b0f1d16bb8d4dcb01e4090d18ab3705555f451/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026120570,
+    "season": 50390000,
+    "episode": 590398008,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33560755~~2FEP035850992070,imi:fcafc9ae2187f58b243caa4f5b9277d6b94b860b",
-      "episodeName": "AZ - PSV",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F590398008,imi:18b0f1d16bb8d4dcb01e4090d18ab3705555f451",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
@@ -422,7 +416,7 @@
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
     "start": 1796940300000,
-    "end": 1796949300000,
+    "end": 1796947500000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [
       "Sport",

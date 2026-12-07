@@ -192,9 +192,32 @@
     "competition": null,
     "sport": null,
     "start": 1796780160000,
-    "end": 1796795700000,
+    "end": 1796796000000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:playsports3:1796825700000:1w47a4n",
+    "externalId": null,
+    "title": "Aflevering 14",
+    "home": null,
+    "away": null,
+    "competition": "UEFA Champions League",
+    "sport": "Voetbal",
+    "start": 1796825700000,
+    "end": 1796827200000,
+    "status": "aankomend",
+    "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -345,15 +368,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796776140000:3y5tln",
+    "id": "sport:playsports4:1796776260000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796776140000,
-    "end": 1796782440000,
+    "start": 1796776260000,
+    "end": 1796782560000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
@@ -368,14 +391,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796782440000:4ttdvr",
+    "id": "sport:playsports4:1796782560000:4ttdvr",
     "externalId": null,
     "title": "Op Mick's Grote Pik",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796782440000,
+    "start": 1796782560000,
     "end": 1796785620000,
     "status": "aankomend",
     "description": "Mick Shagger heeft een zwans waar Manneke pis jaloers op zou zijn. Met zijn grote staaf paalt hij elke dame extra diep. Pixie Pink is extra geil als ze hoort dat Mick haar kutje extra diep gaat opvullen.",
@@ -414,15 +437,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796797800000:ogmgyh",
+    "id": "sport:playsports4:1796798400000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796797800000,
-    "end": 1796802900000,
+    "start": 1796798400000,
+    "end": 1796803200000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -437,15 +460,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796802900000:ogmgyh",
+    "id": "sport:playsports4:1796803200000:ogmgyh",
     "externalId": null,
     "title": "Ostrava: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1796802900000,
-    "end": 1796808240000,
+    "start": 1796803200000,
+    "end": 1796808540000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -460,15 +483,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796808240000:3y5tln",
+    "id": "sport:playsports4:1796808540000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796808240000,
-    "end": 1796814600000,
+    "start": 1796808540000,
+    "end": 1796814900000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
@@ -483,15 +506,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796814600000:f9awoa",
+    "id": "sport:playsports4:1796814900000:f9awoa",
     "externalId": null,
     "title": "Zverev vs Alcaraz",
     "home": null,
     "away": null,
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1796814600000,
-    "end": 1796824200000,
+    "start": 1796814900000,
+    "end": 1796824500000,
     "status": "aankomend",
     "description": "Verslag van de Nitto ATP Finals 2026, gespeeld in Turijn, Italië.",
     "source": "epg",
@@ -506,15 +529,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796824200000:arbc9e",
+    "id": "sport:playsports4:1796824500000:arbc9e",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Motorsport",
-    "start": 1796824200000,
-    "end": 1796828640000,
+    "start": 1796824500000,
+    "end": 1796830440000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -529,17 +552,40 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796828640000:arbc9d",
+    "id": "sport:playsports4:1796830440000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796828640000,
+    "start": 1796830440000,
     "end": 1796837700000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 4"
+    ],
+    "channels": [
+      "Play Sports 4"
+    ],
+    "channelIds": [
+      "playsports4"
+    ]
+  },
+  {
+    "id": "sport:playsports4:1796845200000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796845200000,
+    "end": 1796845800000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -1219,17 +1265,17 @@
     ]
   },
   {
-    "id": "sport:match:1796772300000:feyenoord - ajax",
+    "id": "sport:match:1796772300000:beerschot - krc genk",
     "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
+    "title": "Beerschot - KRC Genk",
+    "home": "Beerschot",
+    "away": "KRC Genk",
+    "competition": null,
     "sport": "Voetbal",
     "start": 1796772300000,
-    "end": 1796779200000,
+    "end": 1796780160000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1242,17 +1288,17 @@
     ]
   },
   {
-    "id": "sport:match:1796795700000:feyenoord - ajax",
+    "id": "sport:match:1796798400000:zulte waregem - cercle brugge",
     "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
+    "title": "Zulte Waregem - Cercle Brugge",
+    "home": "Zulte Waregem",
+    "away": "Cercle Brugge",
+    "competition": null,
     "sport": "Voetbal",
-    "start": 1796795700000,
-    "end": 1796802000000,
+    "start": 1796798400000,
+    "end": 1796805240000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit het Regenboogstadion in Waregem, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1265,17 +1311,17 @@
     ]
   },
   {
-    "id": "sport:match:1796802000000:az - psv",
+    "id": "sport:match:1796805240000:union sg - kvc westerlo",
     "externalId": null,
-    "title": "AZ - PSV",
-    "home": "AZ",
-    "away": "PSV",
-    "competition": "Eredivisie",
+    "title": "Union SG - KVC Westerlo",
+    "home": "Union SG",
+    "away": "KVC Westerlo",
+    "competition": null,
     "sport": "Voetbal",
-    "start": 1796802000000,
-    "end": 1796808300000,
+    "start": 1796805240000,
+    "end": 1796812200000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
+    "description": "Vanuit het Stade Joseph Marien in Vorst, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1288,15 +1334,15 @@
     ]
   },
   {
-    "id": "sport:match:1796808300000:ajax - fc utrecht",
+    "id": "sport:match:1796812200000:ajax - fc utrecht",
     "externalId": null,
     "title": "Ajax - FC Utrecht",
     "home": "Ajax",
     "away": "FC Utrecht",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796808300000,
-    "end": 1796814540000,
+    "start": 1796812200000,
+    "end": 1796818500000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1311,38 +1357,15 @@
     ]
   },
   {
-    "id": "sport:match:1796814540000:feyenoord - ajax",
-    "externalId": null,
-    "title": "Feyenoord - Ajax",
-    "home": "Feyenoord",
-    "away": "Ajax",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796814540000,
-    "end": 1796820840000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Feyenoord - Ajax uit de 14e speelronde van de VriendenLoterij Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:match:1796820840000:az - psv",
+    "id": "sport:match:1796818500000:az - psv",
     "externalId": null,
     "title": "AZ - PSV",
     "home": "AZ",
     "away": "PSV",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796820840000,
-    "end": 1796827200000,
+    "start": 1796818500000,
+    "end": 1796825700000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1403,15 +1426,15 @@
     ]
   },
   {
-    "id": "sport:match:1796767500000:limburg united - aalst",
+    "id": "sport:match:1796767560000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1796767500000,
-    "end": 1796776140000,
+    "start": 1796767560000,
+    "end": 1796776260000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
@@ -1437,52 +1460,6 @@
     "end": 1796845200000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Slovan Bratislava - Shakhtar Donetsk, gespeeld in de competitiefase van de UEFA Champions League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796845200000:fc schalke 04 - borussia dortmund",
-    "externalId": null,
-    "title": "FC Schalke 04 - Borussia Dortmund",
-    "home": "FC Schalke 04",
-    "away": "Borussia Dortmund",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1796845200000,
-    "end": 1796845560000,
-    "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1796845560000:ajax - fc utrecht",
-    "externalId": null,
-    "title": "Ajax - FC Utrecht",
-    "home": "Ajax",
-    "away": "FC Utrecht",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1796845560000,
-    "end": 1796845800000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
