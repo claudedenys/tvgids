@@ -300,153 +300,93 @@
     }
   },
   {
-    "id": "playsports-golf:1796920200000:kta39",
+    "id": "playsports-golf:1796920200000:1fawgds",
     "channel": "playsports-golf",
-    "title": "Ziggo Sport Top 14",
+    "title": "Underdogs",
     "start": 1796920200000,
-    "end": 1796920800000,
-    "description": "De Ziggo Sport Top 14 mooiste slagen op de KLM Open 2026.",
+    "end": 1796923200000,
+    "description": "Met interviews met spelers en ooggetuigen van binnen de touwen.",
     "category": [
       "Sport",
       "Golf"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33216220~~2FEP064529970005%2Cimi%3A321e35f288af863d7a785794c393c38798719bc4/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30552038~~2FEP060830570001%2Cimi%3Afed45b88702f2c8f86bc4258103593e4bea6262c/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 102026,
-    "episode": 2026061005,
+    "season": 30570000,
+    "episode": 2025071601,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33216220~~2FEP064529970005,imi:321e35f288af863d7a785794c393c38798719bc4",
-      "episodeName": "KLM Open",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30552038~~2FEP060830570001,imi:fed45b88702f2c8f86bc4258103593e4bea6262c",
+      "episodeName": "The Untold Story of the 138th Open",
+      "genres": [
+        "Sport",
+        "Golf"
+      ],
+      "productionDate": "2025",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F30451029~~2FSH060830570000"
+    }
+  },
+  {
+    "id": "playsports-golf:1796923200000:g65nby",
+    "channel": "playsports-golf",
+    "title": "Solheim Cup Hoogtepunten",
+    "start": 1796923200000,
+    "end": 1796923800000,
+    "description": "Samenvatting van de Solheim Cup 2026, gespeeld op de Bernardus Golf Course in Cromvoirt, Nederland.",
+    "category": [
+      "Sport",
+      "Golf"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34821229~~2FEP065845690004%2Cimi%3A77d00b46b6bd608e56f627d84fb56a2943b15359/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 2026121004,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34821229~~2FEP065845690004,imi:77d00b46b6bd608e56f627d84fb56a2943b15359",
+      "episodeName": null,
       "genres": [
         "Sport",
         "Golf"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F33216104~~2FSH064529970000"
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F33945116~~2FSH065845690000"
     }
   },
   {
-    "id": "playsports-golf:1796920800000:1oidiqx",
+    "id": "playsports-golf:1796923800000:zzkb3f",
     "channel": "playsports-golf",
-    "title": "PGA Champions Tour Hoogtepunten",
-    "start": 1796920800000,
-    "end": 1796924400000,
-    "description": "Hoogtepunten van de Skechers World Champions Cup, gehouden in de PGA Tour Champions.",
-    "category": [
-      "Sport",
-      "Golf"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34657549~~2FEP036138130158%2Cimi%3A60290162b2e730191870ce661bbd44d05d86047d/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 102026,
-    "episode": 2026120958,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34657549~~2FEP036138130158,imi:60290162b2e730191870ce661bbd44d05d86047d",
-      "episodeName": "Skechers World Champions Cup",
-      "genres": [
-        "Sport",
-        "Golf"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F1dd41e22-12a3-4fcf-b680-4cc67156fcbf"
-    }
-  },
-  {
-    "id": "playsports-golf:1796924400000:16v40h",
-    "channel": "playsports-golf",
-    "title": "UEFA Conference League",
-    "start": 1796924400000,
-    "end": 1796931900000,
-    "description": "Verslag van de wedstrijd Getafe CF - Inter Club d'Escaldes, gespeeld in de competitiefase van de UEFA Conference League.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33434624~~2FEP052089690865%2Cimi%3Afd02b8c047fd2d61ff6492a512c63bf2aafd9049/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 89690000,
-    "episode": 2026121065,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33434624~~2FEP052089690865,imi:fd02b8c047fd2d61ff6492a512c63bf2aafd9049",
-      "episodeName": "Getafe CF - Inter Club d'Escaldes",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F27811245~~2FSH052089690000"
-    }
-  },
-  {
-    "id": "playsports-golf:1796931900000:1xivszf",
-    "channel": "playsports-golf",
-    "title": "UEFA Champions League",
-    "start": 1796931900000,
-    "end": 1796932500000,
-    "description": "Verslag van de wedstrijd Liverpool - FC Porto, gespeeld in de competitiefase van de UEFA Champions League.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33456779~~2FEP021727851454%2Cimi%3A84202ee32c0e286ad29211292d2cb0aefe12ee2b/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 27850000,
-    "episode": 2026120954,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33456779~~2FEP021727851454,imi:84202ee32c0e286ad29211292d2cb0aefe12ee2b",
-      "episodeName": "Liverpool - FC Porto",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fc467eede-e003-4905-a1f6-2c15a4b14182"
-    }
-  },
-  {
-    "id": "playsports-golf:1796932500000:ear1gl",
-    "channel": "playsports-golf",
-    "title": "UEFA Europa League",
-    "start": 1796932500000,
+    "title": "DP World Tour",
+    "start": 1796923800000,
     "end": 1796940000000,
-    "description": "Verslag van de wedstrijd Benfica - OFI Kreta, gespeeld in de competitiefase van de UEFA Europa League.",
+    "description": "Verslag van de derde dag van de Soudal Open, gespeeld in Antwerpen, België.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Golf"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33417459~~2FEP028036721318%2Cimi%3Ad77a8bd2fe6db44f00ab478b580d123a11f82c8f/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F31823495~~2FEP049392790428%2Cimi%3Ab4aeb9b4b136cab5749e006b9abbc5ad51f57b05/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 36720000,
-    "episode": 2026121018,
+    "season": 92790000,
+    "episode": 2026052328,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33417459~~2FEP028036721318,imi:d77a8bd2fe6db44f00ab478b580d123a11f82c8f",
-      "episodeName": "Benfica - OFI Kreta",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F31823495~~2FEP049392790428,imi:b4aeb9b4b136cab5749e006b9abbc5ad51f57b05",
+      "episodeName": "Soudal Open: Dag 3",
       "genres": [
         "Sport",
-        "Voetbal"
+        "Golf"
       ],
       "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F8939f90e-0ecf-4043-9166-2261d34233db"
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F20993758~~2FSH049392790000"
     }
   },
   {

@@ -28,31 +28,33 @@
     }
   },
   {
-    "id": "play6:1796691000000:1ltn7gx",
+    "id": "play6:1796691000000:3tkxx5",
     "channel": "play6",
-    "title": "Wordt aangekondigd",
+    "title": "MIDMID",
     "start": 1796691000000,
     "end": 1796696700000,
-    "description": "De programmering wordt nog aangekondigd.",
+    "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week. Jef Delen.",
     "category": [
-      "Entertainment"
+      "Voetbal",
+      "Sporttalkshow"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba%2Cimi%3A41cb0f0dc10665509a17a2028cdc3b5d833675a3/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34704361~~2FEP037584270198%2Cimi%3A3fd5fe7db7916a47efe44fa4b672b263a033b2f4/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 7,
+    "episode": 9,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba,imi:41cb0f0dc10665509a17a2028cdc3b5d833675a3",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34704361~~2FEP037584270198,imi:3fd5fe7db7916a47efe44fa4b672b263a033b2f4",
+      "episodeName": "Jef Delen",
       "genres": [
-        "Entertainment"
+        "Voetbal",
+        "Sporttalkshow"
       ],
-      "productionDate": null,
+      "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fad4fc248-6d98-4810-992d-0cbd5eff4739"
     }
   },
   {
@@ -148,7 +150,7 @@
     "channel": "play6",
     "title": "Bockies Haardvuur",
     "start": 1796702400000,
-    "end": 1796708700000,
+    "end": 1796708100000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -172,11 +174,39 @@
     }
   },
   {
-    "id": "play6:1796708700000:1k9kjtt",
+    "id": "play6:1796708100000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1796708100000,
+    "end": 1796709900000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A72f9a54967f07ff4f1ff656ce5862d34bed95908/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:72f9a54967f07ff4f1ff656ce5862d34bed95908",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play6:1796709900000:1k9kjtt",
     "channel": "play6",
     "title": "Bar Rescue",
-    "start": 1796708700000,
-    "end": 1796711100000,
+    "start": 1796709900000,
+    "end": 1796712300000,
     "description": "Jon Taffer moet een falende bar in Houston, Texas redden. De eigenaar heeft zijn leven op zijn kop gezet om een bar te kopen in de buurt van een zieke vriend.",
     "category": [
       "Reality"
@@ -200,11 +230,11 @@
     }
   },
   {
-    "id": "play6:1796711100000:r5y6ed",
+    "id": "play6:1796712300000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1796711100000,
-    "end": 1796714400000,
+    "start": 1796712300000,
+    "end": 1796715300000,
     "description": "Rick en zijn team gaan op zoek naar schatten die misschien wel hun gewicht in goud waard zijn. Van scheepswrakstukken tot zonnebrillen, deze waardevolle bezittingen laten het team doen geloven dat ze rijk worden.",
     "category": [
       "Reality",
@@ -230,11 +260,11 @@
     }
   },
   {
-    "id": "play6:1796714400000:19w4f7s",
+    "id": "play6:1796715300000:19w4f7s",
     "channel": "play6",
     "title": "Star Trek: Strange New Worlds",
-    "start": 1796714400000,
-    "end": 1796718900000,
+    "start": 1796715300000,
+    "end": 1796719500000,
     "description": "La'An reist terug in de tijd om een aanslag te voorkomen die de toekomst van de mensheid zal veranderen.",
     "category": [
       "Dramaserie",
@@ -260,11 +290,11 @@
     }
   },
   {
-    "id": "play6:1796718900000:17ymq1k",
+    "id": "play6:1796719500000:17ymq1k",
     "channel": "play6",
     "title": "That '70s Show",
-    "start": 1796718900000,
-    "end": 1796720700000,
+    "start": 1796719500000,
+    "end": 1796721300000,
     "description": "Eric heeft een vieze film gezien en probeert dit na te doen bij Donna. Nadat hij eerlijk is geweest tegen Jackie over waar hij was, besluit Kelso alle leugens en geheimen te vertellen die hij voor haar heeft verborgen.",
     "category": [
       "Sitcom"
@@ -288,11 +318,11 @@
     }
   },
   {
-    "id": "play6:1796720700000:17ymq1k",
+    "id": "play6:1796721300000:17ymq1k",
     "channel": "play6",
     "title": "That '70s Show",
-    "start": 1796720700000,
-    "end": 1796722500000,
+    "start": 1796721300000,
+    "end": 1796723100000,
     "description": "Kitty doet vrijwilligerswerk bij de inzamelingsactie van de kerk en vraagt ​​Red, Eric, Kelso en Hyde om haar te helpen. Jackie en Donna ontdekken hoe gestoord Caroline is en Fez moet een beslissing nemen.",
     "category": [
       "Sitcom"
@@ -316,11 +346,11 @@
     }
   },
   {
-    "id": "play6:1796722500000:48zb9",
+    "id": "play6:1796723100000:48zb9",
     "channel": "play6",
     "title": "Geen uitzending",
-    "start": 1796722500000,
-    "end": 1796726100000,
+    "start": 1796723100000,
+    "end": 1796726700000,
     "description": null,
     "category": [],
     "image": null,
@@ -340,11 +370,11 @@
     }
   },
   {
-    "id": "play6:1796726100000:1apap4f",
+    "id": "play6:1796726700000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1796726100000,
-    "end": 1796727900000,
+    "start": 1796726700000,
+    "end": 1796728500000,
     "description": "Martin vertelt aan Kate dat Charlie en Jennifer weer bij elkaar dreigen te komen en Nolan helpt Ed.",
     "category": [
       "Sitcom"
@@ -368,11 +398,11 @@
     }
   },
   {
-    "id": "play6:1796727900000:1apap4f",
+    "id": "play6:1796728500000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1796727900000,
-    "end": 1796730000000,
+    "start": 1796728500000,
+    "end": 1796730300000,
     "description": "De therapiegroep gaat vrijwillig aan de slag bij een soepkeuken. Ondertussen moet Charlie om leren gaan met het feit dat Kate hun relatie verbroken heeft.",
     "category": [
       "Sitcom"
@@ -396,11 +426,11 @@
     }
   },
   {
-    "id": "play6:1796730000000:1lmrwl3",
+    "id": "play6:1796730300000:1lmrwl3",
     "channel": "play6",
     "title": "Storage Wars",
-    "start": 1796730000000,
-    "end": 1796731800000,
+    "start": 1796730300000,
+    "end": 1796732100000,
     "description": "In Stanton hangt Ivy de komiek uit, maar het apparaatje in zijn container is geen grap. Brandi en Jarrod zorgen dat wat ze vinden in hun container daar niet blijft. Kenny's vintage entertainment is een goed excuus om een tv-presentator te ontmoeten.",
     "category": [
       "Reality",
@@ -426,11 +456,11 @@
     }
   },
   {
-    "id": "play6:1796731800000:1lmrwl3",
+    "id": "play6:1796732100000:1lmrwl3",
     "channel": "play6",
     "title": "Storage Wars",
-    "start": 1796731800000,
-    "end": 1796733600000,
+    "start": 1796732100000,
+    "end": 1796733900000,
     "description": "North Long Beach haalt niet bepaald het beste uit de kopers, maar ze slagen er wel in om een bijdrage te leveren aan het goede doel. Brandi en Jarrod geven veel te veel uit, maar zien hun rijkdom toenemen.",
     "category": [
       "Reality",
@@ -456,11 +486,11 @@
     }
   },
   {
-    "id": "play6:1796733600000:oujlb",
+    "id": "play6:1796733900000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1796733600000,
-    "end": 1796737200000,
+    "start": 1796733900000,
+    "end": 1796737500000,
     "description": "De politie heeft geen aanknopingspunten nadat alleenstaande moeder Laura Ackerson op een ochtend naar haar werk vertrekt en vervolgens niet meer terugkeert. Ze raadplegen daarom bewakingscamera's in een poging haar op te sporen.",
     "category": [
       "Docu",
@@ -486,10 +516,10 @@
     }
   },
   {
-    "id": "play6:1796737200000:1k9kjtt",
+    "id": "play6:1796737500000:1k9kjtt",
     "channel": "play6",
     "title": "Bar Rescue",
-    "start": 1796737200000,
+    "start": 1796737500000,
     "end": 1796740500000,
     "description": "Jon Taffer reist naar Kenosha, Wisconsin, om een al lang bestaande bar te redden waarvan de eigenaar de zaak de afgelopen dertig jaar niet heeft vernieuwd.",
     "category": [
@@ -604,7 +634,7 @@
     "channel": "play6",
     "title": "Anger Management",
     "start": 1796747700000,
-    "end": 1796749500000,
+    "end": 1796749200000,
     "description": "Charlie en Kate proberen hun seksuele driften onder controle te krijgen. Ondertussen start Lacey bij haar nieuwe baan als vertegenwoordiger van de farmaceutische industrie.",
     "category": [
       "Sitcom"
@@ -628,10 +658,10 @@
     }
   },
   {
-    "id": "play6:1796749500000:1apap4f",
+    "id": "play6:1796749200000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1796749500000,
+    "start": 1796749200000,
     "end": 1796751300000,
     "description": "Charlie start een 'friends-with-benefits' relatie met Tracy, een jonge en knappe vrouw. Het is echter de vraag of ze wel helemaal eerlijk tegen hem is.",
     "category": [

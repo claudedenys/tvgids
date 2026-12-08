@@ -1,69 +1,15 @@
 [
   {
-    "id": "playsports1:1796854800000:1prlzbg",
-    "channel": "playsports1",
-    "title": "Premier League",
-    "start": 1796854800000,
-    "end": 1796861220000,
-    "description": "Vanuit Stamford Bridge in Londen, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562%2Cimi%3A91141064659970ac4d77bba54f85e3259bb1ffc6/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026120562,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562,imi:91141064659970ac4d77bba54f85e3259bb1ffc6",
-      "episodeName": "Chelsea - Liverpool",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports1:1796861220000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1796861220000,
-    "end": 1796862300000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:8c5aa7873a7fcef22b69e58e3ddf335a4809d284",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1796862300000:xykime",
+    "id": "playsports1:1796860740000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1796862300000,
-    "end": 1796882400000,
+    "start": 1796860740000,
+    "end": 1796880900000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A04a4189350d6a06efa59231a77c7b9e2f4caa2dd/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A2010393cff0ac83f1c51800225dfd77bae30333e/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -71,7 +17,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:04a4189350d6a06efa59231a77c7b9e2f4caa2dd",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:2010393cff0ac83f1c51800225dfd77bae30333e",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -82,10 +28,10 @@
     }
   },
   {
-    "id": "playsports1:1796882400000:48zb9",
+    "id": "playsports1:1796880900000:48zb9",
     "channel": "playsports1",
     "title": "Geen uitzending",
-    "start": 1796882400000,
+    "start": 1796880900000,
     "end": 1796883900000,
     "description": null,
     "category": [],
@@ -110,7 +56,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796883900000,
-    "end": 1796890140000,
+    "end": 1796890500000,
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "category": [
       "Sport",
@@ -136,17 +82,17 @@
     }
   },
   {
-    "id": "playsports1:1796890140000:1prlzbg",
+    "id": "playsports1:1796890500000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796890140000,
-    "end": 1796896500000,
+    "start": 1796890500000,
+    "end": 1796896800000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554%2Cimi%3A0832ce510add1cdd04bfa38d2f5815ac2c9b37a7/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554%2Cimi%3A2b3087d746985f93f78eb457eb2be6f54e6e2224/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -154,7 +100,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554,imi:0832ce510add1cdd04bfa38d2f5815ac2c9b37a7",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584967~~2FEP033946612554,imi:2b3087d746985f93f78eb457eb2be6f54e6e2224",
       "episodeName": "Newcastle United - Manchester United",
       "genres": [
         "Sport",
@@ -166,26 +112,26 @@
     }
   },
   {
-    "id": "playsports1:1796896500000:1prlzbg",
+    "id": "playsports1:1796896800000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796896500000,
+    "start": 1796896800000,
     "end": 1796903100000,
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33584784~~2FEP033946612546%2Cimi%3A539be75e93a9730ef411e4e387544fa764472075/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560%2Cimi%3A8c62e9bda788f4377e34fd41c5666044bdc73126/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
-    "episode": 2026120246,
+    "episode": 2026120560,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33584784~~2FEP033946612546,imi:539be75e93a9730ef411e4e387544fa764472075",
-      "episodeName": "Brentford - Arsenal",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560,imi:8c62e9bda788f4377e34fd41c5666044bdc73126",
+      "episodeName": "Aston Villa - Crystal Palace",
       "genres": [
         "Sport",
         "Voetbal"
@@ -296,16 +242,16 @@
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073%2Cimi%3Aae6034f80fedb629722fc5737a69916e82c08e84/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076%2Cimi%3A8445a9e06bc760798be1faaef368b5bd18beaa72/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 102026,
-    "episode": 88,
+    "episode": 90,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073,imi:ae6034f80fedb629722fc5737a69916e82c08e84",
-      "episodeName": "Aflevering 88",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:8445a9e06bc760798be1faaef368b5bd18beaa72",
+      "episodeName": "Aflevering 90",
       "genres": [
         "Sport",
         "Voetbal"
@@ -350,7 +296,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1796928600000,
-    "end": 1796935800000,
+    "end": 1796935200000,
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "category": [
       "Sport",
@@ -376,17 +322,17 @@
     }
   },
   {
-    "id": "playsports1:1796935800000:1prlzbg",
+    "id": "playsports1:1796935200000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796935800000,
-    "end": 1796943000000,
+    "start": 1796935200000,
+    "end": 1796941800000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556%2Cimi%3Af19e602e030e8436ab82d841a0bf959eee1ebb87/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556%2Cimi%3Aa5ac8e13bc9274d7eadf2242549d122059667c9d/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -394,7 +340,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556,imi:f19e602e030e8436ab82d841a0bf959eee1ebb87",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556,imi:a5ac8e13bc9274d7eadf2242549d122059667c9d",
       "episodeName": "Newcastle United - Sunderland",
       "genres": [
         "Sport",
@@ -406,17 +352,17 @@
     }
   },
   {
-    "id": "playsports1:1796943000000:1prlzbg",
+    "id": "playsports1:1796941800000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796943000000,
-    "end": 1796949000000,
+    "start": 1796941800000,
+    "end": 1796947800000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A058b67b22cc921b1126cbba6bddaee7f825129cf/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3Aecd89d2b25e40171c5a56b66ea2439d61ee621b5/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -424,7 +370,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:058b67b22cc921b1126cbba6bddaee7f825129cf",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:ecd89d2b25e40171c5a56b66ea2439d61ee621b5",
       "episodeName": "Tottenham Hotspur - Arsenal",
       "genres": [
         "Sport",

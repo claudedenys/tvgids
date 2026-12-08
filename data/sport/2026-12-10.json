@@ -1,14 +1,14 @@
 [
   {
-    "id": "sport:playsports1:1796862300000:xykime",
+    "id": "sport:playsports1:1796860740000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796862300000,
-    "end": 1796882400000,
+    "start": 1796860740000,
+    "end": 1796880900000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -48,7 +48,7 @@
   {
     "id": "sport:playsports1:1796922000000:amnfa6",
     "externalId": null,
-    "title": "Aflevering 88",
+    "title": "Aflevering 90",
     "home": null,
     "away": null,
     "competition": "Premier League",
@@ -192,7 +192,7 @@
     "competition": null,
     "sport": null,
     "start": 1796866560000,
-    "end": 1796882400000,
+    "end": 1796883300000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -309,7 +309,7 @@
     "start": 1796943300000,
     "end": 1796944800000,
     "status": "aankomend",
-    "description": "Samenvattingen van alle wedstrijden uit de UEFA Europa League en UEFA Conference League.",
+    "description": "Samenvattingen van alle wedstrijden uit de Europa League en Conference League.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -851,17 +851,17 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1796920200000:kta39",
+    "id": "sport:playsports-golf:1796920200000:1fawgds",
     "externalId": null,
-    "title": "KLM Open",
+    "title": "The Untold Story of the 138th Open",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Golf",
     "start": 1796920200000,
-    "end": 1796920800000,
+    "end": 1796923200000,
     "status": "aankomend",
-    "description": "De Ziggo Sport Top 14 mooiste slagen op de KLM Open 2026.",
+    "description": "Met interviews met spelers en ooggetuigen van binnen de touwen.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -874,17 +874,40 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1796920800000:1oidiqx",
+    "id": "sport:playsports-golf:1796923200000:g65nby",
     "externalId": null,
-    "title": "Skechers World Champions Cup",
+    "title": "Solheim Cup Hoogtepunten",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Golf",
-    "start": 1796920800000,
-    "end": 1796924400000,
+    "start": 1796923200000,
+    "end": 1796923800000,
     "status": "aankomend",
-    "description": "Hoogtepunten van de Skechers World Champions Cup, gehouden in de PGA Tour Champions.",
+    "description": "Samenvatting van de Solheim Cup 2026, gespeeld op de Bernardus Golf Course in Cromvoirt, Nederland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:playsports-golf:1796923800000:zzkb3f",
+    "externalId": null,
+    "title": "Soudal Open: Dag 3",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Golf",
+    "start": 1796923800000,
+    "end": 1796940000000,
+    "status": "aankomend",
+    "description": "Verslag van de derde dag van de Soudal Open, gespeeld in Antwerpen, België.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -920,29 +943,6 @@
     ]
   },
   {
-    "id": "sport:match:1796854800000:chelsea - liverpool",
-    "externalId": null,
-    "title": "Chelsea - Liverpool",
-    "home": "Chelsea",
-    "away": "Liverpool",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1796854800000,
-    "end": 1796861220000,
-    "status": "aankomend",
-    "description": "Vanuit Stamford Bridge in Londen, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
     "id": "sport:match:1796883900000:liverpool - sunderland",
     "externalId": null,
     "title": "Liverpool - Sunderland",
@@ -951,7 +951,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796883900000,
-    "end": 1796890140000,
+    "end": 1796890500000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
@@ -966,15 +966,15 @@
     ]
   },
   {
-    "id": "sport:match:1796890140000:newcastle united - manchester united",
+    "id": "sport:match:1796890500000:newcastle united - manchester united",
     "externalId": null,
     "title": "Newcastle United - Manchester United",
     "home": "Newcastle United",
     "away": "Manchester United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796890140000,
-    "end": 1796896500000,
+    "start": 1796890500000,
+    "end": 1796896800000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
@@ -989,17 +989,17 @@
     ]
   },
   {
-    "id": "sport:match:1796896500000:brentford - arsenal",
+    "id": "sport:match:1796896800000:aston villa - crystal palace",
     "externalId": null,
-    "title": "Brentford - Arsenal",
-    "home": "Brentford",
-    "away": "Arsenal",
+    "title": "Aston Villa - Crystal Palace",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796896500000,
+    "start": 1796896800000,
     "end": 1796903100000,
     "status": "aankomend",
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1066,7 +1066,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796928600000,
-    "end": 1796935800000,
+    "end": 1796935200000,
     "status": "aankomend",
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "source": "epg",
@@ -1081,15 +1081,15 @@
     ]
   },
   {
-    "id": "sport:match:1796935800000:newcastle united - sunderland",
+    "id": "sport:match:1796935200000:newcastle united - sunderland",
     "externalId": null,
     "title": "Newcastle United - Sunderland",
     "home": "Newcastle United",
     "away": "Sunderland",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796935800000,
-    "end": 1796943000000,
+    "start": 1796935200000,
+    "end": 1796941800000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
@@ -1104,15 +1104,15 @@
     ]
   },
   {
-    "id": "sport:match:1796943000000:tottenham hotspur - arsenal",
+    "id": "sport:match:1796941800000:tottenham hotspur - arsenal",
     "externalId": null,
     "title": "Tottenham Hotspur - Arsenal",
     "home": "Tottenham Hotspur",
     "away": "Arsenal",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796943000000,
-    "end": 1796949000000,
+    "start": 1796941800000,
+    "end": 1796947800000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "source": "epg",
@@ -1127,14 +1127,14 @@
     ]
   },
   {
-    "id": "sport:match:1796858700000:rsc charleroi - stvv",
+    "id": "sport:match:1796859300000:rsc charleroi - stvv",
     "externalId": null,
     "title": "RSC Charleroi - STVV",
     "home": "RSC Charleroi",
     "away": "STVV",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1796858700000,
+    "start": 1796859300000,
     "end": 1796866560000,
     "status": "aankomend",
     "description": "Vanuit het Stade du Pays de Charleroi Stadion in Charleroi, België.",
@@ -1150,15 +1150,15 @@
     ]
   },
   {
-    "id": "sport:match:1796883600000:raal la louviere - standard",
+    "id": "sport:match:1796883300000:raal la louviere - standard",
     "externalId": null,
     "title": "RAAL La Louvière - Standard",
     "home": "RAAL La Louvière",
     "away": "Standard",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1796883600000,
-    "end": 1796892900000,
+    "start": 1796883300000,
+    "end": 1796892600000,
     "status": "aankomend",
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "source": "epg",
@@ -1173,14 +1173,14 @@
     ]
   },
   {
-    "id": "sport:match:1796892900000:royal antwerp fc - oh leuven",
+    "id": "sport:match:1796892600000:royal antwerp fc - oh leuven",
     "externalId": null,
     "title": "Royal Antwerp FC - OH Leuven",
     "home": "Royal Antwerp FC",
     "away": "OH Leuven",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1796892900000,
+    "start": 1796892600000,
     "end": 1796899800000,
     "status": "aankomend",
     "description": "Vanuit het Bosuilstadion in Antwerpen, België.",
@@ -1227,7 +1227,7 @@
     "competition": "Eredivisie",
     "sport": "Voetbal",
     "start": 1796906700000,
-    "end": 1796913900000,
+    "end": 1796914200000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1242,14 +1242,14 @@
     ]
   },
   {
-    "id": "sport:match:1796913900000:ajax - fc utrecht",
+    "id": "sport:match:1796914200000:ajax - fc utrecht",
     "externalId": null,
     "title": "Ajax - FC Utrecht",
     "home": "Ajax",
     "away": "FC Utrecht",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796913900000,
+    "start": 1796914200000,
     "end": 1796920200000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
@@ -1344,7 +1344,7 @@
     "start": 1796924400000,
     "end": 1796931600000,
     "status": "aankomend",
-    "description": "Vanuit het Skonto Stadium in Riga, Letland.",
+    "description": "Verslag van de wedstrijd Riga FC - Atalanta, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -1413,7 +1413,7 @@
     "start": 1796932500000,
     "end": 1796939700000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijden gespeeld in de UEFA Conference League.",
+    "description": "Verslag van de wedstrijd FC Thun - KAA Gent, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
     "platforms": [
       "Play Sports 5"
@@ -1437,75 +1437,6 @@
     "end": 1796878800000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd New York Golf Club - Atlanta Drive GC, gespeeld in de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:match:1796924400000:getafe cf - inter club d'escaldes",
-    "externalId": null,
-    "title": "Getafe CF - Inter Club d'Escaldes",
-    "home": "Getafe CF",
-    "away": "Inter Club d'Escaldes",
-    "competition": "UEFA Conference League",
-    "sport": "Voetbal",
-    "start": 1796924400000,
-    "end": 1796931900000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Getafe CF - Inter Club d'Escaldes, gespeeld in de competitiefase van de UEFA Conference League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:match:1796931900000:liverpool - fc porto",
-    "externalId": null,
-    "title": "Liverpool - FC Porto",
-    "home": "Liverpool",
-    "away": "FC Porto",
-    "competition": "UEFA Champions League",
-    "sport": "Voetbal",
-    "start": 1796931900000,
-    "end": 1796932500000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Liverpool - FC Porto, gespeeld in de competitiefase van de UEFA Champions League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:match:1796932500000:benfica - ofi kreta",
-    "externalId": null,
-    "title": "Benfica - OFI Kreta",
-    "home": "Benfica",
-    "away": "OFI Kreta",
-    "competition": "UEFA Europa League",
-    "sport": "Voetbal",
-    "start": 1796932500000,
-    "end": 1796940000000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Benfica - OFI Kreta, gespeeld in de competitiefase van de UEFA Europa League.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"

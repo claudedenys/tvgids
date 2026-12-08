@@ -134,7 +134,7 @@
     "channel": "vtm4",
     "title": "MacGyver",
     "start": 1796820900000,
-    "end": 1796824800000,
+    "end": 1796824500000,
     "description": "MacGyver zoekt in de bayou naar een afvallige agent die Thorntons ex-vrouw en zoon vasthoudt.",
     "category": [
       "Dramaserie",
@@ -160,10 +160,10 @@
     }
   },
   {
-    "id": "vtm4:1796824800000:chrecj",
+    "id": "vtm4:1796824500000:chrecj",
     "channel": "vtm4",
     "title": "MacGyver",
-    "start": 1796824800000,
+    "start": 1796824500000,
     "end": 1796828100000,
     "description": "MacGyver helpt een Russische overloper om asiel aan te vragen in de VS. Penny Parker, die enkele dagen bij MacGyver logeert, komt bij toeval een moordcomplot op het spoor.",
     "category": [
@@ -374,7 +374,7 @@
     "channel": "vtm4",
     "title": "The Naked Gun 2 1/2: The Smell of Fear",
     "start": 1796850900000,
-    "end": 1796856600000,
+    "end": 1796857200000,
     "description": "De prettig gestoorde Californische politie-inspecteur Frank Drebin probeert een bende corrupte energiehandelaren te ontmaskeren.",
     "category": [
       "Film",
@@ -397,36 +397,6 @@
       "productionDate": "1991",
       "isSportsTeamEvent": false,
       "parentSeriesId": null
-    }
-  },
-  {
-    "id": "vtm4:1796856600000:1blf6zg",
-    "channel": "vtm4",
-    "title": "All New Traffic Cops",
-    "start": 1796856600000,
-    "end": 1796860200000,
-    "description": "Tijdens een drukke voorjaarsvakantie krijgt de verkeerspolitie te maken met de gevolgen van drank en drugs. Een gevaarlijke dronken bestuurder leidt de verkeersagenten op een twintig minuten durende achtervolging door drukke gebieden.",
-    "category": [
-      "Misdaad",
-      "Auto's"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F21680084~~2FEP030735070106%2Cimi%3A067f5f241962ef78b12462452aac317f8fd6e879/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 11,
-    "episode": 3,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F21680084~~2FEP030735070106,imi:067f5f241962ef78b12462452aac317f8fd6e879",
-      "episodeName": "Aflevering 3",
-      "genres": [
-        "Misdaad",
-        "Auto's"
-      ],
-      "productionDate": "2022",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0d37c7fc-a153-4de9-8619-3a82d3001dde"
     }
   }
 ]

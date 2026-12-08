@@ -34,7 +34,7 @@
     "channel": "play6",
     "title": "The Paddock",
     "start": 1796777700000,
-    "end": 1796782200000,
+    "end": 1796781600000,
     "description": "In de Formule 1-podcast The Paddock fileren Dennis Xhaët en Sam Dejonghe het hele raceweekend. Dat doen ze telkens samen met extra kenner, specialist of liefhebber van de autosport.",
     "category": [
       "Sport",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play6:1796782200000:1bppwog",
+    "id": "play6:1796781600000:1bppwog",
     "channel": "play6",
     "title": "Blue Bloods",
-    "start": 1796782200000,
-    "end": 1796785800000,
+    "start": 1796781600000,
+    "end": 1796784300000,
     "description": "Eddie's voormalige partner keert terug en beschuldigt een officier van buitensporig geweld. Danny en Baez botsen met een onrustig pleegkind dat centraal staat in hun laatste onderzoek. Erin moet een moeilijke beslissing nemen over haar campagne.",
     "category": [
       "Misdaaddrama",
@@ -87,6 +87,34 @@
       "productionDate": "2022",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fcfcd8323-ced7-4fce-abb9-11ed2eae6c41"
+    }
+  },
+  {
+    "id": "play6:1796784300000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1796784300000,
+    "end": 1796785800000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A785ae5cc1d33a9f3a95063b16fc8fed0697800ee/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:785ae5cc1d33a9f3a95063b16fc8fed0697800ee",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

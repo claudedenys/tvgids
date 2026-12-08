@@ -1,16 +1,16 @@
 [
   {
-    "id": "playsports1:1796943000000:1prlzbg",
+    "id": "playsports1:1796941800000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796943000000,
-    "end": 1796949000000,
+    "start": 1796941800000,
+    "end": 1796947800000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A058b67b22cc921b1126cbba6bddaee7f825129cf/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3Aecd89d2b25e40171c5a56b66ea2439d61ee621b5/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -18,7 +18,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:058b67b22cc921b1126cbba6bddaee7f825129cf",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:ecd89d2b25e40171c5a56b66ea2439d61ee621b5",
       "episodeName": "Tottenham Hotspur - Arsenal",
       "genres": [
         "Sport",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "playsports1:1796949000000:48zb9",
+    "id": "playsports1:1796947800000:48zb9",
     "channel": "playsports1",
     "title": "Geen uitzending",
-    "start": 1796949000000,
+    "start": 1796947800000,
     "end": 1796950260000,
     "description": null,
     "category": [],
@@ -58,7 +58,7 @@
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1796950260000,
-    "end": 1796968500000,
+    "end": 1796968800000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -82,11 +82,35 @@
     }
   },
   {
-    "id": "playsports1:1796968500000:1prlzbg",
+    "id": "playsports1:1796968800000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1796968800000,
+    "end": 1796970900000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:ac0f483452ee31215d6a0533865bd3083cf9d1e8",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1796970900000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796968500000,
-    "end": 1796975700000,
+    "start": 1796970900000,
+    "end": 1796977500000,
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "category": [
       "Sport",
@@ -112,11 +136,11 @@
     }
   },
   {
-    "id": "playsports1:1796975700000:1prlzbg",
+    "id": "playsports1:1796977500000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796975700000,
-    "end": 1796982900000,
+    "start": 1796977500000,
+    "end": 1796984100000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -142,11 +166,11 @@
     }
   },
   {
-    "id": "playsports1:1796982900000:1prlzbg",
+    "id": "playsports1:1796984100000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796982900000,
-    "end": 1796988900000,
+    "start": 1796984100000,
+    "end": 1796990100000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
@@ -169,30 +193,6 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports1:1796988900000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1796988900000,
-    "end": 1796990100000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:ac0f483452ee31215d6a0533865bd3083cf9d1e8",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
     }
   },
   {
@@ -440,7 +440,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1797025800000,
-    "end": 1797031800000,
+    "end": 1797026700000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
@@ -456,6 +456,36 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:bf36a171fb5d5d603e14510d68bcaf08b1d08a01",
       "episodeName": "Tottenham Hotspur - Arsenal",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797026700000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1797026700000,
+    "end": 1797032880000,
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560%2Cimi%3Aeeca0db0987f5d15b9c5dbdbaa517fd96203d686/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026120560,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560,imi:eeca0db0987f5d15b9c5dbdbaa517fd96203d686",
+      "episodeName": "Aston Villa - Crystal Palace",
       "genres": [
         "Sport",
         "Voetbal"
