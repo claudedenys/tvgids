@@ -1,16 +1,16 @@
 [
   {
-    "id": "playsports1:1796941800000:1prlzbg",
+    "id": "playsports1:1796941320000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796941800000,
-    "end": 1796947800000,
+    "start": 1796941320000,
+    "end": 1796947320000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3Aecd89d2b25e40171c5a56b66ea2439d61ee621b5/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A919518759dd696b1903e3b59ad47ca80c5c693e3/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -18,7 +18,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:ecd89d2b25e40171c5a56b66ea2439d61ee621b5",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:919518759dd696b1903e3b59ad47ca80c5c693e3",
       "episodeName": "Tottenham Hotspur - Arsenal",
       "genres": [
         "Sport",
@@ -30,40 +30,46 @@
     }
   },
   {
-    "id": "playsports1:1796947800000:48zb9",
+    "id": "playsports1:1796947320000:1prlzbg",
     "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1796947800000,
-    "end": 1796950260000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "title": "Premier League",
+    "start": 1796947320000,
+    "end": 1796953560000,
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560%2Cimi%3A45afb8b35286b883730c14642e2eee84aa9bcbf9/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 46610000,
+    "episode": 2026120560,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:699588ad569ce5818cf8e5e0975858b6277291ea",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560,imi:45afb8b35286b883730c14642e2eee84aa9bcbf9",
+      "episodeName": "Aston Villa - Crystal Palace",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
     }
   },
   {
-    "id": "playsports1:1796950260000:xykime",
+    "id": "playsports1:1796953560000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1796950260000,
-    "end": 1796968800000,
+    "start": 1796953560000,
+    "end": 1796968080000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3Ac56427d3cea647cda70e68afa1e2264b27372e41/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3Af51fc25493d90be8cefef8955c1edcbeffff6dc2/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -71,7 +77,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:c56427d3cea647cda70e68afa1e2264b27372e41",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:f51fc25493d90be8cefef8955c1edcbeffff6dc2",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -82,41 +88,17 @@
     }
   },
   {
-    "id": "playsports1:1796968800000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1796968800000,
-    "end": 1796970900000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:ac0f483452ee31215d6a0533865bd3083cf9d1e8",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1796970900000:1prlzbg",
+    "id": "playsports1:1796968080000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796970900000,
-    "end": 1796977500000,
+    "start": 1796968080000,
+    "end": 1796974500000,
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562%2Cimi%3A94e3d3fc438cb95ca9d1cfcb1c34b2a8ce7fee63/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562%2Cimi%3A8b03b9f9f03c6f3d0894348b47eb49a886915a8a/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -124,7 +106,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562,imi:94e3d3fc438cb95ca9d1cfcb1c34b2a8ce7fee63",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585071~~2FEP033946612562,imi:8b03b9f9f03c6f3d0894348b47eb49a886915a8a",
       "episodeName": "Chelsea - Liverpool",
       "genres": [
         "Sport",
@@ -136,17 +118,17 @@
     }
   },
   {
-    "id": "playsports1:1796977500000:1prlzbg",
+    "id": "playsports1:1796974500000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796977500000,
-    "end": 1796984100000,
+    "start": 1796974500000,
+    "end": 1796980980000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556%2Cimi%3A7e55a575885f95a520c3e991689e5e1abbb61831/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556%2Cimi%3A9ca4d47cd98486bb16c51203bc231e5d59f6c653/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -154,7 +136,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556,imi:7e55a575885f95a520c3e991689e5e1abbb61831",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556,imi:9ca4d47cd98486bb16c51203bc231e5d59f6c653",
       "episodeName": "Newcastle United - Sunderland",
       "genres": [
         "Sport",
@@ -166,17 +148,17 @@
     }
   },
   {
-    "id": "playsports1:1796984100000:1prlzbg",
+    "id": "playsports1:1796980980000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1796984100000,
-    "end": 1796990100000,
+    "start": 1796980980000,
+    "end": 1796987040000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A86a13d15b67fc5c2b79b54b9ec53f03b862da622/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A8c233d63873b36395c29986e2f59f8d18fd4441b/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -184,7 +166,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:86a13d15b67fc5c2b79b54b9ec53f03b862da622",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:8c233d63873b36395c29986e2f59f8d18fd4441b",
       "episodeName": "Tottenham Hotspur - Arsenal",
       "genres": [
         "Sport",
@@ -196,17 +178,17 @@
     }
   },
   {
-    "id": "playsports1:1796990100000:11wg5yb",
+    "id": "playsports1:1796987040000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1796990100000,
-    "end": 1796996340000,
+    "start": 1796987040000,
+    "end": 1796993340000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131%2Cimi%3Aa5b9c99fa960ff063f2dceded5d1db33d6483009/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131%2Cimi%3Af5f83c404dcf08b081f75a8318c8bced5c269870/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -214,7 +196,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131,imi:a5b9c99fa960ff063f2dceded5d1db33d6483009",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131,imi:f5f83c404dcf08b081f75a8318c8bced5c269870",
       "episodeName": "Bayern Munich vs. SC Paderborn",
       "genres": [
         "Sport",
@@ -226,17 +208,47 @@
     }
   },
   {
-    "id": "playsports1:1796996340000:11wg5yb",
+    "id": "playsports1:1796993340000:amnfa6",
+    "channel": "playsports1",
+    "title": "Premier League Review",
+    "start": 1796993340000,
+    "end": 1796996460000,
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076%2Cimi%3Ab40b90194e542adef685e865a470fe10e30855b9/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 90,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:b40b90194e542adef685e865a470fe10e30855b9",
+      "episodeName": "Aflevering 90",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
+    }
+  },
+  {
+    "id": "playsports1:1796996460000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1796996340000,
-    "end": 1797002700000,
+    "start": 1796996460000,
+    "end": 1797002880000,
     "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928%2Cimi%3A83360f76d0b738a15794ae0d32fd8aa6436dcbc3/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928%2Cimi%3Afaccc4895b82a22f9efde783680c57ff590107b0/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -244,7 +256,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928,imi:83360f76d0b738a15794ae0d32fd8aa6436dcbc3",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928,imi:faccc4895b82a22f9efde783680c57ff590107b0",
       "episodeName": "Eintracht Frankfurt - Werder Bremen",
       "genres": [
         "Sport",
@@ -256,17 +268,17 @@
     }
   },
   {
-    "id": "playsports1:1797002700000:11wg5yb",
+    "id": "playsports1:1797002880000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1797002700000,
-    "end": 1797009000000,
+    "start": 1797002880000,
+    "end": 1797009120000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3Acb809814d11190ec1226b5c0670c9e3f0b1aa36b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3Affcd81ed9e258f4621f47522e8fba666978e6948/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -274,7 +286,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:cb809814d11190ec1226b5c0670c9e3f0b1aa36b",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:ffcd81ed9e258f4621f47522e8fba666978e6948",
       "episodeName": "FC Schalke 04 - Borussia Dortmund",
       "genres": [
         "Sport",
@@ -286,17 +298,17 @@
     }
   },
   {
-    "id": "playsports1:1797009000000:fly4em",
+    "id": "playsports1:1797009120000:fly4em",
     "channel": "playsports1",
     "title": "Bundesliga Highlights",
-    "start": 1797009000000,
+    "start": 1797009120000,
     "end": 1797012300000,
     "description": "Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34725069~~2FEP050961140070%2Cimi%3A3015ec10bd23c728307b02af096ba0309da3b74b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34725069~~2FEP050961140070%2Cimi%3Ab19a0bd775506a93d279f8c21fee02888a360d90/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 102026,
@@ -304,7 +316,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34725069~~2FEP050961140070,imi:3015ec10bd23c728307b02af096ba0309da3b74b",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34725069~~2FEP050961140070,imi:b19a0bd775506a93d279f8c21fee02888a360d90",
       "episodeName": "Aflevering 12",
       "genres": [
         "Sport",
@@ -320,22 +332,22 @@
     "channel": "playsports1",
     "title": "Premier League Review",
     "start": 1797012300000,
-    "end": 1797015600000,
+    "end": 1797015420000,
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073%2Cimi%3A6b1ec2a106ea548038269e0796eeeff434e9713d/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076%2Cimi%3A505c0599f89f039c60ad13e40e261a601967e8e9/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 102026,
-    "episode": 88,
+    "episode": 90,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073,imi:6b1ec2a106ea548038269e0796eeeff434e9713d",
-      "episodeName": "Aflevering 88",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:505c0599f89f039c60ad13e40e261a601967e8e9",
+      "episodeName": "Aflevering 90",
       "genres": [
         "Sport",
         "Voetbal"
@@ -346,17 +358,17 @@
     }
   },
   {
-    "id": "playsports1:1797015600000:1spiq9g",
+    "id": "playsports1:1797015420000:1spiq9g",
     "channel": "playsports1",
     "title": "Bundesliga Weekly",
-    "start": 1797015600000,
+    "start": 1797015420000,
     "end": 1797017100000,
     "description": "Wekelijkse voorbeschouwing met alle relevante informatie over aankomende wedstrijden en het laatste nieuws uit de Bundesliga.",
     "category": [
       "Sporttalkshow",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34702089~~2FEP039508280222%2Cimi%3A5914bf3b050070297b98933e2f5b2184560f8787/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34702089~~2FEP039508280222%2Cimi%3Ae0f1c82a695564b21bdf1c410df11e0f5c4e7930/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 12,
@@ -364,7 +376,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34702089~~2FEP039508280222,imi:5914bf3b050070297b98933e2f5b2184560f8787",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34702089~~2FEP039508280222,imi:e0f1c82a695564b21bdf1c410df11e0f5c4e7930",
       "episodeName": "Aflevering 15",
       "genres": [
         "Sporttalkshow",
@@ -440,7 +452,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1797025800000,
-    "end": 1797026700000,
+    "end": 1797026580000,
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "category": [
       "Sport",
@@ -456,6 +468,36 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:bf36a171fb5d5d603e14510d68bcaf08b1d08a01",
       "episodeName": "Tottenham Hotspur - Arsenal",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797026580000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1797026580000,
+    "end": 1797026700000,
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560%2Cimi%3A64c674209c197d98d3ed93822915b3dbcb64d24a/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026120560,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560,imi:64c674209c197d98d3ed93822915b3dbcb64d24a",
+      "episodeName": "Aston Villa - Crystal Palace",
       "genres": [
         "Sport",
         "Voetbal"

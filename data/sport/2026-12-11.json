@@ -1,14 +1,14 @@
 [
   {
-    "id": "sport:playsports1:1796950260000:xykime",
+    "id": "sport:playsports1:1796953560000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796950260000,
-    "end": 1796968800000,
+    "start": 1796953560000,
+    "end": 1796968080000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -23,15 +23,15 @@
     ]
   },
   {
-    "id": "sport:playsports1:1796990100000:11wg5yb",
+    "id": "sport:playsports1:1796987040000:11wg5yb",
     "externalId": null,
     "title": "Bayern Munich vs. SC Paderborn",
     "home": null,
     "away": null,
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1796990100000,
-    "end": 1796996340000,
+    "start": 1796987040000,
+    "end": 1796993340000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -46,14 +46,37 @@
     ]
   },
   {
-    "id": "sport:playsports1:1797009000000:fly4em",
+    "id": "sport:playsports1:1796993340000:amnfa6",
+    "externalId": null,
+    "title": "Aflevering 90",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796993340000,
+    "end": 1796996460000,
+    "status": "aankomend",
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1797009120000:fly4em",
     "externalId": null,
     "title": "Aflevering 12",
     "home": null,
     "away": null,
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797009000000,
+    "start": 1797009120000,
     "end": 1797012300000,
     "status": "aankomend",
     "description": "Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.",
@@ -71,13 +94,13 @@
   {
     "id": "sport:playsports1:1797012300000:amnfa6",
     "externalId": null,
-    "title": "Aflevering 88",
+    "title": "Aflevering 90",
     "home": null,
     "away": null,
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797012300000,
-    "end": 1797015600000,
+    "end": 1797015420000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "source": "epg",
@@ -92,14 +115,14 @@
     ]
   },
   {
-    "id": "sport:playsports1:1797015600000:1spiq9g",
+    "id": "sport:playsports1:1797015420000:1spiq9g",
     "externalId": null,
     "title": "Aflevering 15",
     "home": null,
     "away": null,
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797015600000,
+    "start": 1797015420000,
     "end": 1797017100000,
     "status": "aankomend",
     "description": "Wekelijkse voorbeschouwing met alle relevante informatie over aankomende wedstrijden en het laatste nieuws uit de Bundesliga.",
@@ -230,14 +253,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796952660000:xykime",
+    "id": "sport:playsports3:1796952600000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796952660000,
+    "start": 1796952600000,
     "end": 1796968800000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -253,14 +276,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796940300000:arbc9d",
+    "id": "sport:playsports4:1796940360000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796940300000,
+    "start": 1796940360000,
     "end": 1796947500000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
@@ -276,14 +299,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796953500000:ai8vol",
+    "id": "sport:playsports4:1796953440000:ai8vol",
     "externalId": null,
     "title": "Jouw Vriendin... Voor één dag",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796953500000,
+    "start": 1796953440000,
     "end": 1796960100000,
     "status": "aankomend",
     "description": "Deze vijf sexy vrouwen spreken puur af om keihard te neuken en hun wildste fantasieën waar te maken. Zodra de tijd om is, gaat iedereen weer haar eigen weg. Gewoon puur genieten!",
@@ -805,15 +828,291 @@
     ]
   },
   {
-    "id": "sport:match:1796941800000:tottenham hotspur - arsenal",
+    "id": "sport:dazn1:1796950800000:Epg:utfmlh2499fm16x6zoiuo2ua1",
+    "externalId": null,
+    "title": "Lara vs. Tszyu: Persconferentie",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Boksen",
+    "start": 1796950800000,
+    "end": 1796956200000,
+    "status": "aankomend",
+    "description": "PBC\nBekijk de grootste namen en de beste gevechten op DAZN, het wereldwijde home of boxing.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796950800000:Epg:8o3vl7hs3j8s1hnmrld39qoum",
+    "externalId": null,
+    "title": "Diaz vs. Chaves",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Boksen",
+    "start": 1796950800000,
+    "end": 1796956200000,
+    "status": "aankomend",
+    "description": "Diaz v Chaves\nBekijk de grootste namen en de beste gevechten op DAZN, het wereldwijde home of boxing.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796950800000:Epg:fqx4wvym6nbs1bjkwkhg5w5lq",
+    "externalId": null,
+    "title": "Missouri @ Illinois",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796950800000,
+    "end": 1796961600000,
+    "status": "aankomend",
+    "description": "NCAA Women's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796951700000:Epg:1xx5tvv0fsbzd1op38q4noog1l",
+    "externalId": null,
+    "title": "Vikings @ Patriots (Spanish Broadcast)",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796951700000,
+    "end": 1796962500000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796951700000:Epg:jo6rjkhxgxw017ov97xt82tlp",
+    "externalId": null,
+    "title": "Vikings @ Patriots (Prime Vision with Next Gen Stats)",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796951700000,
+    "end": 1796962500000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796951700000:Epg:d6g1bfq4dhn725aeegofamfdc",
+    "externalId": null,
+    "title": "Patriots @ Vikings",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796951700000,
+    "end": 1796962500000,
+    "status": "aankomend",
+    "description": "NFL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796967000000:Epg:1nld3idl6bi371mixlqigvmva6",
+    "externalId": null,
+    "title": "Chasing the Fox",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796967000000,
+    "end": 1796977800000,
+    "status": "aankomend",
+    "description": "Chasing the Fox\nChasing the Fox 2026",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796994300000:Epg:j80avk8w3ghr1dyc0gy6xmpa1",
+    "externalId": null,
+    "title": "Ministry of National Guard Cup",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796994300000,
+    "end": 1797005100000,
+    "status": "aankomend",
+    "description": "Riyadh Season Horse Racing\nDon't miss any of the Riyadh Season Horse Racing action on DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn2:1796947200000:Epg:1pyj9zbttu6b11iml25ghgc40i",
+    "externalId": null,
+    "title": "Iowa State @ Iowa",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796947200000,
+    "end": 1796958000000,
+    "status": "aankomend",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:dazn2:1796951700000:Epg:i3i82x7mf7yl138joh3cidiwy",
+    "externalId": null,
+    "title": "Vikings @ Patriots (French, German, Japanese or Portuguese Game Commentary)",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796951700000,
+    "end": 1796962500000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796949000000:Epg:f4eo8qmo3rmn9sq7putf77z9n",
+    "externalId": null,
+    "title": "Heat @ Cavaliers",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796949000000,
+    "end": 1796959800000,
+    "status": "aankomend",
+    "description": "NBA\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796951700000:Epg:8w5988gf055s12wj1ihpa2x64",
+    "externalId": null,
+    "title": "Vikings @ Patriots",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796951700000,
+    "end": 1796962500000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1796941320000:tottenham hotspur - arsenal",
     "externalId": null,
     "title": "Tottenham Hotspur - Arsenal",
     "home": "Tottenham Hotspur",
     "away": "Arsenal",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796941800000,
-    "end": 1796947800000,
+    "start": 1796941320000,
+    "end": 1796947320000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "source": "epg",
@@ -828,15 +1127,38 @@
     ]
   },
   {
-    "id": "sport:match:1796970900000:chelsea - liverpool",
+    "id": "sport:match:1796947320000:aston villa - crystal palace",
+    "externalId": null,
+    "title": "Aston Villa - Crystal Palace",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1796947320000,
+    "end": 1796953560000,
+    "status": "aankomend",
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1796968080000:chelsea - liverpool",
     "externalId": null,
     "title": "Chelsea - Liverpool",
     "home": "Chelsea",
     "away": "Liverpool",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796970900000,
-    "end": 1796977500000,
+    "start": 1796968080000,
+    "end": 1796974500000,
     "status": "aankomend",
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "source": "epg",
@@ -851,15 +1173,15 @@
     ]
   },
   {
-    "id": "sport:match:1796977500000:newcastle united - sunderland",
+    "id": "sport:match:1796974500000:newcastle united - sunderland",
     "externalId": null,
     "title": "Newcastle United - Sunderland",
     "home": "Newcastle United",
     "away": "Sunderland",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796977500000,
-    "end": 1796984100000,
+    "start": 1796974500000,
+    "end": 1796980980000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
@@ -874,15 +1196,15 @@
     ]
   },
   {
-    "id": "sport:match:1796984100000:tottenham hotspur - arsenal",
+    "id": "sport:match:1796980980000:tottenham hotspur - arsenal",
     "externalId": null,
     "title": "Tottenham Hotspur - Arsenal",
     "home": "Tottenham Hotspur",
     "away": "Arsenal",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1796984100000,
-    "end": 1796990100000,
+    "start": 1796980980000,
+    "end": 1796987040000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "source": "epg",
@@ -897,15 +1219,15 @@
     ]
   },
   {
-    "id": "sport:match:1796996340000:eintracht frankfurt - werder bremen",
+    "id": "sport:match:1796996460000:eintracht frankfurt - werder bremen",
     "externalId": null,
     "title": "Eintracht Frankfurt - Werder Bremen",
     "home": "Eintracht Frankfurt",
     "away": "Werder Bremen",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1796996340000,
-    "end": 1797002700000,
+    "start": 1796996460000,
+    "end": 1797002880000,
     "status": "aankomend",
     "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
     "source": "epg",
@@ -920,15 +1242,15 @@
     ]
   },
   {
-    "id": "sport:match:1797002700000:fc schalke 04 - borussia dortmund",
+    "id": "sport:match:1797002880000:fc schalke 04 - borussia dortmund",
     "externalId": null,
     "title": "FC Schalke 04 - Borussia Dortmund",
     "home": "FC Schalke 04",
     "away": "Borussia Dortmund",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797002700000,
-    "end": 1797009000000,
+    "start": 1797002880000,
+    "end": 1797009120000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
@@ -974,9 +1296,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797025800000,
-    "end": 1797026700000,
+    "end": 1797026580000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797026580000:aston villa - crystal palace",
+    "externalId": null,
+    "title": "Aston Villa - Crystal Palace",
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797026580000,
+    "end": 1797026700000,
+    "status": "aankomend",
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1012,15 +1357,15 @@
     ]
   },
   {
-    "id": "sport:match:1796944800000:royal antwerp fc - oh leuven",
+    "id": "sport:match:1796945460000:royal antwerp fc - oh leuven",
     "externalId": null,
     "title": "Royal Antwerp FC - OH Leuven",
     "home": "Royal Antwerp FC",
     "away": "OH Leuven",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1796944800000,
-    "end": 1796952660000,
+    "start": 1796945460000,
+    "end": 1796952600000,
     "status": "aankomend",
     "description": "Vanuit het Bosuilstadion in Antwerpen, België.",
     "source": "epg",
@@ -1135,7 +1480,7 @@
     "competition": "Beker van België",
     "sport": "Voetbal",
     "start": 1796998380000,
-    "end": 1797005340000,
+    "end": 1797005400000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de Croky Cup, oftewel de beker van België.",
     "source": "epg",
@@ -1150,15 +1495,15 @@
     ]
   },
   {
-    "id": "sport:match:1797005340000:az - psv",
+    "id": "sport:match:1797005400000:az - psv",
     "externalId": null,
     "title": "AZ - PSV",
     "home": "AZ",
     "away": "PSV",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1797005340000,
-    "end": 1797012600000,
+    "start": 1797005400000,
+    "end": 1797012660000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1173,15 +1518,15 @@
     ]
   },
   {
-    "id": "sport:match:1797012600000:ajax - fc utrecht",
+    "id": "sport:match:1797012660000:ajax - fc utrecht",
     "externalId": null,
     "title": "Ajax - FC Utrecht",
     "home": "Ajax",
     "away": "FC Utrecht",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1797012600000,
-    "end": 1797018420000,
+    "start": 1797012660000,
+    "end": 1797018480000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1196,15 +1541,15 @@
     ]
   },
   {
-    "id": "sport:match:1797018420000:napoli o19 - club brugge o19",
+    "id": "sport:match:1797018480000:napoli o19 - club brugge o19",
     "externalId": null,
     "title": "Napoli O19 - Club Brugge O19",
     "home": "Napoli O19",
     "away": "Club Brugge O19",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1797018420000,
-    "end": 1797024840000,
+    "start": 1797018480000,
+    "end": 1797024660000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de UEFA Youth League.",
     "source": "epg",
@@ -1219,15 +1564,15 @@
     ]
   },
   {
-    "id": "sport:match:1797024840000:club brugge - sk beveren",
+    "id": "sport:match:1797024660000:club brugge - sk beveren",
     "externalId": null,
     "title": "Club Brugge - SK Beveren",
     "home": "Club Brugge",
     "away": "SK Beveren",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1797024840000,
-    "end": 1797032280000,
+    "start": 1797024660000,
+    "end": 1797032100000,
     "status": "aankomend",
     "description": "Vanuit het Jan Breydelstadion in Brugge, België.",
     "source": "epg",
@@ -1250,7 +1595,7 @@
     "competition": "Tennis",
     "sport": "Tennis",
     "start": 1796947500000,
-    "end": 1796953500000,
+    "end": 1796953440000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
@@ -1354,6 +1699,374 @@
     ],
     "channelIds": [
       "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1796947200000:henry vs. collard: weigh-in",
+    "externalId": null,
+    "title": "Henry vs. Collard: Weigh-In",
+    "home": "Henry vs. Collard: Weigh",
+    "away": "In",
+    "competition": null,
+    "sport": "Boksen",
+    "start": 1796947200000,
+    "end": 1796952600000,
+    "status": "aankomend",
+    "description": "BKFC 97\nBekijk de grootste namen en de beste gevechten op DAZN, het wereldwijde home of boxing.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797015600000:girona - cb san pablo burgos",
+    "externalId": null,
+    "title": "Girona - CB San Pablo Burgos",
+    "home": "Girona",
+    "away": "CB San Pablo Burgos",
+    "competition": null,
+    "sport": null,
+    "start": 1797015600000,
+    "end": 1797026400000,
+    "status": "aankomend",
+    "description": "Liga Endesa\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797017400000:newcastle eagles - liverpool",
+    "externalId": null,
+    "title": "Newcastle Eagles - Liverpool",
+    "home": "Newcastle Eagles",
+    "away": "Liverpool",
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1797017400000,
+    "end": 1797028200000,
+    "status": "aankomend",
+    "description": "Super League Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797019200000:tenerife - manresa",
+    "externalId": null,
+    "title": "Tenerife - Manresa",
+    "home": "Tenerife",
+    "away": "Manresa",
+    "competition": null,
+    "sport": null,
+    "start": 1797019200000,
+    "end": 1797030000000,
+    "status": "aankomend",
+    "description": "Liga Endesa\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797001200000:freestyle friday: quarter-finals",
+    "externalId": null,
+    "title": "Freestyle Friday: Quarter-Finals",
+    "home": "Freestyle Friday: Quarter",
+    "away": "Finals",
+    "competition": null,
+    "sport": null,
+    "start": 1797001200000,
+    "end": 1797012000000,
+    "status": "aankomend",
+    "description": "Freestyle Friday Championship\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797015600000:chorale roanne - pau-lacq-orthez",
+    "externalId": null,
+    "title": "Chorale Roanne - Pau-Lacq-Orthez",
+    "home": "Chorale Roanne",
+    "away": "Pau-Lacq-Orthez",
+    "competition": null,
+    "sport": null,
+    "start": 1797015600000,
+    "end": 1797026400000,
+    "status": "aankomend",
+    "description": "LNB Pro A\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797018300000:auxerre - toulouse",
+    "externalId": null,
+    "title": "Auxerre - Toulouse",
+    "home": "Auxerre",
+    "away": "Toulouse",
+    "competition": null,
+    "sport": null,
+    "start": 1797018300000,
+    "end": 1797026400000,
+    "status": "aankomend",
+    "description": "Ligue 1\nToulouse daagt Auxerre uit in een Ligue 1-clash waar elk punt telt in de strijd om posities. Beide teams willen balbezit controleren en scoringskansen creëren. Kan een van beide het beslissende moment vinden? Zie alle actie live!",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797018300000:udinese - frosinone",
+    "externalId": null,
+    "title": "Udinese - Frosinone",
+    "home": "Udinese",
+    "away": "Frosinone",
+    "competition": "Serie A",
+    "sport": "Voetbal",
+    "start": 1797018300000,
+    "end": 1797026400000,
+    "status": "aankomend",
+    "description": "Serie A\nFrosinone reist af naar Udinese voor een cruciale Serie A 26/27-ontmoeting. Beide teams strijden voor drie belangrijke punten in deze competitieve wedstrijd. Kunnen de bezoekers een overtuigende overwinning behalen, of zijn de thuisspelers te sterk? Stem af voor deze spannende confrontatie!",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797019200000:stade francais - northampton saints",
+    "externalId": null,
+    "title": "Stade Français - Northampton Saints",
+    "home": "Stade Français",
+    "away": "Northampton Saints",
+    "competition": null,
+    "sport": null,
+    "start": 1797019200000,
+    "end": 1797030000000,
+    "status": "aankomend",
+    "description": "Investec Champions Cup\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797004800000:soro vs. liddard: weigh-in",
+    "externalId": null,
+    "title": "Soro vs. Liddard: Weigh-In",
+    "home": "Soro vs. Liddard: Weigh",
+    "away": "In",
+    "competition": null,
+    "sport": "Boksen",
+    "start": 1797004800000,
+    "end": 1797010200000,
+    "status": "aankomend",
+    "description": "Matchroom Boxing\nBekijk de grootste namen en de beste gevechten op DAZN, het wereldwijde home of boxing.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1797010200000:bayern munchen - nurnberg",
+    "externalId": null,
+    "title": "Bayern München - Nürnberg",
+    "home": "Bayern München",
+    "away": "Nürnberg",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797010200000,
+    "end": 1797018300000,
+    "status": "aankomend",
+    "description": "Frauen Bundesliga\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1797017400000:surrey 89ers - leicester riders",
+    "externalId": null,
+    "title": "Surrey 89ers - Leicester Riders",
+    "home": "Surrey 89ers",
+    "away": "Leicester Riders",
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1797017400000,
+    "end": 1797028200000,
+    "status": "aankomend",
+    "description": "Super League Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1797019200000:elche - sevilla",
+    "externalId": null,
+    "title": "Elche - Sevilla",
+    "home": "Elche",
+    "away": "Sevilla",
+    "competition": "La Liga",
+    "sport": "Voetbal",
+    "start": 1797019200000,
+    "end": 1797027300000,
+    "status": "aankomend",
+    "description": "LaLiga\nElche en Sevilla staan op het punt om te clashen in een Primera División krachtmeting die hun seizoenen kan bepalen. Beide teams brengen sterke aanvalsopties en solide defensieve plannen naar deze cruciale ontmoeting. Kan een van beide teams alle drie de punten pakken? Stem af voor elk spannend moment!",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1797015600000:kas eupen - jong kaa gent",
+    "externalId": null,
+    "title": "KAS Eupen - Jong KAA Gent",
+    "home": "KAS Eupen",
+    "away": "Jong KAA Gent",
+    "competition": "Jupiler Pro League",
+    "sport": "Voetbal",
+    "start": 1797015600000,
+    "end": 1797023700000,
+    "status": "aankomend",
+    "description": "Challenger Pro League\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN Pro League 1"
+    ],
+    "channels": [
+      "DAZN Pro League 1"
+    ],
+    "channelIds": [
+      "dazn-jpl1"
+    ]
+  },
+  {
+    "id": "sport:match:1797015600000:virton - rfc liege",
+    "externalId": null,
+    "title": "Virton - RFC Liège",
+    "home": "Virton",
+    "away": "RFC Liège",
+    "competition": "Jupiler Pro League",
+    "sport": "Voetbal",
+    "start": 1797015600000,
+    "end": 1797023700000,
+    "status": "aankomend",
+    "description": "Challenger Pro League\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN Pro League 2"
+    ],
+    "channels": [
+      "DAZN Pro League 2"
+    ],
+    "channelIds": [
+      "dazn-jpl2"
+    ]
+  },
+  {
+    "id": "sport:match:1797016800000:krc genk - oh leuven",
+    "externalId": null,
+    "title": "KRC Genk - OH Leuven",
+    "home": "KRC Genk",
+    "away": "OH Leuven",
+    "competition": "Jupiler Pro League",
+    "sport": "Voetbal",
+    "start": 1797016800000,
+    "end": 1797024900000,
+    "status": "aankomend",
+    "description": "Jupiler Pro League\nOH Leuven neemt het op tegen Genk in deze Pro League 26/27-wedstrijd. Beide teams zullen gretig zijn om alle drie de punten te pakken in wat een competitieve strijd belooft te worden. Kunnen de bezoekers een resultaat behalen, of zal de thuisploeg te sterk blijken? Stem af om elk moment te zien!",
+    "source": "epg",
+    "platforms": [
+      "DAZN Pro League 3"
+    ],
+    "channels": [
+      "DAZN Pro League 3"
+    ],
+    "channelIds": [
+      "dazn-jpl3"
     ]
   }
 ]

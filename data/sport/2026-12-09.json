@@ -9,7 +9,7 @@
     "sport": null,
     "start": 1796779500000,
     "end": 1796797500000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -32,7 +32,7 @@
     "sport": "Voetbal",
     "start": 1796797500000,
     "end": 1796803800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -55,7 +55,7 @@
     "sport": "Voetbal",
     "start": 1796835600000,
     "end": 1796838720000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "source": "epg",
     "platforms": [
@@ -78,7 +78,7 @@
     "sport": "Voetbal",
     "start": 1796838720000,
     "end": 1796841900000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.",
     "source": "epg",
     "platforms": [
@@ -101,7 +101,7 @@
     "sport": null,
     "start": 1796770800000,
     "end": 1796792400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -124,7 +124,7 @@
     "sport": null,
     "start": 1796792400000,
     "end": 1796814000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -147,7 +147,7 @@
     "sport": null,
     "start": 1796814000000,
     "end": 1796835600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -170,7 +170,7 @@
     "sport": null,
     "start": 1796835600000,
     "end": 1796857200000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -193,7 +193,7 @@
     "sport": null,
     "start": 1796780340000,
     "end": 1796796300000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -216,7 +216,7 @@
     "sport": "Voetbal",
     "start": 1796825700000,
     "end": 1796827200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
     "source": "epg",
     "platforms": [
@@ -238,8 +238,8 @@
     "competition": null,
     "sport": "Voetbal",
     "start": 1796827200000,
-    "end": 1796832600000,
-    "status": "aankomend",
+    "end": 1796832540000,
+    "status": "afgelopen",
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week. Jef Delen.",
     "source": "epg",
     "platforms": [
@@ -253,16 +253,16 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796832600000:1p2p7re",
+    "id": "sport:playsports3:1796832540000:1p2p7re",
     "externalId": null,
     "title": "Aflevering 25",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796832600000,
+    "start": 1796832540000,
     "end": 1796836200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "In de Formule 1-podcast The Paddock fileren Dennis Xhaët en Sam Dejonghe het hele raceweekend. Dat doen ze telkens samen met extra kenner, specialist of liefhebber van de autosport.",
     "source": "epg",
     "platforms": [
@@ -285,7 +285,7 @@
     "sport": "Voetbal",
     "start": 1796836200000,
     "end": 1796837700000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
     "source": "epg",
     "platforms": [
@@ -330,7 +330,7 @@
     "competition": "Formule 1",
     "sport": "Motorsport",
     "start": 1796853300000,
-    "end": 1796856900000,
+    "end": 1796856960000,
     "status": "aankomend",
     "description": "In de Formule 1-podcast The Paddock fileren Dennis Xhaët en Sam Dejonghe het hele raceweekend. Dat doen ze telkens samen met extra kenner, specialist of liefhebber van de autosport.",
     "source": "epg",
@@ -345,15 +345,15 @@
     ]
   },
   {
-    "id": "sport:playsports3:1796856900000:1p3n9ye",
+    "id": "sport:playsports3:1796856960000:1p3n9ye",
     "externalId": null,
     "title": "Aflevering 13",
     "home": null,
     "away": null,
     "competition": "UEFA Champions League",
     "sport": "Voetbal",
-    "start": 1796856900000,
-    "end": 1796858700000,
+    "start": 1796856960000,
+    "end": 1796858760000,
     "status": "aankomend",
     "description": "Samenvattingen van de wedstrijden uit de Champions League van vanavond.",
     "source": "epg",
@@ -377,7 +377,7 @@
     "sport": null,
     "start": 1796776260000,
     "end": 1796782560000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
     "platforms": [
@@ -400,7 +400,7 @@
     "sport": null,
     "start": 1796782560000,
     "end": 1796785620000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Mick Shagger heeft een zwans waar Manneke pis jaloers op zou zijn. Met zijn grote staaf paalt hij elke dame extra diep. Pixie Pink is extra geil als ze hoort dat Mick haar kutje extra diep gaat opvullen.",
     "source": "epg",
     "platforms": [
@@ -423,7 +423,7 @@
     "sport": null,
     "start": 1796785620000,
     "end": 1796798400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -446,7 +446,7 @@
     "sport": "Wielrennen",
     "start": 1796798400000,
     "end": 1796803260000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
     "platforms": [
@@ -468,8 +468,8 @@
     "competition": null,
     "sport": "Wielrennen",
     "start": 1796803260000,
-    "end": 1796808660000,
-    "status": "aankomend",
+    "end": 1796808720000,
+    "status": "afgelopen",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
     "platforms": [
@@ -483,16 +483,16 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796808660000:3y5tln",
+    "id": "sport:playsports4:1796808720000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1796808660000,
-    "end": 1796814960000,
-    "status": "aankomend",
+    "start": 1796808720000,
+    "end": 1796815020000,
+    "status": "afgelopen",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
     "platforms": [
@@ -506,16 +506,16 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796814960000:f9awoa",
+    "id": "sport:playsports4:1796815020000:f9awoa",
     "externalId": null,
     "title": "Zverev vs Alcaraz",
     "home": null,
     "away": null,
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1796814960000,
+    "start": 1796815020000,
     "end": 1796824560000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de Nitto ATP Finals 2026, gespeeld in Turijn, Italië.",
     "source": "epg",
     "platforms": [
@@ -537,8 +537,8 @@
     "competition": null,
     "sport": "Motorsport",
     "start": 1796824560000,
-    "end": 1796830500000,
-    "status": "aankomend",
+    "end": 1796830560000,
+    "status": "afgelopen",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
     "platforms": [
@@ -552,16 +552,16 @@
     ]
   },
   {
-    "id": "sport:playsports4:1796830500000:arbc9d",
+    "id": "sport:playsports4:1796830560000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1796830500000,
+    "start": 1796830560000,
     "end": 1796837700000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
     "platforms": [
@@ -607,7 +607,7 @@
     "sport": null,
     "start": 1796770800000,
     "end": 1796792400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -630,7 +630,7 @@
     "sport": null,
     "start": 1796792400000,
     "end": 1796814000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -653,7 +653,7 @@
     "sport": null,
     "start": 1796814000000,
     "end": 1796835600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -676,7 +676,7 @@
     "sport": null,
     "start": 1796835600000,
     "end": 1796845800000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -722,7 +722,7 @@
     "sport": "Golf",
     "start": 1796785200000,
     "end": 1796796000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de vierde en laatste dag van de Capital.com Australian Open, gespeeld in Melbourne, Australië.",
     "source": "epg",
     "platforms": [
@@ -745,7 +745,7 @@
     "sport": "Golf",
     "start": 1796796000000,
     "end": 1796806800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Herbeleef een aantal legendarische laatste rondes op The Masters. Deze keer de laatste ronde van 1986.",
     "source": "epg",
     "platforms": [
@@ -768,7 +768,7 @@
     "sport": "Golf",
     "start": 1796806800000,
     "end": 1796808600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.",
     "source": "epg",
     "platforms": [
@@ -791,7 +791,7 @@
     "sport": "Golf",
     "start": 1796808600000,
     "end": 1796812200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.",
     "source": "epg",
     "platforms": [
@@ -814,7 +814,7 @@
     "sport": "Golf",
     "start": 1796812200000,
     "end": 1796814000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de BMW Australian PGA Championship, gespeeld op de Royal Queensland GC in Brisbane, Australië.",
     "source": "epg",
     "platforms": [
@@ -837,7 +837,7 @@
     "sport": "Golf",
     "start": 1796814000000,
     "end": 1796815800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "De langste putt OOIT! Maar is hij ook lang genoeg voor het Guinness Book of World Records!?",
     "source": "epg",
     "platforms": [
@@ -860,7 +860,7 @@
     "sport": "Golf",
     "start": 1796823000000,
     "end": 1796826600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.",
     "source": "epg",
     "platforms": [
@@ -883,7 +883,7 @@
     "sport": "Golf",
     "start": 1796826600000,
     "end": 1796830200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van The Open Championship 2024, gespeeld op de Royal Troon golf Club in Troon, Schotland.",
     "source": "epg",
     "platforms": [
@@ -906,7 +906,7 @@
     "sport": "Golf",
     "start": 1796830200000,
     "end": 1796832000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "De langste putt OOIT! Maar is hij ook lang genoeg voor het Guinness Book of World Records!?",
     "source": "epg",
     "platforms": [
@@ -929,7 +929,7 @@
     "sport": "Golf",
     "start": 1796832000000,
     "end": 1796833800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.",
     "source": "epg",
     "platforms": [
@@ -952,7 +952,7 @@
     "sport": "Golf",
     "start": 1796833800000,
     "end": 1796835600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de Nedbank Golf Challenge, gespeeld op de Gary Player Country Club in Sun City, Zuid-Afrika.",
     "source": "epg",
     "platforms": [
@@ -975,7 +975,7 @@
     "sport": "Golf",
     "start": 1796835600000,
     "end": 1796842800000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Hoogtepunten van de Hero World Challenge, gespeeld op de Albany Golf Club in de Bahamas.",
     "source": "epg",
     "platforms": [
@@ -1058,6 +1058,374 @@
     ]
   },
   {
+    "id": "sport:dazn1:1796770800000:Epg:p6wnn6x6tvqo1lbi2p8g1rq5i",
+    "externalId": null,
+    "title": "NFL Live",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796770800000,
+    "end": 1796775300000,
+    "status": "afgelopen",
+    "description": "NFL Game Pass\nDé acties van het seizoen 2026 via NFL Game Pass op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796774400000:Epg:1ks388jxs63p31jfgyan7x88bd",
+    "externalId": null,
+    "title": "Illinois @ Minnesota",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796774400000,
+    "end": 1796787000000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796781600000:Epg:emiulxgedx111jjhgq7iipjeq",
+    "externalId": null,
+    "title": "Duke vs. Georgia",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796781600000,
+    "end": 1796790630000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796785200000:Epg:1k1kolpwcqgzm1pje9h7vkv88h",
+    "externalId": null,
+    "title": "Southern Utah @ Washington",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796785200000,
+    "end": 1796797800000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796821200000:Epg:12z0ja34lm8tu1qdffvtmhmt9z",
+    "externalId": null,
+    "title": "Good Morning Football",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796821200000,
+    "end": 1796829300000,
+    "status": "afgelopen",
+    "description": "NFL Game Pass\nWord wakker met Good Morning Football op DAZN voor de laatste NFL nieuwtjes en besprekingen.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796835600000:Epg:uqjx3lqyc2fj12xluvfvzyqx5",
+    "externalId": null,
+    "title": "Derby of the Americas | Palmeiras vs. Toluca FC",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796835600000,
+    "end": 1796846400000,
+    "status": "live",
+    "description": "FIFA Intercontinental Cup™\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796845500000:Epg:gqra753un3fm19v05nvi5bn0h",
+    "externalId": null,
+    "title": "Gateshead vs. FC Halifax Town",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1796845500000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "National League\nWatch Soccer action as Gateshead takes on Halifax Town",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796845500000:Epg:1aamtzc4a0hy418lbzoik5ja88",
+    "externalId": null,
+    "title": "Barrow vs. Tamworth",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1796845500000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "National League\nWatch Soccer action as Tamworth takes on Barrow",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1796845500000:Epg:7tubzttj0868141zxlu08xe4i",
+    "externalId": null,
+    "title": "Yeovil vs. Wealdstone",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1796845500000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "National League\nWatch Soccer action as Wealdstone takes on Yeovil Town",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn2:1796770800000:Epg:14wtvlx5y9k9p11jtyqdvjmv7q",
+    "externalId": null,
+    "title": "Seton Hall @ Rutgers",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796770800000,
+    "end": 1796783400000,
+    "status": "afgelopen",
+    "description": "NCAA Women's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:dazn2:1796781600000:Epg:3ddf8fy2vd2g19iky6pk9ptzk",
+    "externalId": null,
+    "title": "Purdue @ Wisconsin",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796781600000,
+    "end": 1796794200000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796772600000:Epg:1w6fh4pr4ab6t1qr4lc13uleq2",
+    "externalId": null,
+    "title": "Houston vs. Alabama",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796772600000,
+    "end": 1796780963000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796774400000:Epg:e7i011xjgpxo1wo6ta7c73snt",
+    "externalId": null,
+    "title": "The Insiders",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1796774400000,
+    "end": 1796778900000,
+    "status": "afgelopen",
+    "description": "NFL Game Pass\nAl het laatste nieuws, primeurs en breaking news uit de NFL.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796776200000:Epg:13pmxtm1n5lel1u9e9z6rv0gdu",
+    "externalId": null,
+    "title": "Bryant @ Kentucky",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796776200000,
+    "end": 1796783309000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796778000000:Epg:iqwmc4rt4vr31xqpcze4dlwqp",
+    "externalId": null,
+    "title": "Nebraska @ Penn State",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796778000000,
+    "end": 1796790600000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1796783400000:Epg:1smvdbpgi0ipk19lf8t3myowrt",
+    "externalId": null,
+    "title": "USC @ San Diego",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796783400000,
+    "end": 1796791077000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
     "id": "sport:match:1796773380000:brentford - arsenal",
     "externalId": null,
     "title": "Brentford - Arsenal",
@@ -1067,7 +1435,7 @@
     "sport": "Voetbal",
     "start": 1796773380000,
     "end": 1796779500000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1090,7 +1458,7 @@
     "sport": "Voetbal",
     "start": 1796803800000,
     "end": 1796809980000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1113,7 +1481,7 @@
     "sport": "Voetbal",
     "start": 1796809980000,
     "end": 1796816400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -1136,7 +1504,7 @@
     "sport": "Voetbal",
     "start": 1796816400000,
     "end": 1796822640000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -1159,7 +1527,7 @@
     "sport": "Voetbal",
     "start": 1796822640000,
     "end": 1796829180000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1182,7 +1550,7 @@
     "sport": "Voetbal",
     "start": 1796829180000,
     "end": 1796835600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1250,7 +1618,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796854260000,
-    "end": 1796860740000,
+    "end": 1796860680000,
     "status": "aankomend",
     "description": "Vanuit Stamford Bridge in Londen, Engeland.",
     "source": "epg",
@@ -1274,7 +1642,7 @@
     "sport": "Voetbal",
     "start": 1796773020000,
     "end": 1796780340000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "source": "epg",
     "platforms": [
@@ -1296,8 +1664,8 @@
     "competition": null,
     "sport": "Voetbal",
     "start": 1796796300000,
-    "end": 1796805720000,
-    "status": "aankomend",
+    "end": 1796805660000,
+    "status": "afgelopen",
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "source": "epg",
     "platforms": [
@@ -1311,16 +1679,16 @@
     ]
   },
   {
-    "id": "sport:match:1796805720000:union sg - kvc westerlo",
+    "id": "sport:match:1796805660000:union sg - kvc westerlo",
     "externalId": null,
     "title": "Union SG - KVC Westerlo",
     "home": "Union SG",
     "away": "KVC Westerlo",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1796805720000,
-    "end": 1796812620000,
-    "status": "aankomend",
+    "start": 1796805660000,
+    "end": 1796812560000,
+    "status": "afgelopen",
     "description": "Vanuit het Stade Joseph Marien in Vorst, België.",
     "source": "epg",
     "platforms": [
@@ -1334,16 +1702,16 @@
     ]
   },
   {
-    "id": "sport:match:1796812620000:ajax - fc utrecht",
+    "id": "sport:match:1796812560000:ajax - fc utrecht",
     "externalId": null,
     "title": "Ajax - FC Utrecht",
     "home": "Ajax",
     "away": "FC Utrecht",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796812620000,
-    "end": 1796818500000,
-    "status": "aankomend",
+    "start": 1796812560000,
+    "end": 1796818380000,
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1357,16 +1725,16 @@
     ]
   },
   {
-    "id": "sport:match:1796818500000:az - psv",
+    "id": "sport:match:1796818380000:az - psv",
     "externalId": null,
     "title": "AZ - PSV",
     "home": "AZ",
     "away": "PSV",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1796818500000,
+    "start": 1796818380000,
     "end": 1796825700000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd AZ - PSV uit de 15e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1389,7 +1757,7 @@
     "sport": "Voetbal",
     "start": 1796837700000,
     "end": 1796845200000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Verslag van de wedstrijd Real Betis - Como, gespeeld in de competitiefase van de UEFA Champions League.",
     "source": "epg",
     "platforms": [
@@ -1435,7 +1803,7 @@
     "sport": "Basketbal",
     "start": 1796767560000,
     "end": 1796776260000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
     "platforms": [
@@ -1458,7 +1826,7 @@
     "sport": "Voetbal",
     "start": 1796837700000,
     "end": 1796845200000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Verslag van de wedstrijd Slovan Bratislava - Shakhtar Donetsk, gespeeld in de competitiefase van de UEFA Champions League.",
     "source": "epg",
     "platforms": [
@@ -1503,7 +1871,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1796853300000,
-    "end": 1796853900000,
+    "end": 1796854020000,
     "status": "aankomend",
     "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
     "source": "epg",
@@ -1518,15 +1886,15 @@
     ]
   },
   {
-    "id": "sport:match:1796853900000:limburg united - aalst",
+    "id": "sport:match:1796854020000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1796853900000,
-    "end": 1796862540000,
+    "start": 1796854020000,
+    "end": 1796862660000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
@@ -1573,7 +1941,7 @@
     "sport": "Golf",
     "start": 1796770800000,
     "end": 1796778000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.",
     "source": "epg",
     "platforms": [
@@ -1596,7 +1964,7 @@
     "sport": "Golf",
     "start": 1796778000000,
     "end": 1796785200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd New York Golf Club - Atlanta Drive GC, gespeeld in de WTGL Golf League.",
     "source": "epg",
     "platforms": [
@@ -1619,7 +1987,7 @@
     "sport": "Golf",
     "start": 1796815800000,
     "end": 1796823000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd New York Golf Club - Atlanta Drive GC, gespeeld in de WTGL Golf League.",
     "source": "epg",
     "platforms": [
@@ -1653,6 +2021,213 @@
     ],
     "channelIds": [
       "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1796842800000:rayo vallecano - athletic club",
+    "externalId": null,
+    "title": "Rayo Vallecano - Athletic Club",
+    "home": "Rayo Vallecano",
+    "away": "Athletic Club",
+    "competition": "La Liga",
+    "sport": "Voetbal",
+    "start": 1796842800000,
+    "end": 1796850900000,
+    "status": "aankomend",
+    "description": "LaLiga\nRayo Vallecano neemt het op tegen Athletic Club in een Primera División kraker. Beide ploegen komen in goede vorm deze LaLiga 26/27 wedstrijd in, wat zorgt voor een spannende strijd. Kan de thuisploeg drie punten pakken, of gaan de bezoekers met de zege aan de haal? Kijk mee voor alle spanning!",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1796842800000:varese - bamberg",
+    "externalId": null,
+    "title": "Varese - Bamberg",
+    "home": "Varese",
+    "away": "Bamberg",
+    "competition": null,
+    "sport": null,
+    "start": 1796842800000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1796842800000:inside the ring - dec 9",
+    "externalId": null,
+    "title": "Inside The Ring - Dec 9",
+    "home": "Inside The Ring",
+    "away": "Dec 9",
+    "competition": null,
+    "sport": "Boksen",
+    "start": 1796842800000,
+    "end": 1796848200000,
+    "status": "aankomend",
+    "description": "Inside The Ring\nBekijk de grootste namen en de beste gevechten op DAZN, het wereldwijde home of boxing.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1796845500000:scunthorpe - fylde",
+    "externalId": null,
+    "title": "Scunthorpe - Fylde",
+    "home": "Scunthorpe",
+    "away": "Fylde",
+    "competition": null,
+    "sport": null,
+    "start": 1796845500000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "National League\nOntdek de National League op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1796779800000:college basketball gameday - dec 8",
+    "externalId": null,
+    "title": "College Basketball GameDay - Dec 8",
+    "home": "College Basketball GameDay",
+    "away": "Dec 8",
+    "competition": null,
+    "sport": "Basketbal",
+    "start": 1796779800000,
+    "end": 1796782532000,
+    "status": "afgelopen",
+    "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1796835600000:trabzonspor basketbol - vilnius rytas",
+    "externalId": null,
+    "title": "Trabzonspor Basketbol - Vilnius Rytas",
+    "home": "Trabzonspor Basketbol",
+    "away": "Vilnius Rytas",
+    "competition": null,
+    "sport": null,
+    "start": 1796835600000,
+    "end": 1796846400000,
+    "status": "live",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1796842800000:nanterre 92 - sabah",
+    "externalId": null,
+    "title": "Nanterre 92 - Sabah",
+    "home": "Nanterre 92",
+    "away": "Sabah",
+    "competition": null,
+    "sport": null,
+    "start": 1796842800000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1796837400000:hapoel holon - spartak subotica",
+    "externalId": null,
+    "title": "Hapoel Holon - Spartak Subotica",
+    "home": "Hapoel Holon",
+    "away": "Spartak Subotica",
+    "competition": null,
+    "sport": null,
+    "start": 1796837400000,
+    "end": 1796848200000,
+    "status": "live",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1796842800000:andorra - zaragoza",
+    "externalId": null,
+    "title": "Andorra - Zaragoza",
+    "home": "Andorra",
+    "away": "Zaragoza",
+    "competition": null,
+    "sport": null,
+    "start": 1796842800000,
+    "end": 1796853600000,
+    "status": "aankomend",
+    "description": "Liga Endesa\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
     ]
   }
 ]

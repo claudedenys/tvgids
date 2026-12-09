@@ -34,7 +34,7 @@
     "channel": "play5",
     "title": "Grey's Anatomy",
     "start": 1796863500000,
-    "end": 1796866800000,
+    "end": 1796866200000,
     "description": "Teddy belegt een spoedvergadering om het stageprogramma te bespreken. Link worstelt met twijfels terwijl hij zich voorbereidt op een grote operatie. Nick biedt broodnodige begeleiding aan een worstelende Lucas.",
     "category": [
       "Dramaserie",
@@ -60,16 +60,16 @@
     }
   },
   {
-    "id": "play5:1796866800000:h43suv",
+    "id": "play5:1796866200000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
-    "start": 1796866800000,
-    "end": 1796875200000,
+    "start": 1796866200000,
+    "end": 1796871900000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Abd473548d2b2099dd2a11dc7c3965a2857ff072b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A58f350ab8d4a39acbdce1ec1a2570f792f281e6d/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -77,7 +77,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:bd473548d2b2099dd2a11dc7c3965a2857ff072b",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:58f350ab8d4a39acbdce1ec1a2570f792f281e6d",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1796871900000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1796871900000,
+    "end": 1796875200000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A73ad86bde9b17a9cc4c81534591f1e4a36f33db0/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:73ad86bde9b17a9cc4c81534591f1e4a36f33db0",
       "episodeName": null,
       "genres": [
         "Entertainment"
@@ -92,7 +120,7 @@
     "channel": "play5",
     "title": "Bockies Haardvuur",
     "start": 1796875200000,
-    "end": 1796880300000,
+    "end": 1796880900000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -116,11 +144,39 @@
     }
   },
   {
-    "id": "play5:1796880300000:1hk0z8w",
+    "id": "play5:1796880900000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1796880900000,
+    "end": 1796885100000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A9d25bec4b7c31f789aea21b2bb3316a401737e30/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:9d25bec4b7c31f789aea21b2bb3316a401737e30",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1796885100000:1hk0z8w",
     "channel": "play5",
     "title": "Friends",
-    "start": 1796880300000,
-    "end": 1796881800000,
+    "start": 1796885100000,
+    "end": 1796886600000,
     "description": "Ross slaat Phoebes waarschuwingen in de wind en vraagt aan Rachel om bij hem in te trekken. Chandler en Monica kibbelen over de indeling en inrichting van hun appartement. Joey houdt gesprekken met potentiële huisgenoten.",
     "category": [
       "Sitcom"
@@ -144,11 +200,11 @@
     }
   },
   {
-    "id": "play5:1796881800000:1hk0z8w",
+    "id": "play5:1796886600000:1hk0z8w",
     "channel": "play5",
     "title": "Friends",
-    "start": 1796881800000,
-    "end": 1796883000000,
+    "start": 1796886600000,
+    "end": 1796887800000,
     "description": "Joey krijgt last van een hernia net op het moment dat zijn zorgverzekering verloopt wegens een gebrek aan acteerwerk. Ross bedient zich van een Brits accent tijdens lezingen.",
     "category": [
       "Sitcom"
@@ -172,11 +228,11 @@
     }
   },
   {
-    "id": "play5:1796883000000:7bb6ek",
+    "id": "play5:1796887800000:7bb6ek",
     "channel": "play5",
     "title": "Modern Family",
-    "start": 1796883000000,
-    "end": 1796884500000,
+    "start": 1796887800000,
+    "end": 1796889300000,
     "description": "Dylan en Luke zijn onder de indruk van Bills heldhaftige verhalen over zijn tijd als brandweerman en Phil voelt zich daarom minder mannelijk. Hij nodigt de mannen uit voor een mannenavond die totaal de mist ingaat.",
     "category": [
       "Sitcom"
@@ -200,11 +256,11 @@
     }
   },
   {
-    "id": "play5:1796884500000:7bb6ek",
+    "id": "play5:1796889300000:7bb6ek",
     "channel": "play5",
     "title": "Modern Family",
-    "start": 1796884500000,
-    "end": 1796886000000,
+    "start": 1796889300000,
+    "end": 1796890500000,
     "description": "In een poging om minder negatief te zijn, keurt Claire per ongeluk Lukes nieuwe relatie met iemand van zijn werk goed. Phil probeert Alex op school te verrassen vlak voordat ze een prijs ontvangt waar ze hem niets over heeft verteld.",
     "category": [
       "Sitcom"
@@ -228,11 +284,11 @@
     }
   },
   {
-    "id": "play5:1796886000000:48zb9",
+    "id": "play5:1796890500000:48zb9",
     "channel": "play5",
     "title": "Geen uitzending",
-    "start": 1796886000000,
-    "end": 1796887800000,
+    "start": 1796890500000,
+    "end": 1796892300000,
     "description": null,
     "category": [],
     "image": null,
@@ -252,11 +308,11 @@
     }
   },
   {
-    "id": "play5:1796887800000:1w8dao1",
+    "id": "play5:1796892300000:1w8dao1",
     "channel": "play5",
     "title": "Castle",
-    "start": 1796887800000,
-    "end": 1796890800000,
+    "start": 1796892300000,
+    "end": 1796895300000,
     "description": "Castle reist af naar Los Angeles op zoek naar antwoorden op vragen die hij zich niet kan herinneren. Eenmaal aangekomen wordt hij, door middel van een interessant zaak, afgeleid van zijn doel.",
     "category": [
       "Misdaaddrama",
@@ -282,11 +338,11 @@
     }
   },
   {
-    "id": "play5:1796890800000:1w8dao1",
+    "id": "play5:1796895300000:1w8dao1",
     "channel": "play5",
     "title": "Castle",
-    "start": 1796890800000,
-    "end": 1796894100000,
+    "start": 1796895300000,
+    "end": 1796898000000,
     "description": "Een docent van de politieacademie van New York wordt vermoord. Beckett en het team keren terug naar de grond waar het voor hun allemaal begon.",
     "category": [
       "Misdaaddrama",
@@ -312,11 +368,11 @@
     }
   },
   {
-    "id": "play5:1796894100000:3eahsp",
+    "id": "play5:1796898000000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1796894100000,
-    "end": 1796897400000,
+    "start": 1796898000000,
+    "end": 1796901000000,
     "description": "Nadat een voormalig werknemer van het Ministerie van Defensie overheidsgeheimen lekt aan een sekte gaan Kensi en Deeks undercover om hem te beschermen. Ondertussen moet het team voorkomen dat de sekte de informatie verkoopt aan een Chinese spion.",
     "category": [
       "Misdaaddrama",
@@ -342,11 +398,11 @@
     }
   },
   {
-    "id": "play5:1796897400000:3eahsp",
+    "id": "play5:1796901000000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1796897400000,
-    "end": 1796900700000,
+    "start": 1796901000000,
+    "end": 1796903700000,
     "description": "Het team is op zoek naar Jada, die dankzij Sam asiel kreeg in de VS, maar nu vermist wordt. Ondertussen gaat Kensi samen met DEA-agent Del Campo undercover.",
     "category": [
       "Misdaaddrama",
@@ -372,11 +428,11 @@
     }
   },
   {
-    "id": "play5:1796900700000:yknhhu",
+    "id": "play5:1796903700000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1796900700000,
-    "end": 1796904000000,
+    "start": 1796903700000,
+    "end": 1796906700000,
     "description": "Na een dodelijke bomaanslag voert het team de jacht op een wereldwijde terroristengroep op en krijgt te maken met een emotioneel en verrassend verlies.",
     "category": [
       "Misdaaddrama",
@@ -402,11 +458,11 @@
     }
   },
   {
-    "id": "play5:1796904000000:fw222e",
+    "id": "play5:1796906700000:fw222e",
     "channel": "play5",
     "title": "Truth Be Told",
-    "start": 1796904000000,
-    "end": 1796907600000,
+    "start": 1796906700000,
+    "end": 1796909400000,
     "description": "Markus probeert een schokkende ontdekking te verklaren. Eva doet een verrassende bekentenis aan Poppy.",
     "category": [
       "Misdaaddrama",
@@ -432,11 +488,11 @@
     }
   },
   {
-    "id": "play5:1796907600000:1sa0f7a",
+    "id": "play5:1796909400000:1sa0f7a",
     "channel": "play5",
     "title": "My Life is Murder",
-    "start": 1796907600000,
-    "end": 1796911200000,
+    "start": 1796909400000,
+    "end": 1796912700000,
     "description": "Een vakantie op Fiji loopt fataal af wanneer Alexa een moordenaar tegenkomt die jaren geleden aan justitie is ontsnapt. Samen met haar voormalige partner Jesse onderzoekt Alexa een reeks nieuwe slachtoffers.",
     "category": [
       "Dramaserie"
@@ -460,11 +516,11 @@
     }
   },
   {
-    "id": "play5:1796911200000:1sa0f7a",
+    "id": "play5:1796912700000:1sa0f7a",
     "channel": "play5",
     "title": "My Life is Murder",
-    "start": 1796911200000,
-    "end": 1796915100000,
+    "start": 1796912700000,
+    "end": 1796915700000,
     "description": "Alexa probeert de zaak op te lossen te midden van de aanhoudende chaos op het eiland. Terwijl nieuwe geheimen aan het licht komen en een romantische wending haar oordeel vertroebelt, beseft Alexa dat de moordenaar al die tijd dichtbij is geweest.",
     "category": [
       "Dramaserie"
@@ -488,11 +544,11 @@
     }
   },
   {
-    "id": "play5:1796915100000:1w8dao1",
+    "id": "play5:1796915700000:1w8dao1",
     "channel": "play5",
     "title": "Castle",
-    "start": 1796915100000,
-    "end": 1796918100000,
+    "start": 1796915700000,
+    "end": 1796918700000,
     "description": "De chauffeur van een gepantserde wagen wordt dood gevonden, en het geld uit de auto is gestolen. Als Beckett en Castle op onderzoek uitgaan blijkt de zaak veel weg heeft van één van Esposito's oude zaken.",
     "category": [
       "Misdaaddrama",
@@ -518,11 +574,11 @@
     }
   },
   {
-    "id": "play5:1796918100000:1w8dao1",
+    "id": "play5:1796918700000:1w8dao1",
     "channel": "play5",
     "title": "Castle",
-    "start": 1796918100000,
-    "end": 1796921400000,
+    "start": 1796918700000,
+    "end": 1796921700000,
     "description": "Castle en Beckett zijn op zoek naar een antieke lamp, die mogelijk van Aladdin geweest is. Het mysterieuze relikwie leidt wellicht naar de moordenaar van een bekende smokkelaar.",
     "category": [
       "Misdaaddrama",
@@ -548,10 +604,10 @@
     }
   },
   {
-    "id": "play5:1796921400000:3eahsp",
+    "id": "play5:1796921700000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1796921400000,
+    "start": 1796921700000,
     "end": 1796924700000,
     "description": "Het team gaat op zoek naar een vermist tienermeisje. Er wordt gevreesd dat ze gerekruteerd is door een terroristische organisatie.",
     "category": [

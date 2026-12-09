@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports4:1796853900000:1ng6s",
+    "id": "playsports4:1796854020000:1ng6s",
     "channel": "playsports4",
     "title": "BNXT League",
-    "start": 1796853900000,
-    "end": 1796862540000,
+    "start": 1796854020000,
+    "end": 1796862660000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "playsports4:1796862540000:3y5tln",
+    "id": "playsports4:1796862660000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1796862540000,
+    "start": 1796862660000,
     "end": 1796868960000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
@@ -64,7 +64,7 @@
     "channel": "playsports4",
     "title": "Play Sports",
     "start": 1796868960000,
-    "end": 1796882400000,
+    "end": 1796884380000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -88,35 +88,11 @@
     }
   },
   {
-    "id": "playsports4:1796882400000:48zb9",
-    "channel": "playsports4",
-    "title": "Geen uitzending",
-    "start": 1796882400000,
-    "end": 1796884320000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:43fa33d0ba5059c324a1dc04d5292eaa2a5270dd",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports4:1796884320000:ogmgyh",
+    "id": "playsports4:1796884380000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796884320000,
-    "end": 1796889360000,
+    "start": 1796884380000,
+    "end": 1796889240000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -142,11 +118,11 @@
     }
   },
   {
-    "id": "playsports4:1796889360000:ogmgyh",
+    "id": "playsports4:1796889240000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1796889360000,
-    "end": 1796894760000,
+    "start": 1796889240000,
+    "end": 1796894700000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -172,11 +148,11 @@
     }
   },
   {
-    "id": "playsports4:1796894760000:3y5tln",
+    "id": "playsports4:1796894700000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1796894760000,
-    "end": 1796901060000,
+    "start": 1796894700000,
+    "end": 1796901000000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
       "Sport",
@@ -202,10 +178,10 @@
     }
   },
   {
-    "id": "playsports4:1796901060000:10r9e8y",
+    "id": "playsports4:1796901000000:10r9e8y",
     "channel": "playsports4",
     "title": "Tennis: Rolex Paris Masters 2026",
-    "start": 1796901060000,
+    "start": 1796901000000,
     "end": 1796910840000,
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "category": [
@@ -386,22 +362,22 @@
     "channel": "playsports4",
     "title": "Premier League",
     "start": 1796939700000,
-    "end": 1796940300000,
-    "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
+    "end": 1796940360000,
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556%2Cimi%3A4d210e1b3a42cc80cc9a822bd09730851f536ba0/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560%2Cimi%3A6eba9b27124db358998391f42a51aedf6bfb839a/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
-    "episode": 2026120656,
+    "episode": 2026120560,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585000~~2FEP033946612556,imi:4d210e1b3a42cc80cc9a822bd09730851f536ba0",
-      "episodeName": "Newcastle United - Sunderland",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585046~~2FEP033946612560,imi:6eba9b27124db358998391f42a51aedf6bfb839a",
+      "episodeName": "Aston Villa - Crystal Palace",
       "genres": [
         "Sport",
         "Voetbal"
@@ -412,10 +388,10 @@
     }
   },
   {
-    "id": "playsports4:1796940300000:arbc9d",
+    "id": "playsports4:1796940360000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1796940300000,
+    "start": 1796940360000,
     "end": 1796947500000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [

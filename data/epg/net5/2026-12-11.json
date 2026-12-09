@@ -1,10 +1,10 @@
 [
   {
-    "id": "net5:1796940600000:l9mju8",
+    "id": "net5:1796940900000:l9mju8",
     "channel": "net5",
     "title": "Season's Greetings",
-    "start": 1796940600000,
-    "end": 1796946900000,
+    "start": 1796940900000,
+    "end": 1796947500000,
     "description": "Darcy Blake heeft de perfecte baan waarin ze zowel grappige, als romantische kaarten schrijft voor het succesvolle...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/s/carrousel/season-s-greetings-803419552.jpg",
@@ -19,11 +19,11 @@
     }
   },
   {
-    "id": "net5:1796946900000:1o656hw",
+    "id": "net5:1796947500000:1o656hw",
     "channel": "net5",
     "title": "House rules Australië",
-    "start": 1796946900000,
-    "end": 1796965200000,
+    "start": 1796947500000,
+    "end": 1796951340000,
     "description": "De teams hebben minder dan drieënhalf uur en nog een lange weg te gaan om hun 24-uurs uitdaging te voltooien.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/h/carrousel/house-rules-australie-799948942.jpg",
@@ -36,6 +36,31 @@
     "meta": {
       "labels": [
         "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "net5:1796951340000:ttd30a",
+    "channel": "net5",
+    "title": "Loop: Hart van Nederland",
+    "start": 1796951340000,
+    "end": 1796965200000,
+    "description": "Toegankelijk nieuwsprogramma over het gesprek van de dag.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v395/upload/l/carrousel/loop-hart-van-nederland-810082882.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
         "rerun"
       ]
     }

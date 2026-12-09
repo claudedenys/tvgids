@@ -1,39 +1,45 @@
 [
   {
-    "id": "playsports1:1797032880000:48zb9",
+    "id": "playsports1:1797032880000:1prlzbg",
     "channel": "playsports1",
-    "title": "Geen uitzending",
+    "title": "Premier League",
     "start": 1797032880000,
-    "end": 1797035100000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "end": 1797038880000,
+    "description": "Vanuit het Tottenham Hotspur Stadium in Tottenham, Londen, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564%2Cimi%3A3cbe0040273b1c518b2feefd481fa188be35e501/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 46610000,
+    "episode": 2026120664,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:bbe20c29e1e25ce249fcc22d85d03fbd919f5fba",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585108~~2FEP033946612564,imi:3cbe0040273b1c518b2feefd481fa188be35e501",
+      "episodeName": "Tottenham Hotspur - Arsenal",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
     }
   },
   {
-    "id": "playsports1:1797035100000:xykime",
+    "id": "playsports1:1797038880000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1797035100000,
-    "end": 1797055200000,
+    "start": 1797038880000,
+    "end": 1797057000000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A8b5eec1dbf11d66f1c612c98f89921112b1ff92a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A8a2a518fcfa01a6395e52e77c7090d093ea6f759/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -41,35 +47,11 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:8b5eec1dbf11d66f1c612c98f89921112b1ff92a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:8a2a518fcfa01a6395e52e77c7090d093ea6f759",
       "episodeName": null,
       "genres": [
         "Sport"
       ],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1797055200000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1797055200000,
-    "end": 1797057000000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:1ab2f9593e6aba86cc5f86af2aecd6d63cd295d3",
-      "episodeName": null,
-      "genres": [],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
@@ -206,16 +188,16 @@
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073%2Cimi%3A90d4d6dc0783525575269e586fd6777326359369/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076%2Cimi%3A03afb35ea5df691336b9d59536f876882fdffb31/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 102026,
-    "episode": 88,
+    "episode": 90,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34664270~~2FEP055411400073,imi:90d4d6dc0783525575269e586fd6777326359369",
-      "episodeName": "Aflevering 88",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:03afb35ea5df691336b9d59536f876882fdffb31",
+      "episodeName": "Aflevering 90",
       "genres": [
         "Sport",
         "Voetbal"

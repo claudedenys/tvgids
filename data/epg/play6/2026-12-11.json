@@ -4,7 +4,7 @@
     "channel": "play6",
     "title": "The Blacklist",
     "start": 1796944500000,
-    "end": 1796948100000,
+    "end": 1796948400000,
     "description": "De taskforce onderzoekt een reeks samenzweringen op sociale media die gevaarlijke publieke aanvallen simuleren. Wanneer een uiterst geheim overheidsprogramma wordt gestolen, probeert het team de betrokkenheid van de Troll Farmer te achterhalen.",
     "category": [
       "Misdaaddrama",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play6:1796948100000:oujlb",
+    "id": "play6:1796948400000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1796948100000,
-    "end": 1796952300000,
+    "start": 1796948400000,
+    "end": 1796952000000,
     "description": "Miljoenen Amerikanen worden dagelijks gefilmd door bewakingscamera's. De meesten zijn gewone mensen die hun leven leiden. Maar sommigen worden vastgelegd terwijl ze zware misdaden plegen.",
     "category": [
       "Docu",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play6:1796952300000:r5y6ed",
+    "id": "play6:1796952000000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1796952300000,
-    "end": 1796955600000,
+    "start": 1796952000000,
+    "end": 1796954700000,
     "description": "Rick koopt 507 gesigneerde basketbalkaarten. Chum probeert Rick ervan te overtuigen dat een verrassingsdoos-verkoop precies is wat hij nodig heeft om winst te maken. Chum probeert een deal te sluiten voor een gesigneerde Cy Young-foto.",
     "category": [
       "Reality",
@@ -90,11 +90,11 @@
     }
   },
   {
-    "id": "play6:1796955600000:1bppwog",
+    "id": "play6:1796954700000:1bppwog",
     "channel": "play6",
     "title": "Blue Bloods",
-    "start": 1796955600000,
-    "end": 1796958000000,
+    "start": 1796954700000,
+    "end": 1796957100000,
     "description": "Jamie ontdekt dat Eddie's goede vriendin Tracey het restaurant dat ze bezit mogelijk als dekmantel gebruikt voor handel in drugs. Erin wordt ervan beschuldigd de zelfmoord van een voormalige collega te hebben veroorzaakt.",
     "category": [
       "Misdaaddrama",
@@ -117,6 +117,34 @@
       "productionDate": "2022",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fcfcd8323-ced7-4fce-abb9-11ed2eae6c41"
+    }
+  },
+  {
+    "id": "play6:1796957100000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1796957100000,
+    "end": 1796958000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A8e8c2a5fd7ae373841bc9a1efada257681bc1d98/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:8e8c2a5fd7ae373841bc9a1efada257681bc1d98",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
