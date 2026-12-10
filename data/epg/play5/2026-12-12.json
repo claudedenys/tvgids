@@ -88,14 +88,16 @@
     }
   },
   {
-    "id": "play5:1797048000000:48zb9",
+    "id": "play5:1797048000000:h43suv",
     "channel": "play5",
-    "title": "Geen uitzending",
+    "title": "Bockies Haardvuur",
     "start": 1797048000000,
     "end": 1797048600000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A8d43e3eed5f74f819ed41b8d85d84e243f7d6fdf/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -103,9 +105,11 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:c98a0a6216946bb2968dd50748df20f0ba38df6e",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:8d43e3eed5f74f819ed41b8d85d84e243f7d6fdf",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Entertainment"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
@@ -146,7 +150,7 @@
     "channel": "play5",
     "title": "NCIS: Los Angeles",
     "start": 1797051300000,
-    "end": 1797054000000,
+    "end": 1797053100000,
     "description": "Callen en Sam moeten op hun vrije dag toch aan het werk wanneer ze een mysterieus telefoontje krijgen. De beller dreigt onschuldige mensen te vermoorden wanneer Sam niet precies doet wat hij zegt.",
     "category": [
       "Misdaaddrama",
@@ -172,11 +176,71 @@
     }
   },
   {
-    "id": "play5:1797054000000:3eahsp",
+    "id": "play5:1797053100000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797054000000,
-    "end": 1797056400000,
+    "start": 1797053100000,
+    "end": 1797055500000,
+    "description": "Een 20 jaar oude Peruviaanse slachting wordt onderzocht nadat een bekend kledingmodel, een van de overlevenden van de slachting, een potentieel doelwit blijkt te zijn.",
+    "category": [
+      "Misdaaddrama",
+      "Actie"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F12149459~~2FEP027794950155%2Cimi%3A9719d5790314fb981f9d7e5d2a932431a157ff8b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 7,
+    "episode": 3,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F12149459~~2FEP027794950155,imi:9719d5790314fb981f9d7e5d2a932431a157ff8b",
+      "episodeName": "Driving Miss Diaz",
+      "genres": [
+        "Misdaaddrama",
+        "Actie"
+      ],
+      "productionDate": "2015",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F1bddcef5-e59b-427f-9119-c024244868c2"
+    }
+  },
+  {
+    "id": "play5:1797055500000:3eahsp",
+    "channel": "play5",
+    "title": "NCIS: Los Angeles",
+    "start": 1797055500000,
+    "end": 1797058200000,
+    "description": "Callen en Sam moeten op hun vrije dag toch aan het werk wanneer ze een mysterieus telefoontje krijgen. De beller dreigt onschuldige mensen te vermoorden wanneer Sam niet precies doet wat hij zegt.",
+    "category": [
+      "Misdaaddrama",
+      "Actie"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F12151493~~2FEP027794950156%2Cimi%3Aea79980ce9f3e5c303cdb20b8b17dc14f00cce83/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 7,
+    "episode": 4,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F12151493~~2FEP027794950156,imi:ea79980ce9f3e5c303cdb20b8b17dc14f00cce83",
+      "episodeName": "Command & Control",
+      "genres": [
+        "Misdaaddrama",
+        "Actie"
+      ],
+      "productionDate": "2015",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F1bddcef5-e59b-427f-9119-c024244868c2"
+    }
+  },
+  {
+    "id": "play5:1797058200000:3eahsp",
+    "channel": "play5",
+    "title": "NCIS: Los Angeles",
+    "start": 1797058200000,
+    "end": 1797060600000,
     "description": "NCIS-agent DiNozzo werkt samen met het NCIS: Los Angeles team om de stad te doorzoeken. Zijn gevangene, een witwasser, is namelijk tijdens een vlucht van Singapore naar Los Angeles ontsnapt.",
     "category": [
       "Misdaaddrama",
@@ -202,11 +266,11 @@
     }
   },
   {
-    "id": "play5:1797056400000:3eahsp",
+    "id": "play5:1797060600000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797056400000,
-    "end": 1797058800000,
+    "start": 1797060600000,
+    "end": 1797063300000,
     "description": "Het NCIS: Los Angeles team gaat op zoek naar Ruiz, de voormalige partner van Sam, die verdwenen is tijdens een undercover operatie waarbij hij een dodelijk explosief moest kopen.",
     "category": [
       "Misdaaddrama",
@@ -232,11 +296,11 @@
     }
   },
   {
-    "id": "play5:1797058800000:48zb9",
+    "id": "play5:1797063300000:48zb9",
     "channel": "play5",
     "title": "Geen uitzending",
-    "start": 1797058800000,
-    "end": 1797060600000,
+    "start": 1797063300000,
+    "end": 1797065100000,
     "description": null,
     "category": [],
     "image": null,
@@ -256,11 +320,11 @@
     }
   },
   {
-    "id": "play5:1797060600000:3eahsp",
+    "id": "play5:1797065100000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797060600000,
-    "end": 1797064200000,
+    "start": 1797065100000,
+    "end": 1797068100000,
     "description": "Nadat een voormalig werknemer van het Ministerie van Defensie overheidsgeheimen lekt aan een sekte gaan Kensi en Deeks undercover om hem te beschermen. Ondertussen moet het team voorkomen dat de sekte de informatie verkoopt aan een Chinese spion.",
     "category": [
       "Misdaaddrama",
@@ -286,11 +350,11 @@
     }
   },
   {
-    "id": "play5:1797064200000:3eahsp",
+    "id": "play5:1797068100000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797064200000,
-    "end": 1797067200000,
+    "start": 1797068100000,
+    "end": 1797071100000,
     "description": "Het team is op zoek naar Jada, die dankzij Sam asiel kreeg in de VS, maar nu vermist wordt. Ondertussen gaat Kensi samen met DEA-agent Del Campo undercover.",
     "category": [
       "Misdaaddrama",
@@ -316,11 +380,11 @@
     }
   },
   {
-    "id": "play5:1797067200000:3eahsp",
+    "id": "play5:1797071100000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797067200000,
-    "end": 1797070500000,
+    "start": 1797071100000,
+    "end": 1797073800000,
     "description": "Het team gaat op zoek naar een vermist tienermeisje. Er wordt gevreesd dat ze gerekruteerd is door een terroristische organisatie.",
     "category": [
       "Misdaaddrama",
@@ -346,11 +410,11 @@
     }
   },
   {
-    "id": "play5:1797070500000:3eahsp",
+    "id": "play5:1797073800000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797070500000,
-    "end": 1797073500000,
+    "start": 1797073800000,
+    "end": 1797076500000,
     "description": "Deeks wordt gearresteerd en ondervraagd over de moord op zijn voormalige partner. Ondertussen probeert het team zijn onschuld te bewijzen.",
     "category": [
       "Misdaaddrama",
@@ -376,11 +440,11 @@
     }
   },
   {
-    "id": "play5:1797073500000:3eahsp",
+    "id": "play5:1797076500000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797073500000,
-    "end": 1797076800000,
+    "start": 1797076500000,
+    "end": 1797079500000,
     "description": "Het team onderzoekt wie er verantwoordelijk is voor het binnensmokkelen van spionnen in het land. Ondertussen proberen Deeks en Kensi een manier te vinden om hun beide moeders in hun kerstplannen te betrekken en ziet Hetty dat Granger niet blij is.",
     "category": [
       "Misdaaddrama",
@@ -406,11 +470,11 @@
     }
   },
   {
-    "id": "play5:1797076800000:3eahsp",
+    "id": "play5:1797079500000:3eahsp",
     "channel": "play5",
     "title": "NCIS: Los Angeles",
-    "start": 1797076800000,
-    "end": 1797079800000,
+    "start": 1797079500000,
+    "end": 1797081900000,
     "description": "Kensi en Deeks gaan undercover in een ontmantelde kerncentrale om stralingsgevaar te onderzoeken. Een sergeant, die bij de centrale bijklust als beveiliger, heeft stralingsziekte opgelopen.",
     "category": [
       "Misdaaddrama",
@@ -436,11 +500,11 @@
     }
   },
   {
-    "id": "play5:1797079800000:yknhhu",
+    "id": "play5:1797081900000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797079800000,
-    "end": 1797083100000,
+    "start": 1797081900000,
+    "end": 1797084900000,
     "description": "Het team vindt een verband tussen een moord in Washington D.C. en een terreurgroep die overzee een marinier gegijzeld houdt. DiNozzo is geïrriteerd omdat McGee is gekozen als het gezicht van NCIS voor de nieuwe wervingsbrochures.",
     "category": [
       "Misdaaddrama",
@@ -466,11 +530,11 @@
     }
   },
   {
-    "id": "play5:1797083100000:yknhhu",
+    "id": "play5:1797084900000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797083100000,
-    "end": 1797086700000,
+    "start": 1797084900000,
+    "end": 1797087900000,
     "description": "Wanneer een adelborst van de marine is vermoord, helpt Ned Dorneget met het onderzoek. Ondertussen ontdekt het team dat Jake en Gibbs goede vrienden zijn geworden.",
     "category": [
       "Misdaaddrama",
@@ -496,11 +560,11 @@
     }
   },
   {
-    "id": "play5:1797086700000:yknhhu",
+    "id": "play5:1797087900000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797086700000,
-    "end": 1797090000000,
+    "start": 1797087900000,
+    "end": 1797091200000,
     "description": "Het onderzoek naar de Irakese terroristengroep 'The Calling', die jonge kinderen ronselt via het internet, wordt internationaal nu de organisatie bommen koopt op de zwarte markt.",
     "category": [
       "Misdaaddrama",
@@ -526,11 +590,11 @@
     }
   },
   {
-    "id": "play5:1797090000000:yknhhu",
+    "id": "play5:1797091200000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797090000000,
-    "end": 1797093300000,
+    "start": 1797091200000,
+    "end": 1797094500000,
     "description": "Na een dodelijke bomaanslag voert het team de jacht op een wereldwijde terroristengroep op en krijgt te maken met een emotioneel en verrassend verlies.",
     "category": [
       "Misdaaddrama",
@@ -556,11 +620,11 @@
     }
   },
   {
-    "id": "play5:1797093300000:yknhhu",
+    "id": "play5:1797094500000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797093300000,
-    "end": 1797096600000,
+    "start": 1797094500000,
+    "end": 1797097200000,
     "description": "Gibbs vecht voor zijn leven op een ziekenhuisschip van de marine nadat hij is neergeschoten door Luke Harris. Ondertussen reizen Tony DiNozzo en CIA-officier Joanna Teague naar Egypte.",
     "category": [
       "Misdaaddrama",
@@ -586,11 +650,11 @@
     }
   },
   {
-    "id": "play5:1797096600000:yknhhu",
+    "id": "play5:1797097200000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797096600000,
-    "end": 1797099900000,
+    "start": 1797097200000,
+    "end": 1797100200000,
     "description": "Gibbs vraagt het team om DEA-agent Luis Mitchell bij te staan in een zaak die maar niet opgelost wordt. DiNozzo ontdekt dat Gibbs een persoonlijke link heeft met Mitchell en dat geeft een nieuwe kijk op Gibbs.",
     "category": [
       "Misdaaddrama",
@@ -616,10 +680,10 @@
     }
   },
   {
-    "id": "play5:1797099900000:yknhhu",
+    "id": "play5:1797100200000:yknhhu",
     "channel": "play5",
     "title": "NCIS",
-    "start": 1797099900000,
+    "start": 1797100200000,
     "end": 1797103200000,
     "description": "Nadat een marinier Gibbs heeft gebeld over een mogelijke zaak, wordt hij vermoord aangetroffen in Quantico en gaan Bishop en McGee undercover als getrouwd stel om een marinier en zijn vrouw te beschermen.",
     "category": [
@@ -710,7 +774,7 @@
     "channel": "play5",
     "title": "NCIS",
     "start": 1797109500000,
-    "end": 1797113100000,
+    "end": 1797112800000,
     "description": "De moord op een onderofficier lijkt op de signatuur van een seriemoordenaar. Het team zoekt uit of er een copycat de moord heeft gepleegd.",
     "category": [
       "Misdaaddrama",
@@ -736,11 +800,11 @@
     }
   },
   {
-    "id": "play5:1797113100000:dswtyn",
+    "id": "play5:1797112800000:dswtyn",
     "channel": "play5",
     "title": "Criminal Minds",
-    "start": 1797113100000,
-    "end": 1797116400000,
+    "start": 1797112800000,
+    "end": 1797116100000,
     "description": "Een jongen die verdween op Halloween duikt een jaar later opnieuw op. Het BAU-team moet ingrijpen wanneer een ander kind in gelijkaardige omstandigheden verdwijnt.",
     "category": [
       "Dramaserie",
@@ -756,6 +820,36 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F11133057~~2FEP027942270128,imi:e3b0ec08fc1e313046100dbf96b60d86b8399729",
       "episodeName": "Boxed In",
+      "genres": [
+        "Dramaserie",
+        "Misdaaddrama"
+      ],
+      "productionDate": "2014",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F8d082383-bb57-406b-b7ff-14ae1661d82f"
+    }
+  },
+  {
+    "id": "play5:1797116100000:dswtyn",
+    "channel": "play5",
+    "title": "Criminal Minds",
+    "start": 1797116100000,
+    "end": 1797120000000,
+    "description": "Het BAU-team wordt ingeschakeld om de dood van verschillende jonge mannen in Montana te onderzoeken. Intussen worstelt J.J. met zijn gevoelens na de dood van zijn zus.",
+    "category": [
+      "Dramaserie",
+      "Misdaaddrama"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F11133063~~2FEP027942270129%2Cimi%3A5694b3ce86b88741989b282865840c97dc70ac4e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 10,
+    "episode": 6,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F11133063~~2FEP027942270129,imi:5694b3ce86b88741989b282865840c97dc70ac4e",
+      "episodeName": "If the Shoe Fits",
       "genres": [
         "Dramaserie",
         "Misdaaddrama"

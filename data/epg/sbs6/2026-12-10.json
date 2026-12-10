@@ -313,7 +313,7 @@
     "title": "Hart van Nederland",
     "start": 1796889600000,
     "end": 1796890500000,
-    "description": "'Waar praat Nederland vandaag over?",
+    "description": "<span class=\"label label--updated\">Update</span> De Nutri-Score in de supermarkt zorgt er niet meteen voor dat er gezondere producten in de schappen liggen...",
     "category": [
       "Actueel"
     ],
@@ -327,7 +327,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -502,7 +503,7 @@
     "channel": "sbs6",
     "title": "Nieuws van de dag",
     "start": 1796898600000,
-    "end": 1796901600000,
+    "end": 1796901660000,
     "description": "Met in deze uitzending: * Het einde is zoek als je de snelweg mag blokkeren.",
     "category": [
       "Actueel"
@@ -523,10 +524,10 @@
     }
   },
   {
-    "id": "sbs6:1796901600000:2eepw1",
+    "id": "sbs6:1796901660000:2eepw1",
     "channel": "sbs6",
     "title": "Prijzenjacht",
-    "start": 1796901600000,
+    "start": 1796901660000,
     "end": 1796903580000,
     "description": "In 'Prijzenjacht' draait het om het schatten van de juiste prijs.",
     "category": [],
@@ -593,7 +594,7 @@
     "channel": "sbs6",
     "title": "Vier linkerhanden",
     "start": 1796910300000,
-    "end": 1796913600000,
+    "end": 1796913540000,
     "description": "John en Kees de Bever zijn gewend om samen de show te stelen, maar hoe vergaat het hen tijdens het klussen?",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/v/carrousel/vier-linkerhanden-798532042.jpg",
@@ -611,10 +612,10 @@
     }
   },
   {
-    "id": "sbs6:1796913600000:4xdmkm",
+    "id": "sbs6:1796913540000:4xdmkm",
     "channel": "sbs6",
     "title": "Huizen onder de hamer",
-    "start": 1796913600000,
+    "start": 1796913540000,
     "end": 1796917800000,
     "description": "Tommy is onder de indruk van het adembenemende uitzicht over de stad vanuit een Londense hoogbouwflat.",
     "category": [],
@@ -683,8 +684,8 @@
     "channel": "sbs6",
     "title": "Nieuws van de dag",
     "start": 1796922300000,
-    "end": 1796925360000,
-    "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
+    "end": 1796925300000,
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Mogelijke sabotage op de Maasvlakte roept vragen op Na de brand aan een...",
     "category": [
       "Actueel"
     ],
@@ -698,15 +699,16 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
   {
-    "id": "sbs6:1796925360000:2eepw1",
+    "id": "sbs6:1796925300000:2eepw1",
     "channel": "sbs6",
     "title": "Prijzenjacht",
-    "start": 1796925360000,
+    "start": 1796925300000,
     "end": 1796927340000,
     "description": "In 'Prijzenjacht' draait het om het schatten van de juiste prijs.",
     "category": [],
@@ -727,7 +729,7 @@
     "title": "De bondgenoten",
     "start": 1796927340000,
     "end": 1796930880000,
-    "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
+    "description": "De groepsopdracht wordt gespeeld waarbij er een filmthema-feest op het spel staat.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/d/carrousel/de-bondgenoten-797278162.jpg",
     "icon": null,
@@ -748,7 +750,7 @@
     "end": 1796935020000,
     "description": "Pepijn, de nieuwkomer op de Spoedeisende Hulp in Medisch Centrum West, vraagt zich steeds vaker af of hij wel het...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/s/carrousel/sem-abelskamp-pepijn-medisch-centrum-west.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -768,7 +770,7 @@
     "title": "Vandaag inside",
     "start": 1796935020000,
     "end": 1796938980000,
-    "description": "In 'Vandaag inside' geven Wilfred Genee, Johan Derksen en René van der Gijp hun kijk op het nieuws en de actualiteit.",
+    "description": "<span class=\"label label--updated\">Update</span> Albert Verlinde schuift aan als tafelgast bij Johan Derksen, Wilfred Genee en René van der Gijp...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/v/carrousel/vandaag-inside-797278192.jpg",
     "icon": null,
@@ -778,7 +780,9 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "updated"
+      ]
     }
   },
   {
@@ -830,7 +834,7 @@
     "title": "De bondgenoten",
     "start": 1796941980000,
     "end": 1796945220000,
-    "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
+    "description": "De groepsopdracht wordt gespeeld waarbij er een filmthema-feest op het spel staat.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/d/carrousel/de-bondgenoten-797278162.jpg",
     "icon": null,

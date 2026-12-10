@@ -34,7 +34,7 @@
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1797038880000,
-    "end": 1797057000000,
+    "end": 1797038940000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -58,11 +58,39 @@
     }
   },
   {
+    "id": "playsports1:1797038940000:xykime",
+    "channel": "playsports1",
+    "title": "Play Sports",
+    "start": 1797038940000,
+    "end": 1797057000000,
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A2010393cff0ac83f1c51800225dfd77bae30333e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:2010393cff0ac83f1c51800225dfd77bae30333e",
+      "episodeName": null,
+      "genres": [
+        "Sport"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
     "id": "playsports1:1797057000000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1797057000000,
-    "end": 1797063600000,
+    "end": 1797063480000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -85,6 +113,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797063480000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1797063480000,
+    "end": 1797063600000,
+    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131%2Cimi%3A24fb563f95eec51ffcee4edcade33d0b20280763/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026120431,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617830~~2FEP033948602131,imi:24fb563f95eec51ffcee4edcade33d0b20280763",
+      "episodeName": "Bayern Munich vs. SC Paderborn",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
     }
   },
   {
@@ -122,7 +180,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1797069840000,
-    "end": 1797076200000,
+    "end": 1797069900000,
     "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
     "category": [
       "Sport",
@@ -148,11 +206,41 @@
     }
   },
   {
+    "id": "playsports1:1797069900000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1797069900000,
+    "end": 1797076200000,
+    "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928%2Cimi%3A83360f76d0b738a15794ae0d32fd8aa6436dcbc3/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026120528,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928,imi:83360f76d0b738a15794ae0d32fd8aa6436dcbc3",
+      "episodeName": "Eintracht Frankfurt - Werder Bremen",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+    }
+  },
+  {
     "id": "playsports1:1797076200000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1797076200000,
-    "end": 1797082500000,
+    "end": 1797076380000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",
@@ -178,11 +266,41 @@
     }
   },
   {
+    "id": "playsports1:1797076380000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1797076380000,
+    "end": 1797082500000,
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3A2f58f3fe74882863881b2fbe2cc692579ff1ecb9/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026120629,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:2f58f3fe74882863881b2fbe2cc692579ff1ecb9",
+      "episodeName": "FC Schalke 04 - Borussia Dortmund",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+    }
+  },
+  {
     "id": "playsports1:1797082500000:amnfa6",
     "channel": "playsports1",
     "title": "Premier League Review",
     "start": 1797082500000,
-    "end": 1797085800000,
+    "end": 1797082620000,
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "category": [
       "Sport",
@@ -197,6 +315,36 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:03afb35ea5df691336b9d59536f876882fdffb31",
+      "episodeName": "Aflevering 90",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
+    }
+  },
+  {
+    "id": "playsports1:1797082620000:amnfa6",
+    "channel": "playsports1",
+    "title": "Premier League Review",
+    "start": 1797082620000,
+    "end": 1797085800000,
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076%2Cimi%3A71fb2c05839734dd2c8719b4ab109b27fd50c62b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 90,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34816019~~2FEP055411400076,imi:71fb2c05839734dd2c8719b4ab109b27fd50c62b",
       "episodeName": "Aflevering 90",
       "genres": [
         "Sport",
@@ -392,7 +540,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1797106200000,
-    "end": 1797107100000,
+    "end": 1797106260000,
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "category": [
       "Sport",
@@ -415,6 +563,66 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797106260000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1797106260000,
+    "end": 1797106980000,
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585253~~2FEP033946612571%2Cimi%3Ab935e2aeaa23b0a8847270c9dfbb2ce2a57ece07/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026121271,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585253~~2FEP033946612571,imi:b935e2aeaa23b0a8847270c9dfbb2ce2a57ece07",
+      "episodeName": "Liverpool - Leeds United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797106980000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1797106980000,
+    "end": 1797107100000,
+    "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928%2Cimi%3A1861d9d109ebdff59666b6b54556460143650e23/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026120528,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617915~~2FEP033948601928,imi:1861d9d109ebdff59666b6b54556460143650e23",
+      "episodeName": "Eintracht Frankfurt - Werder Bremen",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
     }
   },
   {
@@ -452,7 +660,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1797113400000,
-    "end": 1797119580000,
+    "end": 1797113460000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",
@@ -467,6 +675,36 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:db2daaa11fca4e384daa4b04805b3bdd457c353d",
+      "episodeName": "FC Schalke 04 - Borussia Dortmund",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+    }
+  },
+  {
+    "id": "playsports1:1797113460000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1797113460000,
+    "end": 1797119580000,
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929%2Cimi%3A2a06f1dca286aacae8055e3734cbae0b3fd1483e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026120629,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33617948~~2FEP033948601929,imi:2a06f1dca286aacae8055e3734cbae0b3fd1483e",
       "episodeName": "FC Schalke 04 - Borussia Dortmund",
       "genres": [
         "Sport",

@@ -8,9 +8,55 @@
     "competition": null,
     "sport": null,
     "start": 1797038880000,
+    "end": 1797038940000,
+    "status": "aankomend",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1797038940000:xykime",
+    "externalId": null,
+    "title": "Play Sports",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797038940000,
     "end": 1797057000000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1797063480000:11wg5yb",
+    "externalId": null,
+    "title": "Bayern Munich vs. SC Paderborn",
+    "home": null,
+    "away": null,
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797063480000,
+    "end": 1797063600000,
+    "status": "aankomend",
+    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -54,6 +100,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797082500000,
+    "end": 1797082620000,
+    "status": "aankomend",
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1797082620000:amnfa6",
+    "externalId": null,
+    "title": "Aflevering 90",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797082620000,
     "end": 1797085800000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
@@ -276,14 +345,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797038580000:xykime",
+    "id": "sport:playsports4:1797038820000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1797038580000,
+    "start": 1797038820000,
     "end": 1797055200000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -1457,7 +1526,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797057000000,
-    "end": 1797063600000,
+    "end": 1797063480000,
     "status": "aankomend",
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "source": "epg",
@@ -1480,6 +1549,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797069840000,
+    "end": 1797069900000,
+    "status": "aankomend",
+    "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797069900000:eintracht frankfurt - werder bremen",
+    "externalId": null,
+    "title": "Eintracht Frankfurt - Werder Bremen",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797069900000,
     "end": 1797076200000,
     "status": "aankomend",
     "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
@@ -1503,6 +1595,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797076200000,
+    "end": 1797076380000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797076380000:fc schalke 04 - borussia dortmund",
+    "externalId": null,
+    "title": "FC Schalke 04 - Borussia Dortmund",
+    "home": "FC Schalke 04",
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797076380000,
     "end": 1797082500000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
@@ -1572,9 +1687,55 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797106200000,
-    "end": 1797107100000,
+    "end": 1797106260000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797106260000:liverpool - leeds united",
+    "externalId": null,
+    "title": "Liverpool - Leeds United",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797106260000,
+    "end": 1797106980000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797106980000:eintracht frankfurt - werder bremen",
+    "externalId": null,
+    "title": "Eintracht Frankfurt - Werder Bremen",
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797106980000,
+    "end": 1797107100000,
+    "status": "aankomend",
+    "description": "Vanuit de Frankfurt Arena in Frankfurt, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1618,6 +1779,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797113400000,
+    "end": 1797113460000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797113460000:fc schalke 04 - borussia dortmund",
+    "externalId": null,
+    "title": "FC Schalke 04 - Borussia Dortmund",
+    "home": "FC Schalke 04",
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797113460000,
     "end": 1797119580000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
@@ -1909,15 +2093,15 @@
     ]
   },
   {
-    "id": "sport:match:1797032640000:halve finale: ruud - alcaraz",
+    "id": "sport:match:1797032880000:halve finale: ruud - alcaraz",
     "externalId": null,
     "title": "Halve finale: Ruud - Alcaraz",
     "home": "Halve finale: Ruud",
     "away": "Alcaraz",
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1797032640000,
-    "end": 1797038580000,
+    "start": 1797032880000,
+    "end": 1797038820000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",

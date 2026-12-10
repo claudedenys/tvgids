@@ -253,17 +253,17 @@
     ]
   },
   {
-    "id": "sport:playsports2:1797177300000:1ltn7gx",
+    "id": "sport:playsports2:1797177300000:qjkkk5",
     "externalId": null,
-    "title": "Wordt aangekondigd",
+    "title": "Claude Makélélé",
     "home": null,
     "away": null,
-    "competition": null,
-    "sport": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
     "start": 1797177300000,
     "end": 1797179100000,
     "status": "aankomend",
-    "description": "De programmering wordt nog aangekondigd.",
+    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "source": "epg",
     "platforms": [
       "Play Sports 2"
@@ -540,6 +540,29 @@
     "end": 1797177000000,
     "status": "aankomend",
     "description": "Samenvattingen van alle wedstrijden uit de Europa League en Conference League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 4"
+    ],
+    "channels": [
+      "Play Sports 4"
+    ],
+    "channelIds": [
+      "playsports4"
+    ]
+  },
+  {
+    "id": "sport:playsports4:1797177000000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797177000000,
+    "end": 1797179400000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -1748,14 +1771,14 @@
     ]
   },
   {
-    "id": "sport:match:1797119580000:aston villa - crystal palace",
+    "id": "sport:match:1797119700000:aston villa - crystal palace",
     "externalId": null,
     "title": "Aston Villa - Crystal Palace",
     "home": "Aston Villa",
     "away": "Crystal Palace",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797119580000,
+    "start": 1797119700000,
     "end": 1797125760000,
     "status": "aankomend",
     "description": "Vanuit het Villa Park in Birmingham, Engeland.",
@@ -2311,98 +2334,6 @@
     "end": 1797175500000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd FC Groningen - Feyenoord uit de 16e speelronde van de VriendenLoterij Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797177000000:liverpool - leeds united",
-    "externalId": null,
-    "title": "Liverpool - Leeds United",
-    "home": "Liverpool",
-    "away": "Leeds United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797177000000,
-    "end": 1797177600000,
-    "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797177600000:manchester city - chelsea",
-    "externalId": null,
-    "title": "Manchester City - Chelsea",
-    "home": "Manchester City",
-    "away": "Chelsea",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797177600000,
-    "end": 1797178260000,
-    "status": "aankomend",
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797178260000:ajax - fc utrecht",
-    "externalId": null,
-    "title": "Ajax - FC Utrecht",
-    "home": "Ajax",
-    "away": "FC Utrecht",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1797178260000,
-    "end": 1797178500000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd Ajax - FC Utrecht uit de 15e speelronde van de VriendenLoterij Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797178500000:arsenal - bournemouth",
-    "externalId": null,
-    "title": "Arsenal - Bournemouth",
-    "home": "Arsenal",
-    "away": "Bournemouth",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797178500000,
-    "end": 1797179400000,
-    "status": "aankomend",
-    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"

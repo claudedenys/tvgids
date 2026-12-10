@@ -114,31 +114,33 @@
     }
   },
   {
-    "id": "playsports2:1797177300000:1ltn7gx",
+    "id": "playsports2:1797177300000:qjkkk5",
     "channel": "playsports2",
-    "title": "Wordt aangekondigd",
+    "title": "Premier League Stories",
     "start": 1797177300000,
     "end": 1797179100000,
-    "description": "De programmering wordt nog aangekondigd.",
+    "description": "Premier League Stories presenteert de persoonlijkheden die vorm hebben gegeven aan wat nu erkend wordt als 's werelds zwaarste en beste competitie, de Premier League.",
     "category": [
-      "Entertainment"
+      "Docu",
+      "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba%2Cimi%3A2d5ec407b7ce9a0907aa993380b89576db21bfc8/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30311507~~2FEP043309820204%2Cimi%3Aa6afdd4ed02ef5612ce40fafc309249ce4350f05/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 5,
+    "episode": 6,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F514472~~2FSH027803150000~~2Ftba,imi:2d5ec407b7ce9a0907aa993380b89576db21bfc8",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30311507~~2FEP043309820204,imi:a6afdd4ed02ef5612ce40fafc309249ce4350f05",
+      "episodeName": "Claude Makélélé",
       "genres": [
-        "Entertainment"
+        "Docu",
+        "Voetbal"
       ],
-      "productionDate": null,
+      "productionDate": "2025",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F2085cf52-5d6d-425e-a6a6-c47bbaeaf340"
     }
   },
   {
