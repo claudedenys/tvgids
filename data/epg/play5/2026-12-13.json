@@ -34,7 +34,7 @@
     "channel": "play5",
     "title": "Criminal Minds",
     "start": 1797123600000,
-    "end": 1797126900000,
+    "end": 1797126000000,
     "description": "Het team doet onderzoek naar de verdwijning van een bekende advocaat. Tijdens het onderzoek komen heel wat geheimen over zijn verleden aan het licht, die wel eens de reden voor zijn verdwijning zouden kunnen zijn.",
     "category": [
       "Dramaserie",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play5:1797126900000:hxtisv",
+    "id": "play5:1797126000000:hxtisv",
     "channel": "play5",
     "title": "Grey's Anatomy",
-    "start": 1797126900000,
-    "end": 1797129600000,
+    "start": 1797126000000,
+    "end": 1797128700000,
     "description": "Op Simones trouwdag nemen de gebeurtenissen een wending voor verschillende chirurgen. Bailey heeft een grote verrassing en Nick en Meredith herenigen zich.",
     "category": [
       "Dramaserie",
@@ -90,11 +90,39 @@
     }
   },
   {
+    "id": "play5:1797128700000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1797128700000,
+    "end": 1797129600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aa015f06e28a1bad46e9b95c3459aedd86c23fb16/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:a015f06e28a1bad46e9b95c3459aedd86c23fb16",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
     "id": "play5:1797129600000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
     "start": 1797129600000,
-    "end": 1797141900000,
+    "end": 1797134400000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -113,6 +141,64 @@
         "Entertainment"
       ],
       "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1797134400000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1797134400000,
+    "end": 1797135300000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A9b8a5080b84e7de82a60dae9abfe11712b2ee0bd/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:9b8a5080b84e7de82a60dae9abfe11712b2ee0bd",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1797135300000:izgnvb",
+    "channel": "play5",
+    "title": "A Bad Moms Christmas",
+    "start": 1797135300000,
+    "end": 1797141900000,
+    "description": "Alsof het creëren van de perfecte Kerst voor hun gezin niet moeilijk genoeg is, moeten drie moeders ook nog hun best doen terwijl ze hun eigen moeders moeten entertainen wanneer die op bezoek komen.",
+    "category": [
+      "Film",
+      "Comedy"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F13661830~~2FMV015629190000%2Cimi%3Ae8fac9e8adf113be2fbca23c51192db10527338c/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F13661830~~2FMV015629190000,imi:e8fac9e8adf113be2fbca23c51192db10527338c",
+      "episodeName": null,
+      "genres": [
+        "Film",
+        "Comedy"
+      ],
+      "productionDate": "2017",
       "isSportsTeamEvent": false,
       "parentSeriesId": null
     }

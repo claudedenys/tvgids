@@ -1,10 +1,10 @@
 [
   {
-    "id": "npo1:1797201300000:1066wfp",
+    "id": "npo1:1797201600000:1066wfp",
     "channel": "npo1",
     "title": "Ivo op zondag",
-    "start": 1797201300000,
-    "end": 1797204900000,
+    "start": 1797201600000,
+    "end": 1797205200000,
     "description": "In deze honderdste aflevering is er aandacht voor Nederlandse en Amerikaanse kindsterren, met een bijzonder gesprek...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/i/carrousel/ivo-op-zondag-803143152.jpg",
@@ -22,11 +22,11 @@
     }
   },
   {
-    "id": "npo1:1797204900000:1qmbii9",
+    "id": "npo1:1797205200000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1797204900000,
-    "end": 1797205800000,
+    "start": 1797205200000,
+    "end": 1797206100000,
     "description": "Met een samenvatting van het Eredivisieduel Ajax - SC Cambuur.",
     "category": [
       "Actueel"
@@ -47,11 +47,11 @@
     }
   },
   {
-    "id": "npo1:1797205800000:1hsj6yg",
+    "id": "npo1:1797206100000:1hsj6yg",
     "channel": "npo1",
     "title": "WNL op zondag",
-    "start": 1797205800000,
-    "end": 1797209700000,
+    "start": 1797206100000,
+    "end": 1797210000000,
     "description": "Rechts georiënteerde ochtendshow.",
     "category": [
       "Actueel"
@@ -72,11 +72,11 @@
     }
   },
   {
-    "id": "npo1:1797209700000:6psfva",
+    "id": "npo1:1797210000000:6psfva",
     "channel": "npo1",
     "title": "Pauw, De Wit & Moggré",
-    "start": 1797209700000,
-    "end": 1797212400000,
+    "start": 1797210000000,
+    "end": 1797213000000,
     "description": "Talkshow over de actualiteit.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/p/carrousel/pauw-de-wit-806225802.jpg",
@@ -94,36 +94,11 @@
     }
   },
   {
-    "id": "npo1:1797212400000:1qmbii9",
-    "channel": "npo1",
-    "title": "NOS Journaal",
-    "start": 1797212400000,
-    "end": 1797213000000,
-    "description": "Met een samenvatting van het Eredivisieduel Ajax - SC Cambuur.",
-    "category": [
-      "Actueel"
-    ],
-    "image": "https://tvgidsassets.nl/v395/upload/n/carrousel/nos-journaal-802515262.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
-        "actueel",
-        "rerun"
-      ]
-    }
-  },
-  {
     "id": "npo1:1797213000000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1797213000000,
-    "end": 1797223800000,
+    "end": 1797213600000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -139,6 +114,31 @@
       "labels": [
         "program",
         "live",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1797213600000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1797213600000,
+    "end": 1797223800000,
+    "description": "Met een samenvatting van het Eredivisieduel Ajax - SC Cambuur.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v395/upload/n/carrousel/nos-journaal-802515262.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "actueel",
         "rerun"
       ]
@@ -698,7 +698,7 @@
     "title": "Tijd voor MAX",
     "start": 1797243300000,
     "end": 1797246000000,
-    "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
+    "description": "Met in deze uitzending: * Hans Klok blikt terug op de première van de nieuwe show 'The Illusionists', met veel...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-802954502.jpg",
     "icon": null,
@@ -1099,7 +1099,7 @@
     "end": 1797267600000,
     "description": "Zendtijd voor politieke partijen in Nederland.",
     "category": [],
-    "image": null,
+    "image": "https://tvgidsassets.nl/v395/upload/p/carrousel/politieke-partijen-810566522.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,

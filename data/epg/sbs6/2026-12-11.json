@@ -313,7 +313,7 @@
     "title": "Hart van Nederland",
     "start": 1796976000000,
     "end": 1796976900000,
-    "description": "'Waar praat Nederland vandaag over?",
+    "description": "<span class=\"label label--updated\">Update</span> Een grote stroomstoring in Overijssel zorgt voor allerlei problemen...",
     "category": [
       "Actueel"
     ],
@@ -327,7 +327,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -637,7 +638,7 @@
     "channel": "sbs6",
     "title": "Droomhuis op het platteland",
     "start": 1797004260000,
-    "end": 1797007740000,
+    "end": 1797007800000,
     "description": "Alistair Appleton helpt een stel uit Doncaster in South Yorkshire aan een nieuw thuis in de prachtige valleien van...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/e/carrousel/escape-to-the-country-802192782.jpg",
@@ -655,10 +656,10 @@
     }
   },
   {
-    "id": "sbs6:1797007740000:1k6yy12",
+    "id": "sbs6:1797007800000:1k6yy12",
     "channel": "sbs6",
     "title": "Hart van Nederland",
-    "start": 1797007740000,
+    "start": 1797007800000,
     "end": 1797008700000,
     "description": "'Waar praat Nederland vandaag over?",
     "category": [
@@ -683,8 +684,8 @@
     "channel": "sbs6",
     "title": "Nieuws van de dag",
     "start": 1797008700000,
-    "end": 1797011700000,
-    "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
+    "end": 1797011580000,
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Alisha Müller, Sander Schaepman, Patrick Pouw en Victor vlam schuiven vanavond aan bij...",
     "category": [
       "Actueel"
     ],
@@ -698,16 +699,17 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
   {
-    "id": "sbs6:1797011700000:2eepw1",
+    "id": "sbs6:1797011580000:2eepw1",
     "channel": "sbs6",
     "title": "Prijzenjacht",
-    "start": 1797011700000,
-    "end": 1797013740000,
+    "start": 1797011580000,
+    "end": 1797013620000,
     "description": "In 'Prijzenjacht' draait het om het schatten van de juiste prijs.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/p/carrousel/prijzenjacht-801344812.jpg",
@@ -722,11 +724,11 @@
     }
   },
   {
-    "id": "sbs6:1797013740000:1ddldj5",
+    "id": "sbs6:1797013620000:1ddldj5",
     "channel": "sbs6",
     "title": "De bondgenoten",
-    "start": 1797013740000,
-    "end": 1797017340000,
+    "start": 1797013620000,
+    "end": 1797017220000,
     "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/d/carrousel/de-bondgenoten-797278162.jpg",
@@ -741,11 +743,11 @@
     }
   },
   {
-    "id": "sbs6:1797017340000:ykt86w",
+    "id": "sbs6:1797017220000:ykt86w",
     "channel": "sbs6",
     "title": "Urk!",
-    "start": 1797017340000,
-    "end": 1797021300000,
+    "start": 1797017220000,
+    "end": 1797021360000,
     "description": "Gerda en haar man Klaas verhuisden twee jaar geleden naar een grotere woning.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/u/carrousel/urk-801833122.jpg",
@@ -763,14 +765,14 @@
     }
   },
   {
-    "id": "sbs6:1797021300000:1rq69gz",
+    "id": "sbs6:1797021360000:1rq69gz",
     "channel": "sbs6",
     "title": "Vandaag inside",
-    "start": 1797021300000,
-    "end": 1797025500000,
-    "description": "In 'Vandaag inside' geven Wilfred Genee, Johan Derksen en René van der Gijp hun kijk op het nieuws en de actualiteit.",
+    "start": 1797021360000,
+    "end": 1797025380000,
+    "description": "<span class=\"label label--updated\">Update</span> Wouter de Winther schuift aan als tafelgast bij Johan Derksen, Wilfred Genee en René van der Gijp...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/v/carrousel/vandaag-inside-797278192.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -778,15 +780,17 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "updated"
+      ]
     }
   },
   {
-    "id": "sbs6:1797025500000:1k6yy12",
+    "id": "sbs6:1797025380000:1k6yy12",
     "channel": "sbs6",
     "title": "Hart van Nederland",
-    "start": 1797025500000,
-    "end": 1797026760000,
+    "start": 1797025380000,
+    "end": 1797026520000,
     "description": "'Waar praat Nederland vandaag over?",
     "category": [
       "Actueel"
@@ -806,11 +810,11 @@
     }
   },
   {
-    "id": "sbs6:1797026760000:16r3jxd",
+    "id": "sbs6:1797026520000:16r3jxd",
     "channel": "sbs6",
     "title": "Shownieuws",
-    "start": 1797026760000,
-    "end": 1797028980000,
+    "start": 1797026520000,
+    "end": 1797028740000,
     "description": "Het laatste nieuws uit de wereld van showbizz en entertainment.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/s/carrousel/shownieuws-798151752.jpg",
@@ -825,11 +829,11 @@
     }
   },
   {
-    "id": "sbs6:1797028980000:1v08pes",
+    "id": "sbs6:1797028740000:1v08pes",
     "channel": "sbs6",
     "title": "Sing with me",
-    "start": 1797028980000,
-    "end": 1797034680000,
+    "start": 1797028740000,
+    "end": 1797034500000,
     "description": "Annabel is het jongste talent van dit seizoen.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/s/carrousel/sing-with-me-798907822.jpg",

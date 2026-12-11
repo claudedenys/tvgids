@@ -28,35 +28,39 @@
     }
   },
   {
-    "id": "vtm:1797120600000:48zb9",
+    "id": "vtm:1797120600000:a125ad",
     "channel": "vtm",
-    "title": "Geen uitzending",
+    "title": "Happy Hour",
     "start": 1797120600000,
-    "end": 1797124200000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "end": 1797123900000,
+    "description": "Ruben nodigt deze keer Tom Boonen, Herman Brusselmans en Kamagurka uit.",
+    "category": [
+      "Talkshow"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34737824~~2FEP065745630015%2Cimi%3A278ac2fd963f39740ec7ad5f2e144ed5c7ffa108/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 1,
+    "episode": 15,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:46c06011ed86f685cbcd3a7114f581a0f9ba3a61",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34737824~~2FEP065745630015,imi:278ac2fd963f39740ec7ad5f2e144ed5c7ffa108",
+      "episodeName": "Aflevering 15",
+      "genres": [
+        "Talkshow"
+      ],
+      "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F33889110~~2FSH065745630000"
     }
   },
   {
-    "id": "vtm:1797124200000:48zb9",
+    "id": "vtm:1797123900000:48zb9",
     "channel": "vtm",
     "title": "Geen uitzending",
-    "start": 1797124200000,
-    "end": 1797138300000,
+    "start": 1797123900000,
+    "end": 1797127500000,
     "description": null,
     "category": [],
     "image": null,
@@ -76,11 +80,35 @@
     }
   },
   {
+    "id": "vtm:1797127500000:48zb9",
+    "channel": "vtm",
+    "title": "Geen uitzending",
+    "start": 1797127500000,
+    "end": 1797138300000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:46c06011ed86f685cbcd3a7114f581a0f9ba3a61",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
     "id": "vtm:1797138300000:9sxbym",
     "channel": "vtm",
     "title": "Plop & de Peppers",
     "start": 1797138300000,
-    "end": 1797138900000,
+    "end": 1797138600000,
     "description": "Alleskunner Pepijn kan helaas niet dansen. Hij moet het echter snel leren omdat hij naar een dansfeest gaat. Plop is een goede danser en wil Pepijn helpen. Maar ze moeten het stiekem doen want hij wil niet dat zijn vrienden het weten.",
     "category": [
       "Kids",
@@ -106,10 +134,10 @@
     }
   },
   {
-    "id": "vtm:1797138900000:1jvjceq",
+    "id": "vtm:1797138600000:1jvjceq",
     "channel": "vtm",
     "title": "Wissper",
-    "start": 1797138900000,
+    "start": 1797138600000,
     "end": 1797139200000,
     "description": "Ritchie de struisvogel is de grootste vogel die er is, maar hij kan niet vliegen. Wissper, Peggy, Otis en Gertie proberen hem te leren vliegen, maar zijn vleugels zijn te klein.",
     "category": [
@@ -140,7 +168,7 @@
     "channel": "vtm",
     "title": "Wissper",
     "start": 1797139200000,
-    "end": 1797139800000,
+    "end": 1797139500000,
     "description": "Gale de walvis keert terug van een lange reis door de oceaan. Bij haar thuiskomst ontdekt ze dat de andere walvissen een heel nieuw walvislied en waterdans hebben geleerd, en dat ze haar helemaal vergeten waren.",
     "category": [
       "Kids",
@@ -166,10 +194,10 @@
     }
   },
   {
-    "id": "vtm:1797139800000:1xqpbaz",
+    "id": "vtm:1797139500000:1xqpbaz",
     "channel": "vtm",
     "title": "De avonturen van Lolly Lolbroek",
-    "start": 1797139800000,
+    "start": 1797139500000,
     "end": 1797140400000,
     "description": "Het drankje van Lex Loustic verandert iedereen die het drinkt in een vrucht. Terwijl Hubert en Max het brouwsel naar binnen slurpen, probeert Cara in de gunst te komen bij Max door een toverspreuk op te zeggen.",
     "category": [
@@ -200,7 +228,7 @@
     "channel": "vtm",
     "title": "Maya de Bij",
     "start": 1797140400000,
-    "end": 1797141300000,
+    "end": 1797141000000,
     "description": "Bijenwas denkt dat het geheim van de perfecte organisatie van de mieren in hun lied zit. Daarom steelt hij het. Maya wil de mieren helpen hun lied terug te krijgen.",
     "category": [
       "Kids",
@@ -226,11 +254,11 @@
     }
   },
   {
-    "id": "vtm:1797141300000:qh1ga3",
+    "id": "vtm:1797141000000:qh1ga3",
     "channel": "vtm",
     "title": "Maya de Bij",
-    "start": 1797141300000,
-    "end": 1797141900000,
+    "start": 1797141000000,
+    "end": 1797141600000,
     "description": "Flip zat vroeger in een populair muziekgroepje samen met zijn neven. Maya besluit om hen te herenigen, maar dat verloopt niet zonder slag of stoot.",
     "category": [
       "Kids",
@@ -256,10 +284,10 @@
     }
   },
   {
-    "id": "vtm:1797141900000:4pncsq",
+    "id": "vtm:1797141600000:4pncsq",
     "channel": "vtm",
     "title": "Nurdys",
-    "start": 1797141900000,
+    "start": 1797141600000,
     "end": 1797142200000,
     "description": "De Nurdys spelen rond de vijver. De eend luiert op de oever onder een parasol. Als zijn vriend de kikker uit het water komt, spelen ze samen een spelletje koekoek en hebben ze een geweldige tijd.",
     "category": [
@@ -320,7 +348,7 @@
     "channel": "vtm",
     "title": "Echte Verhalen: De Buurtpolitie",
     "start": 1797143700000,
-    "end": 1797145500000,
+    "end": 1797145200000,
     "description": "Koen en Tineke onderzoeken de verdwijning van een wielertoerist en de diefstal van een tractor. Tot hun verbazing vinden ze een verband tussen beide zaken. Een winkeldetective wordt neergestoken.",
     "category": [
       "Dramaserie",
@@ -346,11 +374,11 @@
     }
   },
   {
-    "id": "vtm:1797145500000:z12ppx",
+    "id": "vtm:1797145200000:z12ppx",
     "channel": "vtm",
     "title": "Pieter Konijn op de Vlucht",
-    "start": 1797145500000,
-    "end": 1797150600000,
+    "start": 1797145200000,
+    "end": 1797150300000,
     "description": "Bea, Thomas en de konijnen vormen een geïmproviseerd gezin, maar zijn ondeugendheid wordt niet door iedereen op prijs gesteld. Pieter Konijn verlaat de veiligheid van zijn tuin, en komt terecht in een wereld waar zijn kattenkwaad wel wordt gewaardeerd. Maar wanneer zijn familie alles op het spel zet om hem te vinden, wordt Peter gedwongen een keuze te maken.",
     "category": [
       "Kids",
@@ -376,10 +404,10 @@
     }
   },
   {
-    "id": "vtm:1797150600000:1arhzs2",
+    "id": "vtm:1797150300000:1arhzs2",
     "channel": "vtm",
     "title": "Gerben & Steffi De Leven",
-    "start": 1797150600000,
+    "start": 1797150300000,
     "end": 1797151200000,
     "description": "Gerben organiseert een onvergetelijke verjaardag vol verrassingen. Een uitgebreide brunch met Italiaanse hapjes zet de toon, gevolgd door een mysterieus uitje naar een waterpretpark. Later trekt hij met zijn familie en vrienden naar Suikerrock.",
     "category": [
@@ -488,7 +516,7 @@
     "channel": "vtm",
     "title": "VTM Nieuws",
     "start": 1797163200000,
-    "end": 1797165300000,
+    "end": 1797165600000,
     "description": "Nieuws van de dag met achtergrondinformatie, gevolgd door uitgebreide sportverslaggeving.",
     "category": [
       "Actua"
@@ -512,10 +540,10 @@
     }
   },
   {
-    "id": "vtm:1797165300000:dnc634",
+    "id": "vtm:1797165600000:dnc634",
     "channel": "vtm",
     "title": "Het Weer (middag)",
-    "start": 1797165300000,
+    "start": 1797165600000,
     "end": 1797165900000,
     "description": "Blik op het weer in Vlaanderen en daarbuiten.",
     "category": [
@@ -544,7 +572,7 @@
     "channel": "vtm",
     "title": "Chicago Fire",
     "start": 1797165900000,
-    "end": 1797169500000,
+    "end": 1797169800000,
     "description": "Een auto-ongeluk stelt Kidd en Vasquez voor een raadsel. Herrmann krijgt de kans om in de schijnwerpers te staan. Violet en Novak krijgen te maken met een moreel dilemma.",
     "category": [
       "Dramaserie",
@@ -570,10 +598,10 @@
     }
   },
   {
-    "id": "vtm:1797169500000:tfdwix",
+    "id": "vtm:1797169800000:tfdwix",
     "channel": "vtm",
     "title": "Chicago Med",
-    "start": 1797169500000,
+    "start": 1797169800000,
     "end": 1797174000000,
     "description": "Archer wordt tijdens een complexe zaak geconfronteerd met zijn eigen sterfelijkheid. Een vreemde gewoonte van een patiënt verbaast Charles en Theo, terwijl een schokkende diagnose een arts van Gaffney treft.",
     "category": [
@@ -776,7 +804,7 @@
     "channel": "vtm",
     "title": "Anastasya op een Ander",
     "start": 1797197100000,
-    "end": 1797201900000,
+    "end": 1797201600000,
     "description": "Anastasya duikt in de wereld van Omar en ontdekt zijn drukke leven. Tijdens deze date onderzoeken de twee of hun totaal verschillende levensstijlen en karakters bij elkaar passen en of er een vonk overslaat.",
     "category": [
       "Reality"
@@ -800,10 +828,10 @@
     }
   },
   {
-    "id": "vtm:1797201900000:ibl8mo",
+    "id": "vtm:1797201600000:ibl8mo",
     "channel": "vtm",
     "title": "Gover zoekt Vrienden",
-    "start": 1797201900000,
+    "start": 1797201600000,
     "end": 1797203400000,
     "description": "Gover trekt naar Brussel, waar niemand hem kent. Onbekend zijn, blijkt echter ook deuren te sluiten. Met hulp van zijn AI-therapeut gaat hij op zoek naar vrienden. In een klein restaurant wacht hem een onverwacht mooie ontmoeting.",
     "category": [

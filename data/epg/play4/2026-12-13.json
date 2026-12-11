@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play4:1797121800000:1f76dxw",
+    "id": "play4:1797120600000:1f76dxw",
     "channel": "play4",
     "title": "De Tafel van de Week",
-    "start": 1797121800000,
-    "end": 1797123900000,
+    "start": 1797120600000,
+    "end": 1797122700000,
     "description": "Een bundel van alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert of Tine.",
     "category": [
       "Talkshow",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play4:1797123900000:1f76dxw",
+    "id": "play4:1797122700000:1f76dxw",
     "channel": "play4",
     "title": "De Tafel van de Week",
-    "start": 1797123900000,
-    "end": 1797126000000,
+    "start": 1797122700000,
+    "end": 1797124500000,
     "description": "Een bundel van alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert of Tine.",
     "category": [
       "Talkshow",
@@ -87,6 +87,62 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F31099277~~2FSH060235400000"
+    }
+  },
+  {
+    "id": "play4:1797124500000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797124500000,
+    "end": 1797130200000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A4dcc104ef3798edc2b3a93b8991a1adda7917d14/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:4dcc104ef3798edc2b3a93b8991a1adda7917d14",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797130200000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797130200000,
+    "end": 1797133800000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A63e3f355947fe9a2e7718b8f12c18be8fba88b48/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:63e3f355947fe9a2e7718b8f12c18be8fba88b48",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

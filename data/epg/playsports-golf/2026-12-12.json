@@ -120,40 +120,70 @@
     }
   },
   {
-    "id": "playsports-golf:1797055200000:zzkb3f",
+    "id": "playsports-golf:1797055200000:brfzum",
     "channel": "playsports-golf",
-    "title": "DP World Tour",
+    "title": "WTGL Golf League",
     "start": 1797055200000,
-    "end": 1797066000000,
-    "description": "Verslag van de tweede dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
+    "end": 1797062400000,
+    "description": "Verslag van de wedstrijd Atlanta Drive GC - Los Angeles Golf Club, gespeeld in de WTGL Golf League.",
     "category": [
       "Sport",
       "Golf"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34647435~~2FEP049392790527%2Cimi%3Aa02c141fd567ac466e8f253efb43a46805faa88e/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34305691~~2FEP066817490008%2Cimi%3A794d1e86425dcf64a2a6741075ad47b3ced9852f/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 92790000,
-    "episode": 2026121127,
+    "season": 17490000,
+    "episode": 2026120608,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34647435~~2FEP049392790527,imi:a02c141fd567ac466e8f253efb43a46805faa88e",
-      "episodeName": "AfrAsia Bank Mauritius Open: Dag 2",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34305691~~2FEP066817490008,imi:794d1e86425dcf64a2a6741075ad47b3ced9852f",
+      "episodeName": "Atlanta Drive GC - Los Angeles Golf Club",
+      "genres": [
+        "Sport",
+        "Golf"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34198343~~2FSH066817490000"
+    }
+  },
+  {
+    "id": "playsports-golf:1797062400000:lt7aff",
+    "channel": "playsports-golf",
+    "title": "DP World Tour Hoogtepunten",
+    "start": 1797062400000,
+    "end": 1797064200000,
+    "description": "Hoogtepunten van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.",
+    "category": [
+      "Sport",
+      "Golf"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34655057~~2FEP049393090273%2Cimi%3A7748c36881620313276083bdd1b30717c75c542f/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 2026120973,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34655057~~2FEP049393090273,imi:7748c36881620313276083bdd1b30717c75c542f",
+      "episodeName": "Capital.com Australian Open",
       "genres": [
         "Sport",
         "Golf"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F20993758~~2FSH049392790000"
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23151354~~2FSH049393090000"
     }
   },
   {
-    "id": "playsports-golf:1797066000000:zzkb3f",
+    "id": "playsports-golf:1797064200000:zzkb3f",
     "channel": "playsports-golf",
     "title": "DP World Tour",
-    "start": 1797066000000,
+    "start": 1797064200000,
     "end": 1797082200000,
     "description": "Verslag van de derde dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
     "category": [
@@ -214,7 +244,7 @@
     "channel": "playsports-golf",
     "title": "DP World Tour Hoogtepunten",
     "start": 1797085800000,
-    "end": 1797091200000,
+    "end": 1797087600000,
     "description": "Hoogtepunten van de Capital.com Australian Open, gespeeld op de Kingston Heath Golf Club in Melbourne, Australië.",
     "category": [
       "Sport",
@@ -237,6 +267,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23151354~~2FSH049393090000"
+    }
+  },
+  {
+    "id": "playsports-golf:1797087600000:mkyqbr",
+    "channel": "playsports-golf",
+    "title": "PGA Tour Hoogtepunten",
+    "start": 1797087600000,
+    "end": 1797091200000,
+    "description": "Hoogtepunten van de Hero World Challenge, gespeeld op de Albany Golf Club in de Bahamas.",
+    "category": [
+      "Sport",
+      "Golf"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34657498~~2FEP055230080122%2Cimi%3A62e9c125da5a332d3dd45a747af044e9182b5b47/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 2026120922,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34657498~~2FEP055230080122,imi:62e9c125da5a332d3dd45a747af044e9182b5b47",
+      "episodeName": "Hero World Challenge",
+      "genres": [
+        "Sport",
+        "Golf"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F29193110~~2FSH055230080000"
     }
   },
   {
