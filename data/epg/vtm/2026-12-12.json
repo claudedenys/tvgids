@@ -172,7 +172,7 @@
     "channel": "vtm",
     "title": "Wissper",
     "start": 1797051600000,
-    "end": 1797051900000,
+    "end": 1797052200000,
     "description": "Dan de panda wil leren zingen. Dan is misschien wel een stevige beer, maar zijn stem is eerder hoog en klinkt ook nogal vals. Wissper schakelt de hulp in van Otis de ossenpikker en Gertie de giraffe.",
     "category": [
       "Kids",
@@ -198,10 +198,10 @@
     }
   },
   {
-    "id": "vtm:1797051900000:1xqpbaz",
+    "id": "vtm:1797052200000:1xqpbaz",
     "channel": "vtm",
     "title": "De avonturen van Lolly Lolbroek",
-    "start": 1797051900000,
+    "start": 1797052200000,
     "end": 1797052800000,
     "description": "Lolly, Kara en Marx maken muziek. Hubert loopt tegen de bombardon van Kara en krijgt een flinke bult. Daardoor zijn zijn hersens uit balans en kan hij niet meer marcheren. Net nu er een grote fanfarewedstrijd is.",
     "category": [
@@ -232,7 +232,7 @@
     "channel": "vtm",
     "title": "Maya de Bij",
     "start": 1797052800000,
-    "end": 1797053400000,
+    "end": 1797053700000,
     "description": "Een gewonde vogel valt voor de ingang van het mierennest waardoor alle insecten opgesloten zitten.",
     "category": [
       "Kids",
@@ -258,10 +258,10 @@
     }
   },
   {
-    "id": "vtm:1797053400000:qh1ga3",
+    "id": "vtm:1797053700000:qh1ga3",
     "channel": "vtm",
     "title": "Maya de Bij",
-    "start": 1797053400000,
+    "start": 1797053700000,
     "end": 1797054300000,
     "description": "Bijenwas verplicht iedereen steeds harder te werken. Daarom gaan de werkbijen in staking. Maya probeert een oplossing te bedenken, maar dat blijkt alles alleen maar erger te maken.",
     "category": [
@@ -580,7 +580,7 @@
     "channel": "vtm",
     "title": "Happy Hour",
     "start": 1797081600000,
-    "end": 1797085200000,
+    "end": 1797084900000,
     "description": "Ruben nodigt deze keer Tom Boonen, Herman Brusselmans en Kamagurka uit.",
     "category": [
       "Talkshow"
@@ -604,11 +604,39 @@
     }
   },
   {
-    "id": "vtm:1797085200000:10nqaiu",
+    "id": "vtm:1797084900000:7cjrnb",
+    "channel": "vtm",
+    "title": "VTM Nieuws",
+    "start": 1797084900000,
+    "end": 1797085800000,
+    "description": "Nieuws van de dag met achtergrondinformatie, gevolgd door uitgebreide sportverslaggeving.",
+    "category": [
+      "Actua"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F22110024~~2FSH042925520000~~2F592392278%2Cimi%3A6ee4c31eb50c469c77e1a03e8f7a103260eae908/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 25520000,
+    "episode": 592392278,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F22110024~~2FSH042925520000~~2F592392278,imi:6ee4c31eb50c469c77e1a03e8f7a103260eae908",
+      "episodeName": null,
+      "genres": [
+        "Actua"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fa968bced-b8bb-4fda-bbce-0d09530b4601"
+    }
+  },
+  {
+    "id": "vtm:1797085800000:10nqaiu",
     "channel": "vtm",
     "title": "De Branche-Expert",
-    "start": 1797085200000,
-    "end": 1797087900000,
+    "start": 1797085800000,
+    "end": 1797088200000,
     "description": "De redactie stelt vragen die veel mensen zich thuis ook stellen, maar waar je vaak pas het juiste antwoord op krijgt als je bij iemand langsgaat die het elke dag doet. De presentatoren trekken door heel Vlaanderen, op bezoek bij branche-experts.",
     "category": [
       "Entertainment"
@@ -632,11 +660,11 @@
     }
   },
   {
-    "id": "vtm:1797087900000:17bvfjq",
+    "id": "vtm:1797088200000:17bvfjq",
     "channel": "vtm",
     "title": "Sing Again",
-    "start": 1797087900000,
-    "end": 1797095400000,
+    "start": 1797088200000,
+    "end": 1797095700000,
     "description": "Acht finalisten strijden om de winnaar van 'Sing Again' te worden en 10.000 euro in ontvangst te nemen om hun carrière nieuw leven in te blazen. Natalia, Laura Tesoro en James Cooke jureren de kandidaten, maar het is het publiek dat de winnaar kiest.",
     "category": [
       "Muziek",
@@ -662,10 +690,10 @@
     }
   },
   {
-    "id": "vtm:1797095400000:1r0fv52",
+    "id": "vtm:1797095700000:1r0fv52",
     "channel": "vtm",
     "title": "Lili en Marleen",
-    "start": 1797095400000,
+    "start": 1797095700000,
     "end": 1797098400000,
     "description": "Na controle krijgt Rik een maand de tijd om het sanitair in de Lichttoren te vernieuwen. Volgens Jef en Ida moet Rik ineens ook maar een toilet op de entresol installeren. Rik stemt in, maar bedenkt zich wanneer hij het prijskaartje ziet. Jef en Ida besluiten om het toilet zelf te plaatsen. De werkloze Rikki gaat figureren in de KNS. Niemand is gelukkig met dit initiatief, ook Vicky niet.",
     "category": [

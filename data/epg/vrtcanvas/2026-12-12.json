@@ -234,11 +234,39 @@
     }
   },
   {
-    "id": "vrtcanvas:1797102000000:4li2rk",
+    "id": "vrtcanvas:1797102000000:gwlusz",
+    "channel": "vrtcanvas",
+    "title": "VRT NWS Terzake EXTRA",
+    "start": 1797102000000,
+    "end": 1797104100000,
+    "description": null,
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34857274~~2FSH067656110000~~2Fspecial%2Cimi%3A6d1b7dec5f8e00d529a637febc74c7b855e946ba/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34857274~~2FSH067656110000~~2Fspecial,imi:6d1b7dec5f8e00d529a637febc74c7b855e946ba",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "vrtcanvas:1797104100000:4li2rk",
     "channel": "vrtcanvas",
     "title": "Vigil",
-    "start": 1797102000000,
-    "end": 1797105600000,
+    "start": 1797104100000,
+    "end": 1797107700000,
     "description": "Na Sabi's aanval op Callum probeert Amy de waarheid boven tafel te krijgen, maar de situatie is gespannen. In Schotland gaat Kirsten achter Chapmans moordenaar aan, maar dat is niet zonder gevaar.",
     "category": [
       "Dramaserie",
@@ -264,11 +292,11 @@
     }
   },
   {
-    "id": "vrtcanvas:1797105600000:4li2rk",
+    "id": "vrtcanvas:1797107700000:4li2rk",
     "channel": "vrtcanvas",
     "title": "Vigil",
-    "start": 1797105600000,
-    "end": 1797109200000,
+    "start": 1797107700000,
+    "end": 1797111300000,
     "description": "Amy en Eliza worden gegijzeld door Jabat Al'huriya en worden gedwongen te helpen bij de infiltratie van de basis. Kirsten zet alles op alles om Amy te vinden met behulp van Ramsay.",
     "category": [
       "Dramaserie",
@@ -294,11 +322,11 @@
     }
   },
   {
-    "id": "vrtcanvas:1797109200000:1qk8hqg",
+    "id": "vrtcanvas:1797111300000:1qk8hqg",
     "channel": "vrtcanvas",
     "title": "Supernova",
-    "start": 1797109200000,
-    "end": 1797114900000,
+    "start": 1797111300000,
+    "end": 1797117000000,
     "description": "Een koppel waarvan de een een muzikant is en de ander een schrijver komen voor hete vuren te staan als een van hen dementie ontwikkelt die steeds erger wordt. Ze moeten bedenken hoe ze verder gaan leven.",
     "category": [
       "Drama",
@@ -321,34 +349,6 @@
       "productionDate": "2020",
       "isSportsTeamEvent": false,
       "parentSeriesId": null
-    }
-  },
-  {
-    "id": "vrtcanvas:1797114900000:4a1h4k",
-    "channel": "vrtcanvas",
-    "title": "Fargo",
-    "start": 1797114900000,
-    "end": 1797117720000,
-    "description": "Munch doet een gewaagde zet. Indira en Witt hebben vragen. Wayne neemt de schuld op zich. Gator stelt teleur.",
-    "category": [
-      "Misdaaddrama"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F25926685~~2FEP027702930053%2Cimi%3A475044a30da1882ae78a6af5e30ad539c21e6149/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 5,
-    "episode": 4,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F25926685~~2FEP027702930053,imi:475044a30da1882ae78a6af5e30ad539c21e6149",
-      "episodeName": "Insolubilia",
-      "genres": [
-        "Misdaaddrama"
-      ],
-      "productionDate": "2023",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F6a13af0e-3be8-4036-81a9-40030b9569d3"
     }
   }
 ]

@@ -5,7 +5,7 @@
     "title": "NOS Journaal",
     "start": 1797028800000,
     "end": 1797030300000,
-    "description": "<span class=\"label label--updated\">Update</span> Met sport: * Voetbal: loting WK vrouwen 2027 * Handbal: EK: Nederland - Frankrijk *.....",
+    "description": "Met sport: * Voetbal: loting WK vrouwen 2027 * Handbal: EK: Nederland - Frankrijk *...",
     "category": [
       "Actueel"
     ],
@@ -19,8 +19,7 @@
     "meta": {
       "labels": [
         "program",
-        "actueel",
-        "updated"
+        "actueel"
       ]
     }
   },
@@ -486,7 +485,7 @@
     "title": "Sportjournaal",
     "start": 1797095700000,
     "end": 1797096600000,
-    "description": "Aandacht voor het laatste sportnieuws.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Schaatsen: WB Stavanger * Skie?n: rentree Hirscher...",
     "category": [
       "Sport"
     ],
@@ -500,7 +499,8 @@
     "meta": {
       "labels": [
         "program",
-        "sport"
+        "sport",
+        "updated"
       ]
     }
   },
@@ -510,7 +510,7 @@
     "title": "EenVandaag",
     "start": 1797096600000,
     "end": 1797098700000,
-    "description": "Nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Schoonmakers blijven staken, ondanks nieuwe cao: 'Er wordt niet naar ons geluisterd' *...",
     "category": [
       "Actueel"
     ],
@@ -524,7 +524,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -553,7 +554,7 @@
     "title": "NOS Journaal",
     "start": 1797102000000,
     "end": 1797103800000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Munitiefabriek Servië geëxplodeerd * Opvang ernstig ziek kind onder druk * Puigdomont...",
     "category": [
       "Actueel"
     ],
@@ -568,7 +569,8 @@
       "labels": [
         "program",
         "live",
-        "actueel"
+        "actueel",
+        "updated"
       ]
     }
   },
@@ -580,7 +582,7 @@
     "end": 1797107700000,
     "description": "Willeke Alberti, Floor Jansen, Maan en Keizer treden tijdens Het Kerst Muziekgala 2026 op met kinderen.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/k/carrousel/kerstmuziekgalametedsiliamaximabuddy.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -646,7 +648,7 @@
     "title": "Studio sport",
     "start": 1797114600000,
     "end": 1797116400000,
-    "description": "Met livebeelden en samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Schaatsen: - WB Stavanger - Vier van...",
     "category": [
       "Sport"
     ],
@@ -660,7 +662,8 @@
     "meta": {
       "labels": [
         "program",
-        "sport"
+        "sport",
+        "updated"
       ]
     }
   }

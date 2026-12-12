@@ -324,7 +324,7 @@
     "channel": "ketnet",
     "title": "Mojo Wisseltop",
     "start": 1797227700000,
-    "end": 1797228600000,
+    "end": 1797228300000,
     "description": "Mojo en Bo testen hun nieuwe top, Kersenplukker. Op de kermis verandert hij in een wilde attractie, en zelfs het reuzenrad slaat op hol. Tijd voor een Toptastische redding.",
     "category": [
       "Kids",
@@ -350,11 +350,11 @@
     }
   },
   {
-    "id": "ketnet:1797228600000:1mjgpg7",
+    "id": "ketnet:1797228300000:1mjgpg7",
     "channel": "ketnet",
     "title": "Sarah beweegt",
-    "start": 1797228600000,
-    "end": 1797228900000,
+    "start": 1797228300000,
+    "end": 1797228600000,
     "description": "Sarah woont in een kleurrijke blokkentoren met een gezellig voortuintje aan de rand van de stad. Ze betovert iedereen met haar mooie glimlach. Samen met haar vriendjes gaat ze op avontuur vol bewegingen. Iedereen doet mee.",
     "category": [
       "Kids",
@@ -380,11 +380,11 @@
     }
   },
   {
-    "id": "ketnet:1797228900000:ne1xug",
+    "id": "ketnet:1797228600000:ne1xug",
     "channel": "ketnet",
     "title": "Biggen Bouwers",
-    "start": 1797228900000,
-    "end": 1797229500000,
+    "start": 1797228600000,
+    "end": 1797229200000,
     "description": "Het bed van Rebecca is stuk dus de biggen bouwen een perfecte vervanging. Maar een vermoeide Wilf vindt het bed en valt erin in slaap. Nu moeten de biggen hem voorzichtig naar huis krijgen, zonder hem wakker te maken!",
     "category": [
       "Kids",
@@ -407,6 +407,36 @@
       "productionDate": "2025",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F30735817~~2FSH061662700000"
+    }
+  },
+  {
+    "id": "ketnet:1797229200000:1suh94n",
+    "channel": "ketnet",
+    "title": "Samson en Marie",
+    "start": 1797229200000,
+    "end": 1797229500000,
+    "description": "Marie heeft een date, maar dan merkt ze dat ze een pukkel heeft op haar voorhoofd. O nee. Ze probeert van alles om de pukkel te verbergen, maar niets wat werkt. Tot overmaat van ramp krijgt ze in haar gezicht uitslag van een zalfje.",
+    "category": [
+      "Kids",
+      "Avontuur"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F19731609~~2FEP036193980082%2Cimi%3A78e16155393e677ab4e22583c93004df9c0b1dfb/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 1,
+    "episode": 82,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F19731609~~2FEP036193980082,imi:78e16155393e677ab4e22583c93004df9c0b1dfb",
+      "episodeName": "De pukkel",
+      "genres": [
+        "Kids",
+        "Avontuur"
+      ],
+      "productionDate": "2020",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fb97b6212-7867-4b1f-9181-949ddaef45d2"
     }
   },
   {
@@ -950,7 +980,7 @@
     "channel": "ketnet",
     "title": "Rintje",
     "start": 1797237840000,
-    "end": 1797238500000,
+    "end": 1797238200000,
     "description": "De hondjes willen een taartje kopen, maar hebben niet genoeg geld. Rintje weet iets: ze gaan een klusje doen voor oma en daar vragen ze centjes voor. Oftewel een heitje voor een karweitje.",
     "category": [
       "Kids",
@@ -976,11 +1006,11 @@
     }
   },
   {
-    "id": "ketnet:1797238500000:of3wha",
+    "id": "ketnet:1797238200000:of3wha",
     "channel": "ketnet",
     "title": "Sarah danst",
-    "start": 1797238500000,
-    "end": 1797238740000,
+    "start": 1797238200000,
+    "end": 1797238500000,
     "description": "Sarah woont in een kleurrijke blokkentoren met een gezellig voortuintje aan de rand van de stad. Ze betovert iedereen met haar mooie glimlach. Samen met DJ Sokpop danst ze op de leukste beats.",
     "category": [
       "Entertainment"
@@ -1004,11 +1034,41 @@
     }
   },
   {
-    "id": "ketnet:1797238740000:iu3vup",
+    "id": "ketnet:1797238500000:iu3vup",
     "channel": "ketnet",
     "title": "Pop Papierstad",
-    "start": 1797238740000,
-    "end": 1797239400000,
+    "start": 1797238500000,
+    "end": 1797239100000,
+    "description": "De vrienden gaan samen een wandeling maken in de bergen. Maar wanneer Mae-Mae haar vrienden de verkeerde kant op leidt, wordt de tocht naar de top veel lastiger dan ze hadden verwacht.",
+    "category": [
+      "Kids",
+      "Animatie"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24609401~~2FEP048689160016%2Cimi%3A63ce4801ee8b24a4ac67a4fffe436a1f94e66a4a/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 1,
+    "episode": 16,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24609401~~2FEP048689160016,imi:63ce4801ee8b24a4ac67a4fffe436a1f94e66a4a",
+      "episodeName": "Topje van de berg",
+      "genres": [
+        "Kids",
+        "Animatie"
+      ],
+      "productionDate": "2022",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23334903~~2FSH048689160000"
+    }
+  },
+  {
+    "id": "ketnet:1797239100000:iu3vup",
+    "channel": "ketnet",
+    "title": "Pop Papierstad",
+    "start": 1797239100000,
+    "end": 1797239700000,
     "description": "Het is de jaarlijkse tuin-ontwerpwedstrijd en Zip heeft gewonnen. Hij krijgt een prijs uitgereikt.",
     "category": [
       "Kids",
@@ -1034,10 +1094,10 @@
     }
   },
   {
-    "id": "ketnet:1797239400000:6i2e4j",
+    "id": "ketnet:1797239700000:6i2e4j",
     "channel": "ketnet",
     "title": "Simon Superkonijn",
-    "start": 1797239400000,
+    "start": 1797239700000,
     "end": 1797240000000,
     "description": "Simon en Gaspard proberen Elvis, de hond van hun grootouders, te trainen. Maar Elvis is eigenwijs! Hij luistert totaal niet naar de twee broers: hij weigert een poot te geven! Toch is Elvis, zoals opa zegt, een superhond die alles begrijpt. Als hij een superhond is, luistert hij misschien wel beter naar superhelden? In een handomdraai veranderen Simon en Gaspard in superhelden en duiken ze hun fantasiewereld in. Maar zelfs dan luistert Super-Elvis niet naar Superkonijn of Kapitein Konijn.",
     "category": [
@@ -2228,7 +2288,7 @@
     "channel": "ketnet",
     "title": "Saïd & Anna",
     "start": 1797259500000,
-    "end": 1797260100000,
+    "end": 1797259800000,
     "description": "Saïd en Anna helpen met het repareren van de spullen van mevrouw Sanchez. Terwijl ze bezig zijn, merkt Saïd hoe erg hij zijn oma mist, die zo ver weg woont. Samen met Anna bedenkt hij een plan: ze knutselen hun eigen oma, die altijd dichtbij is. Zal dat echt lukken?",
     "category": [
       "Kids",
@@ -2251,6 +2311,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F25788099~~2FSH048878860000"
+    }
+  },
+  {
+    "id": "ketnet:1797259800000:1suh94n",
+    "channel": "ketnet",
+    "title": "Samson en Marie",
+    "start": 1797259800000,
+    "end": 1797260100000,
+    "description": "Marie is een aantal liedjes aan het fluiten. Samson is jaloers, want hij wil dat ook kunnen. Marie gaat aan de slag om Samson te leren fluiten. Het lukt maar niet en Samson wordt verdrietig. Maar dan heeft Marie een verrassing voor hem.",
+    "category": [
+      "Kids",
+      "Avontuur"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F18940047~~2FEP036193980003%2Cimi%3Afea97310f8b9f2b0ba3f82d282e73244ab9e70bf/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 1,
+    "episode": 7,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F18940047~~2FEP036193980003,imi:fea97310f8b9f2b0ba3f82d282e73244ab9e70bf",
+      "episodeName": "Fluiten",
+      "genres": [
+        "Kids",
+        "Avontuur"
+      ],
+      "productionDate": "2020",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fb97b6212-7867-4b1f-9181-949ddaef45d2"
     }
   },
   {
@@ -2496,7 +2586,7 @@
     "channel": "ketnet",
     "title": "Draken: beschermers van Berk",
     "start": 1797264000000,
-    "end": 1797265500000,
+    "end": 1797265200000,
     "description": "Een gevaarlijke griep verspreidt zich over Berk, en Tandloos is het volgende slachtoffer.",
     "category": [
       "Kids",
@@ -2519,6 +2609,36 @@
       "productionDate": "2013",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F46024b60-efdd-4b14-b41b-208d8adb30e9"
+    }
+  },
+  {
+    "id": "ketnet:1797265200000:usts0h",
+    "channel": "ketnet",
+    "title": "Videoclips #likeme",
+    "start": 1797265200000,
+    "end": 1797265500000,
+    "description": "Clip #LikeMe van Reeks 05 Aflevering 13: #Wontyoustay - Vonken en vuur.",
+    "category": [
+      "Avontuur",
+      "Muziek"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F29979241~~2FEP056506200013%2Cimi%3Ad330d8ae3d2b31da67616a51c04ba4161f9eb8c0/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 5,
+    "episode": 27,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F29979241~~2FEP056506200013,imi:d330d8ae3d2b31da67616a51c04ba4161f9eb8c0",
+      "episodeName": "Vonken en vuur",
+      "genres": [
+        "Avontuur",
+        "Muziek"
+      ],
+      "productionDate": "2025",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F29700826~~2FSH056506200000"
     }
   },
   {

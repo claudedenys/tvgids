@@ -1,10 +1,10 @@
 [
   {
-    "id": "play7:1797290700000:763ay3",
+    "id": "play7:1797288900000:763ay3",
     "channel": "play7",
     "title": "The Christmas Cookbook",
-    "start": 1797290700000,
-    "end": 1797297300000,
+    "start": 1797288900000,
+    "end": 1797294300000,
     "description": "Er springen vonken over tussen een pas vrijgezelle vrouw en de hartelijke oprichter van de X-Mas Club, een feestelijke groep fijnproevers die koken, iets terugdoen voor de gemeenschap en de feestdagen vieren.",
     "category": [
       "Film",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "play7:1797297300000:h43suv",
+    "id": "play7:1797294300000:h43suv",
     "channel": "play7",
     "title": "Bockies Haardvuur",
-    "start": 1797297300000,
-    "end": 1797307200000,
+    "start": 1797294300000,
+    "end": 1797300000000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ae3891203823ffa4ef41d52e8e503dd7c35a320de/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A818e20e9a64f27c6ab7a97e49453a0877d0be320/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,63 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:e3891203823ffa4ef41d52e8e503dd7c35a320de",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:818e20e9a64f27c6ab7a97e49453a0877d0be320",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1797300000000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1797300000000,
+    "end": 1797305700000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ac314feb11d13777fdc374968179613108bcec11b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:c314feb11d13777fdc374968179613108bcec11b",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1797305700000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1797305700000,
+    "end": 1797307200000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aa06ece26e977c0ddc726793fedbaafe3d2513638/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:a06ece26e977c0ddc726793fedbaafe3d2513638",
       "episodeName": null,
       "genres": [
         "Entertainment"
@@ -301,7 +357,7 @@
     "title": "Holly Jolly Christmas",
     "start": 1797343800000,
     "end": 1797350400000,
-    "description": "Geluk, opwinding en verwondering; de lucht is gevuld met verwachting en vreugde.",
+    "description": "Geluk, opwinding en verwondering. De lucht is gevuld met verwachting en vreugde.",
     "category": [
       "Docu"
     ],

@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports1:1797204180000:1prlzbg",
+    "id": "playsports1:1797205080000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1797204180000,
-    "end": 1797210660000,
+    "start": 1797205080000,
+    "end": 1797211560000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "playsports1:1797210660000:xykime",
+    "id": "playsports1:1797211560000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1797210660000,
+    "start": 1797211560000,
     "end": 1797232200000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A8b5eec1dbf11d66f1c612c98f89921112b1ff92a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A13dd99790ce36e9c4b15c072ef8dfb94df32a4bd/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:8b5eec1dbf11d66f1c612c98f89921112b1ff92a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:13dd99790ce36e9c4b15c072ef8dfb94df32a4bd",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -328,11 +328,35 @@
     }
   },
   {
-    "id": "playsports1:1797285300000:qjkkk5",
+    "id": "playsports1:1797285300000:228e5o",
+    "channel": "playsports1",
+    "title": "Florian Vermeersch, als Geordie naar de Tyne-Wear Derby",
+    "start": 1797285300000,
+    "end": 1797286200000,
+    "description": "Geert De Vlieger trekt met wielrenner en fervent Newcastle-fan Florian Vermeersch naar de Tyne-Wear Derby. Van een fietstocht en een Brown Ale in de pub tot de kolkende sfeer op St James' Park en de bittere ontgoocheling na de clash met Sunderland.",
+    "category": [],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34856328~~2FSH067654140000~~2Fspecial%2Cimi%3Ad537f5c1538eaffddbae80a3ee6909b2192d1607/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34856328~~2FSH067654140000~~2Fspecial,imi:d537f5c1538eaffddbae80a3ee6909b2192d1607",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1797286200000:qjkkk5",
     "channel": "playsports1",
     "title": "Premier League Stories",
-    "start": 1797285300000,
-    "end": 1797286860000,
+    "start": 1797286200000,
+    "end": 1797287760000,
     "description": "De carrière van Petr Čech, één van de beste keepers ooit in de Premier League, werd in 2006 bijna voorgoed op zijn kop gezet door het gruwelijke hoofdletsel dat hij opliep. We gaan met hem in gesprek over zijn opmerkelijke herstel en zijn weg terug naar de top.",
     "category": [
       "Docu",
@@ -358,11 +382,11 @@
     }
   },
   {
-    "id": "playsports1:1797286860000:1prlzbg",
+    "id": "playsports1:1797287760000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1797286860000,
-    "end": 1797287580000,
+    "start": 1797287760000,
+    "end": 1797288480000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -388,11 +412,11 @@
     }
   },
   {
-    "id": "playsports1:1797287580000:11wg5yb",
+    "id": "playsports1:1797288480000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1797287580000,
-    "end": 1797293820000,
+    "start": 1797288480000,
+    "end": 1797294780000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",

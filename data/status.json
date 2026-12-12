@@ -2,27 +2,27 @@
   "sources": {
     "telenet.tv": {
       "source": "telenet.tv",
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastSuccess": "2026-08-02T16:12:45.291Z",
       "lastError": null,
       "ok": true,
       "channels": 19,
-      "programmes": 2376,
+      "programmes": 2394,
       "days": 5
     },
     "tvgids.nl": {
       "source": "tvgids.nl",
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastSuccess": "2026-08-02T16:12:45.291Z",
       "lastError": null,
       "ok": true,
       "channels": 13,
-      "programmes": 2498,
+      "programmes": 2513,
       "days": 5
     },
     "xmltv": {
       "source": "xmltv",
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastSuccess": "2026-08-02T16:12:45.291Z",
       "lastError": null,
       "ok": true,
@@ -32,12 +32,12 @@
     },
     "dazn.com": {
       "source": "dazn.com",
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastSuccess": "2026-08-07T08:51:33.263Z",
       "lastError": null,
       "ok": true,
       "channels": 6,
-      "programmes": 180,
+      "programmes": 152,
       "days": 5
     }
   },
@@ -45,376 +45,376 @@
     "vrt1": {
       "channelId": "vrt1",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 218,
+      "programmesCount": 219,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "vrtcanvas": {
       "channelId": "vrtcanvas",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 74,
       "daysAvailable": 5,
-      "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "descriptionAvailable": false,
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "ketnet": {
       "channelId": "ketnet",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 483,
+      "programmesCount": 493,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "vtm": {
       "channelId": "vtm",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 171,
+      "programmesCount": 173,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "vtm2": {
       "channelId": "vtm2",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 62,
+      "programmesCount": 61,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "vtm3": {
       "channelId": "vtm3",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 65,
+      "programmesCount": 66,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "vtm4": {
       "channelId": "vtm4",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 75,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "play4": {
       "channelId": "play4",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 130,
+      "programmesCount": 131,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "play5": {
       "channelId": "play5",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 134,
+      "programmesCount": 137,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "play6": {
       "channelId": "play6",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 152,
+      "programmesCount": 134,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "play7": {
       "channelId": "play7",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 81,
+      "programmesCount": 90,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "npo1": {
       "channelId": "npo1",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 229,
+      "programmesCount": 233,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "npo2": {
       "channelId": "npo2",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 187,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "npo3": {
       "channelId": "npo3",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 426,
+      "programmesCount": 425,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "rtl4": {
       "channelId": "rtl4",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 260,
+      "programmesCount": 261,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "rtl5": {
       "channelId": "rtl5",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 79,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "rtl7": {
       "channelId": "rtl7",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 125,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "rtl8": {
       "channelId": "rtl8",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 56,
+      "programmesCount": 54,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "sbs6": {
       "channelId": "sbs6",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 181,
+      "programmesCount": 182,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "net5": {
       "channelId": "net5",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 116,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "veronica": {
       "channelId": "veronica",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 64,
+      "programmesCount": 65,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports1": {
       "channelId": "playsports1",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 75,
+      "programmesCount": 72,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports2": {
       "channelId": "playsports2",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 24,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports3": {
       "channelId": "playsports3",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 64,
+      "programmesCount": 70,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports4": {
       "channelId": "playsports4",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 61,
+      "programmesCount": 60,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports-premierleague": {
       "channelId": "playsports-premierleague",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 20,
       "daysAvailable": 5,
       "descriptionAvailable": true,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports-golf": {
       "channelId": "playsports-golf",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 61,
+      "programmesCount": 70,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "playsports-open": {
       "channelId": "playsports-open",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
       "programmesCount": 0,
       "daysAvailable": 5,
       "descriptionAvailable": false,
-      "lastDate": "2026-12-15",
-      "firstDate": "2026-12-11"
+      "lastDate": "2026-12-16",
+      "firstDate": "2026-12-12"
     },
     "dazn1": {
       "channelId": "dazn1",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 82,
-      "daysAvailable": 3,
+      "programmesCount": 70,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     },
     "dazn2": {
       "channelId": "dazn2",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 45,
-      "daysAvailable": 3,
+      "programmesCount": 38,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     },
     "dazn3": {
       "channelId": "dazn3",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 36,
-      "daysAvailable": 3,
+      "programmesCount": 30,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     },
     "dazn-jpl1": {
       "channelId": "dazn-jpl1",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 7,
-      "daysAvailable": 3,
+      "programmesCount": 6,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     },
     "dazn-jpl2": {
       "channelId": "dazn-jpl2",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 6,
-      "daysAvailable": 3,
+      "programmesCount": 5,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     },
     "dazn-jpl3": {
       "channelId": "dazn-jpl3",
       "epgAvailable": true,
-      "lastUpdate": "2026-12-11T21:10:17.604Z",
+      "lastUpdate": "2026-12-12T19:54:21.552Z",
       "lastError": null,
-      "programmesCount": 4,
-      "daysAvailable": 3,
+      "programmesCount": 3,
+      "daysAvailable": 2,
       "descriptionAvailable": true,
       "lastDate": "2026-12-13",
-      "firstDate": "2026-12-11"
+      "firstDate": "2026-12-12"
     }
   }
 }

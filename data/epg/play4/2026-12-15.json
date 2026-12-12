@@ -1,9 +1,9 @@
 [
   {
-    "id": "play4:1797291600000:ve7h1t",
+    "id": "play4:1797291900000:ve7h1t",
     "channel": "play4",
     "title": "De Tafel van Gert",
-    "start": 1797291600000,
+    "start": 1797291900000,
     "end": 1797296100000,
     "description": "Samen met een karrenvracht aan Tafelgasten en Tafelspringers werpt Gert Verhulst een kritische, scherpe, interessante en soms ook grappige blik op de actualiteit van de dag.",
     "category": [
@@ -32,7 +32,7 @@
     "channel": "play4",
     "title": "De Tafel van Gert",
     "start": 1797296100000,
-    "end": 1797300600000,
+    "end": 1797300000000,
     "description": "Samen met een karrenvracht aan Tafelgasten en Tafelspringers werpt Gert Verhulst een kritische, scherpe, interessante en soms ook grappige blik op de actualiteit van de dag.",
     "category": [
       "Talkshow"
@@ -56,11 +56,11 @@
     }
   },
   {
-    "id": "play4:1797300600000:h43suv",
+    "id": "play4:1797300000000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1797300600000,
-    "end": 1797306600000,
+    "start": 1797300000000,
+    "end": 1797305700000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -74,6 +74,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:e23e0102716071ade8d0d05874e0f2e0c38258ae",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797305700000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797305700000,
+    "end": 1797306600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A2dc152ba1f3a082f921bf5ac13e240f91cfa343d/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:2dc152ba1f3a082f921bf5ac13e240f91cfa343d",
       "episodeName": null,
       "genres": [
         "Entertainment"
