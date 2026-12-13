@@ -1,15 +1,15 @@
 [
   {
-    "id": "dazn-jpl3:1797185700000:Epg:4aogkq7ztuoshj04hz0rbnpsx",
+    "id": "dazn-jpl3:1797174000000:Epg:73jx0uwt8hqt69h5q5s32zw4l",
     "channel": "dazn-jpl3",
-    "title": "KSC Lokeren - Club NXT",
-    "start": 1797185700000,
-    "end": 1797193800000,
+    "title": "FC Dender - Lierse",
+    "start": 1797174000000,
+    "end": 1797183300000,
     "description": "Challenger Pro League\nVolg alle actie op DAZN.",
     "category": [
       "Voetbal"
     ],
-    "image": "https://image.discovery.indazn.com/eu/v3/eu/none/4aogkq7ztuoshj04hz0rbnpsx_image-header_pRow_1788771958000/fill/none/top/none/80/334/187/webp/image?brand=dazn",
+    "image": "https://image.discovery.indazn.com/eu/v3/eu/none/73jx0uwt8hqt69h5q5s32zw4l_image-header_pRow_1797186541000/fill/none/top/none/80/334/187/webp/image?brand=dazn",
     "icon": null,
     "source": "dazn.com",
     "season": null,
@@ -18,7 +18,32 @@
     "live": true,
     "meta": {
       "dazn": true,
-      "eventId": "Epg:4aogkq7ztuoshj04hz0rbnpsx",
+      "eventId": "Epg:73jx0uwt8hqt69h5q5s32zw4l",
+      "competition": "Challenger Pro League",
+      "sport": "Voetbal",
+      "episodeName": "FC Dender - Lierse"
+    }
+  },
+  {
+    "id": "dazn-jpl3:1797185700000:Epg:az0oa5wz73lsqhrj771k8zlze",
+    "channel": "dazn-jpl3",
+    "title": "KSC Lokeren - Club NXT",
+    "start": 1797185700000,
+    "end": 1797195000000,
+    "description": "Challenger Pro League\nVolg alle actie op DAZN.",
+    "category": [
+      "Voetbal"
+    ],
+    "image": "https://image.discovery.indazn.com/eu/v3/eu/none/az0oa5wz73lsqhrj771k8zlze_image-header_pRow_1788771958000/fill/none/top/none/80/334/187/webp/image?brand=dazn",
+    "icon": null,
+    "source": "dazn.com",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": true,
+    "meta": {
+      "dazn": true,
+      "eventId": "Epg:az0oa5wz73lsqhrj771k8zlze",
       "competition": "Challenger Pro League",
       "sport": "Voetbal",
       "episodeName": "KSC Lokeren - Club NXT"

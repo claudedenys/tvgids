@@ -1,5 +1,28 @@
 [
   {
+    "id": "sport:playsports1:1797294780000:xykime",
+    "externalId": null,
+    "title": "Play Sports",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797294780000,
+    "end": 1797314400000,
+    "status": "aankomend",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
     "id": "sport:playsports1:1797333480000:11wg5yb",
     "externalId": null,
     "title": "Bayern Munich vs. SC Paderborn",
@@ -667,6 +690,144 @@
     ]
   },
   {
+    "id": "sport:dazn1:1797292800000:Epg:4gvyoknplc1bgfwupbex4fdnh",
+    "externalId": null,
+    "title": "76ers @ Magic",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797292800000,
+    "end": 1797303600000,
+    "status": "aankomend",
+    "description": "NBA\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1797297300000:Epg:1m0ubxhm37lq11imth5wjji2nd",
+    "externalId": null,
+    "title": "Steelers @ Jaguars (Spanish Broadcast)",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797297300000,
+    "end": 1797308100000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1797363900000:Epg:15dln3bbk9baf1bwdkfc9s40px",
+    "externalId": null,
+    "title": "Barrow vs. Forest Green",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1797363900000,
+    "end": 1797372000000,
+    "status": "aankomend",
+    "description": "National League\nWatch Soccer action as Forest Green Rovers takes on Barrow",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn1:1797373800000:Epg:kxqpok9mlohjz5uo8wx0v6dg",
+    "externalId": null,
+    "title": "Veterans Bowl: Kennesaw State vs. Tulsa",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797373800000,
+    "end": 1797384600000,
+    "status": "aankomend",
+    "description": "NCAA Football\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:dazn2:1797296400000:Epg:285sr2s99ll11ooun2ym7t7xy",
+    "externalId": null,
+    "title": "Field Pass with The Pat McAfee Show: Steelers @ Jaguars",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797296400000,
+    "end": 1797307200000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:dazn3:1797297300000:Epg:1kljbw91zl6z51ucpwpua14rwf",
+    "externalId": null,
+    "title": "Steelers @ Jaguars",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797297300000,
+    "end": 1797308100000,
+    "status": "aankomend",
+    "description": "NFL Game Pass\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
     "id": "sport:match:1797288480000:fc schalke 04 - borussia dortmund",
     "externalId": null,
     "title": "FC Schalke 04 - Borussia Dortmund",
@@ -1262,6 +1423,167 @@
     ],
     "channelIds": [
       "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1797352200000:kingston, ontario : day 1 - draw 1",
+    "externalId": null,
+    "title": "Kingston, Ontario : Day 1 - Draw 1",
+    "home": "Kingston, Ontario : Day 1",
+    "away": "Draw 1",
+    "competition": null,
+    "sport": null,
+    "start": 1797352200000,
+    "end": 1797363000000,
+    "status": "aankomend",
+    "description": "Grand Slam of Curling\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797361200000:reggiana - malaga",
+    "externalId": null,
+    "title": "Reggiana - Malaga",
+    "home": "Reggiana",
+    "away": "Malaga",
+    "competition": null,
+    "sport": null,
+    "start": 1797361200000,
+    "end": 1797372000000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797364800000:bologna - palermo",
+    "externalId": null,
+    "title": "Bologna - Palermo",
+    "home": "Bologna",
+    "away": "Palermo",
+    "competition": null,
+    "sport": null,
+    "start": 1797364800000,
+    "end": 1797372900000,
+    "status": "aankomend",
+    "description": "Coppa Italia\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 1"
+    ],
+    "channels": [
+      "DAZN 1"
+    ],
+    "channelIds": [
+      "dazn1"
+    ]
+  },
+  {
+    "id": "sport:match:1797361200000:legia warszawa - kk cibona",
+    "externalId": null,
+    "title": "Legia Warszawa - KK Cibona",
+    "home": "Legia Warszawa",
+    "away": "KK Cibona",
+    "competition": null,
+    "sport": null,
+    "start": 1797361200000,
+    "end": 1797372000000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797366600000:kingston, ontario : day 1 - draw 2",
+    "externalId": null,
+    "title": "Kingston, Ontario : Day 1 - Draw 2",
+    "home": "Kingston, Ontario : Day 1",
+    "away": "Draw 2",
+    "competition": null,
+    "sport": null,
+    "start": 1797366600000,
+    "end": 1797377400000,
+    "status": "aankomend",
+    "description": "Grand Slam of Curling\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 2"
+    ],
+    "channels": [
+      "DAZN 2"
+    ],
+    "channelIds": [
+      "dazn2"
+    ]
+  },
+  {
+    "id": "sport:match:1797355800000:salon vilpas vikings - aek",
+    "externalId": null,
+    "title": "Salon Vilpas Vikings - AEK",
+    "home": "Salon Vilpas Vikings",
+    "away": "AEK",
+    "competition": null,
+    "sport": null,
+    "start": 1797355800000,
+    "end": 1797366600000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
+    ]
+  },
+  {
+    "id": "sport:match:1797361200000:strasbourg - galatasaray",
+    "externalId": null,
+    "title": "Strasbourg - Galatasaray",
+    "home": "Strasbourg",
+    "away": "Galatasaray",
+    "competition": null,
+    "sport": null,
+    "start": 1797361200000,
+    "end": 1797372000000,
+    "status": "aankomend",
+    "description": "BCL\nVolg alle actie op DAZN.",
+    "source": "epg",
+    "platforms": [
+      "DAZN 3"
+    ],
+    "channels": [
+      "DAZN 3"
+    ],
+    "channelIds": [
+      "dazn3"
     ]
   }
 ]
