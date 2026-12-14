@@ -8,7 +8,7 @@
     "competition": null,
     "sport": null,
     "start": 1797384480000,
-    "end": 1797400800000,
+    "end": 1797402000000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -31,9 +31,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797440400000,
-    "end": 1797443700000,
+    "end": 1797443520000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1797443520000:fly4em",
+    "externalId": null,
+    "title": "Aflevering 13",
+    "home": null,
+    "away": null,
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797443520000,
+    "end": 1797443700000,
+    "status": "aankomend",
+    "description": "Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -54,7 +77,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797443700000,
-    "end": 1797446940000,
+    "end": 1797446700000,
     "status": "aankomend",
     "description": "Hoogtepunten en samenvattingen van de wedstrijden uit de Duitse Bundesliga.",
     "source": "epg",
@@ -238,7 +261,7 @@
     "competition": "UEFA Champions League",
     "sport": "Voetbal",
     "start": 1797436800000,
-    "end": 1797438600000,
+    "end": 1797438300000,
     "status": "aankomend",
     "description": "Samenvattingen van de wedstrijden uit de Champions League van vanavond.",
     "source": "epg",
@@ -253,14 +276,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1797438600000:i67pjl",
+    "id": "sport:playsports3:1797438300000:i67pjl",
     "externalId": null,
     "title": "Play Sports Highlights",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1797438600000,
+    "start": 1797438300000,
     "end": 1797441300000,
     "status": "aankomend",
     "description": "Een greep uit het aanbod van afgelopen weekend.",
@@ -287,6 +310,29 @@
     "end": 1797442800000,
     "status": "aankomend",
     "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:playsports3:1797450000000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797450000000,
+    "end": 1797450900000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -422,7 +468,7 @@
     "competition": null,
     "sport": "Wielrennen",
     "start": 1797441300000,
-    "end": 1797446400000,
+    "end": 1797446460000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -437,15 +483,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797446400000:ogmgyh",
+    "id": "sport:playsports4:1797446460000:ogmgyh",
     "externalId": null,
     "title": "Glasgow: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1797446400000,
-    "end": 1797452400000,
+    "start": 1797446460000,
+    "end": 1797452100000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -460,15 +506,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797452400000:arbc9e",
+    "id": "sport:playsports4:1797452100000:arbc9e",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Motorsport",
-    "start": 1797452400000,
-    "end": 1797458340000,
+    "start": 1797452100000,
+    "end": 1797458040000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -483,15 +529,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797458340000:arbc9d",
+    "id": "sport:playsports4:1797458040000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1797458340000,
-    "end": 1797465480000,
+    "start": 1797458040000,
+    "end": 1797465180000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -851,17 +897,17 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1797452700000:lt7aff",
+    "id": "sport:playsports-golf:1797452700000:g65nby",
     "externalId": null,
-    "title": "AfrAsia Bank Mauritius Open",
+    "title": "Solheim Cup Hoogtepunten",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Golf",
     "start": 1797452700000,
-    "end": 1797454200000,
+    "end": 1797453300000,
     "status": "aankomend",
-    "description": "Hoogtepunten van de AfrAsia Bank Mauritius Open, gespeeld op de Mont Choisy Le Golf in Grande Baie, Mauritius.",
+    "description": "Hoogtepunten van de Solheim Cup 2026, gespeeld op de Bernardus Golf Course in Cromvoirt, Nederland.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -874,63 +920,17 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1797454200000:mkyqbr",
+    "id": "sport:playsports-golf:1797453300000:zzkb3f",
     "externalId": null,
-    "title": "Grant Thornton Invitational",
+    "title": "Soudal Open: Dag 3",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Golf",
-    "start": 1797454200000,
-    "end": 1797457500000,
-    "status": "aankomend",
-    "description": "Hoogtepunten van de Grant Thornton Invitational, gespeeld op de Tiburón Golf Club in Naples, Florida.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1797457500000:mkyqbr",
-    "externalId": null,
-    "title": "PGA Tour Hoogtepunten",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1797457500000,
-    "end": 1797460800000,
-    "status": "aankomend",
-    "description": "Alle hoogtepunten van het jaar 2026 in de PGA Tour.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1797460800000:zzkb3f",
-    "externalId": null,
-    "title": "AfrAsia Bank Mauritius Open: Dag 4",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1797460800000,
+    "start": 1797453300000,
     "end": 1797471300000,
     "status": "aankomend",
-    "description": "Verslag van de vierde en laatste dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
+    "description": "Verslag van de derde dag van de Soudal Open, gespeeld in Antwerpen, België.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -1127,15 +1127,15 @@
     ]
   },
   {
-    "id": "sport:match:1797400800000:crystal palace - manchester united",
+    "id": "sport:match:1797402000000:crystal palace - manchester united",
     "externalId": null,
     "title": "Crystal Palace - Manchester United",
     "home": "Crystal Palace",
     "away": "Manchester United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797400800000,
-    "end": 1797407100000,
+    "start": 1797402000000,
+    "end": 1797408300000,
     "status": "aankomend",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
@@ -1150,15 +1150,15 @@
     ]
   },
   {
-    "id": "sport:match:1797407100000:manchester city - chelsea",
+    "id": "sport:match:1797408300000:manchester city - chelsea",
     "externalId": null,
     "title": "Manchester City - Chelsea",
     "home": "Manchester City",
     "away": "Chelsea",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797407100000,
-    "end": 1797414300000,
+    "start": 1797408300000,
+    "end": 1797408600000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
@@ -1173,17 +1173,17 @@
     ]
   },
   {
-    "id": "sport:match:1797414300000:arsenal - bournemouth",
+    "id": "sport:match:1797408600000:manchester city - chelsea",
     "externalId": null,
-    "title": "Arsenal - Bournemouth",
-    "home": "Arsenal",
-    "away": "Bournemouth",
+    "title": "Manchester City - Chelsea",
+    "home": "Manchester City",
+    "away": "Chelsea",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797414300000,
-    "end": 1797421440000,
+    "start": 1797408600000,
+    "end": 1797415140000,
     "status": "aankomend",
-    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1196,15 +1196,61 @@
     ]
   },
   {
-    "id": "sport:match:1797421440000:hsv - fc schalke 04",
+    "id": "sport:match:1797415140000:liverpool - leeds united",
+    "externalId": null,
+    "title": "Liverpool - Leeds United",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797415140000,
+    "end": 1797415320000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797415320000:liverpool - leeds united",
+    "externalId": null,
+    "title": "Liverpool - Leeds United",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797415320000,
+    "end": 1797421200000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797421200000:hsv - fc schalke 04",
     "externalId": null,
     "title": "HSV - FC Schalke 04",
     "home": "HSV",
     "away": "FC Schalke 04",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797421440000,
-    "end": 1797427800000,
+    "start": 1797421200000,
+    "end": 1797421260000,
     "status": "aankomend",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "source": "epg",
@@ -1219,14 +1265,37 @@
     ]
   },
   {
-    "id": "sport:match:1797427800000:borussia dortmund - fc augsburg",
+    "id": "sport:match:1797421260000:hsv - fc schalke 04",
+    "externalId": null,
+    "title": "HSV - FC Schalke 04",
+    "home": "HSV",
+    "away": "FC Schalke 04",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797421260000,
+    "end": 1797427620000,
+    "status": "aankomend",
+    "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797427620000:borussia dortmund - fc augsburg",
     "externalId": null,
     "title": "Borussia Dortmund - FC Augsburg",
     "home": "Borussia Dortmund",
     "away": "FC Augsburg",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797427800000,
+    "start": 1797427620000,
     "end": 1797434100000,
     "status": "aankomend",
     "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
@@ -1250,9 +1319,55 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797434100000,
+    "end": 1797434160000,
+    "status": "aankomend",
+    "description": "Vanuit de SNP Arena in Sinsheim, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797434160000:tsg hoffenheim - bayern munchen",
+    "externalId": null,
+    "title": "TSG Hoffenheim - Bayern München",
+    "home": "TSG Hoffenheim",
+    "away": "Bayern München",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797434160000,
     "end": 1797440400000,
     "status": "aankomend",
     "description": "Vanuit de SNP Arena in Sinsheim, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797446700000:liverpool - leeds united",
+    "externalId": null,
+    "title": "Liverpool - Leeds United",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797446700000,
+    "end": 1797446940000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1273,7 +1388,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797446940000,
-    "end": 1797454140000,
+    "end": 1797452820000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
@@ -1288,15 +1403,15 @@
     ]
   },
   {
-    "id": "sport:match:1797454140000:coventry city - aston villa",
+    "id": "sport:match:1797452820000:coventry city - aston villa",
     "externalId": null,
     "title": "Coventry City - Aston Villa",
     "home": "Coventry City",
     "away": "Aston Villa",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797454140000,
-    "end": 1797460560000,
+    "start": 1797452820000,
+    "end": 1797452940000,
     "status": "aankomend",
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "source": "epg",
@@ -1311,15 +1426,61 @@
     ]
   },
   {
-    "id": "sport:match:1797460560000:hsv - fc schalke 04",
+    "id": "sport:match:1797452940000:coventry city - aston villa",
+    "externalId": null,
+    "title": "Coventry City - Aston Villa",
+    "home": "Coventry City",
+    "away": "Aston Villa",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1797452940000,
+    "end": 1797459120000,
+    "status": "aankomend",
+    "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797459120000:hsv - fc schalke 04",
     "externalId": null,
     "title": "HSV - FC Schalke 04",
     "home": "HSV",
     "away": "FC Schalke 04",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797460560000,
-    "end": 1797467100000,
+    "start": 1797459120000,
+    "end": 1797459300000,
+    "status": "aankomend",
+    "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1797459300000:hsv - fc schalke 04",
+    "externalId": null,
+    "title": "HSV - FC Schalke 04",
+    "home": "HSV",
+    "away": "FC Schalke 04",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1797459300000,
+    "end": 1797465420000,
     "status": "aankomend",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "source": "epg",
@@ -1365,7 +1526,7 @@
     "competition": null,
     "sport": "Voetbal",
     "start": 1797402900000,
-    "end": 1797412500000,
+    "end": 1797412380000,
     "status": "aankomend",
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "source": "epg",
@@ -1380,14 +1541,14 @@
     ]
   },
   {
-    "id": "sport:match:1797412500000:ac milan - sunderland",
+    "id": "sport:match:1797412380000:ac milan - sunderland",
     "externalId": null,
     "title": "AC Milan - Sunderland",
     "home": "AC Milan",
     "away": "Sunderland",
     "competition": "UEFA Europa League",
     "sport": "Voetbal",
-    "start": 1797412500000,
+    "start": 1797412380000,
     "end": 1797418800000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd AC Milan - Sunderland, gespeeld in de competitiefase van de UEFA Europa League.",
@@ -1460,29 +1621,6 @@
     "end": 1797450000000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd GVVV - Feyenoord uit de 2e ronde van de Eurojackpot KNVB Beker.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:match:1797450000000:crystal palace - manchester united",
-    "externalId": null,
-    "title": "Crystal Palace - Manchester United",
-    "home": "Crystal Palace",
-    "away": "Manchester United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797450000000,
-    "end": 1797450900000,
-    "status": "aankomend",
-    "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"

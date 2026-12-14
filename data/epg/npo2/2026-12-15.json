@@ -49,7 +49,7 @@
     "title": "Nieuwsuur",
     "start": 1797291000000,
     "end": 1797293400000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * G20-top in Miami Vandaag gaat de G20-top van start in Miami in de Verenigde Staten.",
     "category": [
       "Actueel"
     ],
@@ -74,7 +74,7 @@
     "title": "Nieuwsuur",
     "start": 1797293400000,
     "end": 1797314400000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * G20-top in Miami Vandaag gaat de G20-top van start in Miami in de Verenigde Staten.",
     "category": [
       "Actueel"
     ],
@@ -123,7 +123,7 @@
     "title": "Tijd voor MAX",
     "start": 1797315180000,
     "end": 1797318000000,
-    "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
+    "description": "Met in deze uitzending: * Paleis Het Loo in een sfeervolle kerstwereld.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-803420482.jpg",
     "icon": null,
@@ -325,7 +325,7 @@
     "channel": "npo2",
     "title": "NOS Journaal",
     "start": 1797332400000,
-    "end": 1797333300000,
+    "end": 1797333000000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -345,11 +345,33 @@
     }
   },
   {
-    "id": "npo2:1797333300000:fmxwos",
+    "id": "npo2:1797333000000:r3sp6g",
+    "channel": "npo2",
+    "title": "Nu te zien!",
+    "start": 1797333000000,
+    "end": 1797333900000,
+    "description": "Marc de Beyer, directeur van Teylers Museum in Haarlem, ontdekt het magische effect van het pointillisme in de...",
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo2:1797333900000:fmxwos",
     "channel": "npo2",
     "title": "Kook mee met MAX",
-    "start": 1797333300000,
-    "end": 1797334200000,
+    "start": 1797333900000,
+    "end": 1797334800000,
     "description": "Wat eet ik vanavond?",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/k/carrousel/kook-mee-met-max-803550002.jpg",
@@ -367,10 +389,10 @@
     }
   },
   {
-    "id": "npo2:1797334200000:v5tpjf",
+    "id": "npo2:1797334800000:v5tpjf",
     "channel": "npo2",
     "title": "MAX Maakt Mogelijk",
-    "start": 1797334200000,
+    "start": 1797334800000,
     "end": 1797336000000,
     "description": "Nasja uit Landsmeer vertelde in het 'MAX Ouderenjournaal tegen eenzaamheid' dat ze zich erg eenzaam voelt.",
     "category": [],
@@ -418,7 +440,7 @@
     "title": "Opsporing verzocht",
     "start": 1797337200000,
     "end": 1797339900000,
-    "description": "Opsporingsprogramma in samenwerking met politie en justitie.",
+    "description": "Met in deze uitzending: * Gemaskerde jonge daders overvallen vrouw in Nispen * Nieuwe...",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/o/carrousel/opsporing-verzocht-in-1-minuut-799933282.jpg",
     "icon": null,

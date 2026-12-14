@@ -1,5 +1,28 @@
 [
   {
+    "id": "sport:playsports1:1797465420000:xykime",
+    "externalId": null,
+    "title": "Play Sports",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797465420000,
+    "end": 1797467100000,
+    "status": "aankomend",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
     "id": "sport:playsports1:1797467100000:xykime",
     "externalId": null,
     "title": "Play Sports",
@@ -8,7 +31,7 @@
     "competition": null,
     "sport": null,
     "start": 1797467100000,
-    "end": 1797487200000,
+    "end": 1797487500000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -284,7 +307,7 @@
     "competition": null,
     "sport": null,
     "start": 1797471420000,
-    "end": 1797485700000,
+    "end": 1797494220000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -529,17 +552,17 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1797460800000:zzkb3f",
+    "id": "sport:playsports-golf:1797453300000:zzkb3f",
     "externalId": null,
-    "title": "AfrAsia Bank Mauritius Open: Dag 4",
+    "title": "Soudal Open: Dag 3",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Golf",
-    "start": 1797460800000,
+    "start": 1797453300000,
     "end": 1797471300000,
     "status": "aankomend",
-    "description": "Verslag van de vierde en laatste dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
+    "description": "Verslag van de derde dag van de Soudal Open, gespeeld in Antwerpen, België.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -1012,15 +1035,15 @@
     ]
   },
   {
-    "id": "sport:match:1797460560000:hsv - fc schalke 04",
+    "id": "sport:match:1797487500000:hsv - fc schalke 04",
     "externalId": null,
     "title": "HSV - FC Schalke 04",
     "home": "HSV",
     "away": "FC Schalke 04",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797460560000,
-    "end": 1797467100000,
+    "start": 1797487500000,
+    "end": 1797493800000,
     "status": "aankomend",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "source": "epg",
@@ -1035,38 +1058,15 @@
     ]
   },
   {
-    "id": "sport:match:1797487200000:hsv - fc schalke 04",
-    "externalId": null,
-    "title": "HSV - FC Schalke 04",
-    "home": "HSV",
-    "away": "FC Schalke 04",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1797487200000,
-    "end": 1797493500000,
-    "status": "aankomend",
-    "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1797493500000:borussia dortmund - fc augsburg",
+    "id": "sport:match:1797493800000:borussia dortmund - fc augsburg",
     "externalId": null,
     "title": "Borussia Dortmund - FC Augsburg",
     "home": "Borussia Dortmund",
     "away": "FC Augsburg",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797493500000,
-    "end": 1797499800000,
+    "start": 1797493800000,
+    "end": 1797500280000,
     "status": "aankomend",
     "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "source": "epg",
@@ -1081,15 +1081,15 @@
     ]
   },
   {
-    "id": "sport:match:1797499800000:tsg hoffenheim - bayern munchen",
+    "id": "sport:match:1797500280000:tsg hoffenheim - bayern munchen",
     "externalId": null,
     "title": "TSG Hoffenheim - Bayern München",
     "home": "TSG Hoffenheim",
     "away": "Bayern München",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797499800000,
-    "end": 1797506100000,
+    "start": 1797500280000,
+    "end": 1797506580000,
     "status": "aankomend",
     "description": "Vanuit de SNP Arena in Sinsheim, Duitsland.",
     "source": "epg",
@@ -1104,15 +1104,15 @@
     ]
   },
   {
-    "id": "sport:match:1797506100000:crystal palace - manchester united",
+    "id": "sport:match:1797506580000:crystal palace - manchester united",
     "externalId": null,
     "title": "Crystal Palace - Manchester United",
     "home": "Crystal Palace",
     "away": "Manchester United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797506100000,
-    "end": 1797512400000,
+    "start": 1797506580000,
+    "end": 1797512880000,
     "status": "aankomend",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
@@ -1127,14 +1127,14 @@
     ]
   },
   {
-    "id": "sport:match:1797512400000:manchester city - chelsea",
+    "id": "sport:match:1797512880000:manchester city - chelsea",
     "externalId": null,
     "title": "Manchester City - Chelsea",
     "home": "Manchester City",
     "away": "Chelsea",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797512400000,
+    "start": 1797512880000,
     "end": 1797519600000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
@@ -1158,7 +1158,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797519600000,
-    "end": 1797526800000,
+    "end": 1797525780000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -1204,7 +1204,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1797539700000,
-    "end": 1797546000000,
+    "end": 1797546300000,
     "status": "aankomend",
     "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "source": "epg",
@@ -1219,15 +1219,15 @@
     ]
   },
   {
-    "id": "sport:match:1797546000000:tsg hoffenheim - bayern munchen",
+    "id": "sport:match:1797546300000:tsg hoffenheim - bayern munchen",
     "externalId": null,
     "title": "TSG Hoffenheim - Bayern München",
     "home": "TSG Hoffenheim",
     "away": "Bayern München",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797546000000,
-    "end": 1797552360000,
+    "start": 1797546300000,
+    "end": 1797552480000,
     "status": "aankomend",
     "description": "Vanuit de SNP Arena in Sinsheim, Duitsland.",
     "source": "epg",
@@ -1472,40 +1472,17 @@
     ]
   },
   {
-    "id": "sport:match:1797465480000:halve finale: ruud - alcaraz",
+    "id": "sport:match:1797465180000:halve finale: ruud - alcaraz",
     "externalId": null,
     "title": "Halve finale: Ruud - Alcaraz",
     "home": "Halve finale: Ruud",
     "away": "Alcaraz",
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1797465480000,
-    "end": 1797471420000,
+    "start": 1797465180000,
+    "end": 1797471120000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797485700000:limburg united - aalst",
-    "externalId": null,
-    "title": "Limburg United - Aalst",
-    "home": "Limburg United",
-    "away": "Aalst",
-    "competition": null,
-    "sport": "Basketbal",
-    "start": 1797485700000,
-    "end": 1797494220000,
-    "status": "aankomend",
-    "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"

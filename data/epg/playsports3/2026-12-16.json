@@ -62,7 +62,7 @@
     "channel": "playsports3",
     "title": "Croky Cup",
     "start": 1797402900000,
-    "end": 1797412500000,
+    "end": 1797412380000,
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "category": [
       "Sport",
@@ -88,10 +88,10 @@
     }
   },
   {
-    "id": "playsports3:1797412500000:ear1gl",
+    "id": "playsports3:1797412380000:ear1gl",
     "channel": "playsports3",
     "title": "UEFA Europa League",
-    "start": 1797412500000,
+    "start": 1797412380000,
     "end": 1797418800000,
     "description": "Verslag van de wedstrijd AC Milan - Sunderland, gespeeld in de competitiefase van de UEFA Europa League.",
     "category": [
@@ -242,7 +242,7 @@
     "channel": "playsports3",
     "title": "UEFA Champions League Highlights",
     "start": 1797436800000,
-    "end": 1797438600000,
+    "end": 1797438300000,
     "description": "Samenvattingen van de wedstrijden uit de Champions League van vanavond.",
     "category": [
       "Sport",
@@ -268,10 +268,10 @@
     }
   },
   {
-    "id": "playsports3:1797438600000:i67pjl",
+    "id": "playsports3:1797438300000:i67pjl",
     "channel": "playsports3",
     "title": "Play Sports Highlights",
-    "start": 1797438600000,
+    "start": 1797438300000,
     "end": 1797441300000,
     "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
@@ -358,33 +358,33 @@
     }
   },
   {
-    "id": "playsports3:1797450000000:1prlzbg",
+    "id": "playsports3:1797450000000:i67pjl",
     "channel": "playsports3",
-    "title": "Premier League",
+    "title": "Play Sports Highlights",
     "start": 1797450000000,
     "end": 1797450900000,
-    "description": "Vanuit Selhurst Park in Londen, Engeland.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585298~~2FEP033946612575%2Cimi%3A0ec879e63e6608f46ff0c2f1ef84e28b9b5b0661/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F592574110%2Cimi%3A636140f9b9d809a05c68ca459ce88a7a747c6fe4/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121375,
+    "season": 50390000,
+    "episode": 592574110,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585298~~2FEP033946612575,imi:0ec879e63e6608f46ff0c2f1ef84e28b9b5b0661",
-      "episodeName": "Crystal Palace - Manchester United",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F592574110,imi:636140f9b9d809a05c68ca459ce88a7a747c6fe4",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
