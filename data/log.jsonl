@@ -754,3 +754,9 @@
 {"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-19: HTTP 403 voor DAZN-EPG 2026-12-19","ts":"2026-12-16T00:35:00.479Z"}
 {"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-20: HTTP 403 voor DAZN-EPG 2026-12-20","ts":"2026-12-16T00:36:41.954Z"}
 {"level":"info","source":"system","message":"Import klaar: 5 dag(en), 34 zender(s), 3696 programma's","programmes":3696,"channels":34,"durationMs":555588,"ts":"2026-12-16T00:38:23.598Z"}
+{"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-16: HTTP 403 voor DAZN-EPG 2026-12-16","ts":"2026-12-16T15:27:44.538Z"}
+{"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-17: HTTP 403 voor DAZN-EPG 2026-12-17","ts":"2026-12-16T15:29:31.546Z"}
+{"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-18: HTTP 403 voor DAZN-EPG 2026-12-18","ts":"2026-12-16T15:31:14.469Z"}
+{"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-19: HTTP 403 voor DAZN-EPG 2026-12-19","ts":"2026-12-16T15:32:54.678Z"}
+{"level":"error","source":"dazn.com","message":"DAZN-import mislukt op 2026-12-20: HTTP 403 voor DAZN-EPG 2026-12-20","ts":"2026-12-16T15:34:29.774Z"}
+{"level":"info","source":"system","message":"Import klaar: 5 dag(en), 34 zender(s), 3679 programma's","programmes":3679,"channels":34,"durationMs":501555,"ts":"2026-12-16T15:36:02.023Z"}

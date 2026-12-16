@@ -9,7 +9,7 @@
     "sport": null,
     "start": 1797384480000,
     "end": 1797402000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -78,7 +78,7 @@
     "sport": null,
     "start": 1797375600000,
     "end": 1797397200000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -101,7 +101,7 @@
     "sport": null,
     "start": 1797397200000,
     "end": 1797418800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -124,7 +124,7 @@
     "sport": null,
     "start": 1797418800000,
     "end": 1797440400000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -170,7 +170,7 @@
     "sport": null,
     "start": 1797382740000,
     "end": 1797402900000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -193,7 +193,7 @@
     "sport": null,
     "start": 1797426000000,
     "end": 1797427800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
@@ -238,7 +238,7 @@
     "competition": "UEFA Champions League",
     "sport": "Voetbal",
     "start": 1797436800000,
-    "end": 1797438300000,
+    "end": 1797438360000,
     "status": "aankomend",
     "description": "Samenvattingen van de wedstrijden uit de Champions League van vanavond.",
     "source": "epg",
@@ -253,15 +253,15 @@
     ]
   },
   {
-    "id": "sport:playsports3:1797438300000:i67pjl",
+    "id": "sport:playsports3:1797438360000:i67pjl",
     "externalId": null,
     "title": "Play Sports Highlights",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1797438300000,
-    "end": 1797441300000,
+    "start": 1797438360000,
+    "end": 1797441180000,
     "status": "aankomend",
     "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
@@ -276,14 +276,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1797441300000:1w47a4n",
+    "id": "sport:playsports3:1797441180000:1w47a4n",
     "externalId": null,
     "title": "Aflevering 15",
     "home": null,
     "away": null,
     "competition": "UEFA Champions League",
     "sport": "Voetbal",
-    "start": 1797441300000,
+    "start": 1797441180000,
     "end": 1797442800000,
     "status": "aankomend",
     "description": "Nieuws, achtergronden en interviews uit de UEFA Champions League.",
@@ -354,7 +354,7 @@
     "sport": null,
     "start": 1797384540000,
     "end": 1797392340000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Plezier is alleen de moeite waard als het wordt gedeeld.",
     "source": "epg",
     "platforms": [
@@ -377,7 +377,7 @@
     "sport": null,
     "start": 1797392340000,
     "end": 1797400800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -399,8 +399,8 @@
     "competition": null,
     "sport": null,
     "start": 1797409380000,
-    "end": 1797415680000,
-    "status": "aankomend",
+    "end": 1797415740000,
+    "status": "afgelopen",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "source": "epg",
     "platforms": [
@@ -414,16 +414,16 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797415680000:arbc9d",
+    "id": "sport:playsports4:1797415740000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1797415680000,
-    "end": 1797422820000,
-    "status": "aankomend",
+    "start": 1797415740000,
+    "end": 1797422940000,
+    "status": "afgelopen",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
     "platforms": [
@@ -437,15 +437,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797441300000:ogmgyh",
+    "id": "sport:playsports4:1797441480000:ogmgyh",
     "externalId": null,
     "title": "Glasgow: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1797441300000,
-    "end": 1797446460000,
+    "start": 1797441480000,
+    "end": 1797446700000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -460,15 +460,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797446460000:ogmgyh",
+    "id": "sport:playsports4:1797446700000:ogmgyh",
     "externalId": null,
     "title": "Glasgow: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1797446460000,
-    "end": 1797452100000,
+    "start": 1797446700000,
+    "end": 1797452400000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -483,15 +483,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797452100000:arbc9e",
+    "id": "sport:playsports4:1797452400000:arbc9e",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Motorsport",
-    "start": 1797452100000,
-    "end": 1797458040000,
+    "start": 1797452400000,
+    "end": 1797458340000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -506,15 +506,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797458040000:arbc9d",
+    "id": "sport:playsports4:1797458340000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1797458040000,
-    "end": 1797465180000,
+    "start": 1797458340000,
+    "end": 1797465540000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -538,7 +538,7 @@
     "sport": null,
     "start": 1797375600000,
     "end": 1797397200000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -561,7 +561,7 @@
     "sport": null,
     "start": 1797397200000,
     "end": 1797418800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -584,7 +584,7 @@
     "sport": null,
     "start": 1797418800000,
     "end": 1797440400000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -653,7 +653,7 @@
     "sport": "Golf",
     "start": 1797381000000,
     "end": 1797382800000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.",
     "source": "epg",
     "platforms": [
@@ -676,7 +676,7 @@
     "sport": "Golf",
     "start": 1797390000000,
     "end": 1797400800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de vierde en laatste dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
     "source": "epg",
     "platforms": [
@@ -699,7 +699,7 @@
     "sport": "Golf",
     "start": 1797408000000,
     "end": 1797409500000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de AfrAsia Bank Mauritius Open, gespeeld op de Mont Choisy Le Golf in Grande Baie, Mauritius.",
     "source": "epg",
     "platforms": [
@@ -722,7 +722,7 @@
     "sport": "Golf",
     "start": 1797409500000,
     "end": 1797412800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de Grant Thornton Invitational, gespeeld op de Tiburón Golf Club in Naples, Florida.",
     "source": "epg",
     "platforms": [
@@ -745,7 +745,7 @@
     "sport": "Golf",
     "start": 1797412800000,
     "end": 1797416100000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Alle hoogtepunten van het jaar 2026 in de PGA Tour.",
     "source": "epg",
     "platforms": [
@@ -768,7 +768,7 @@
     "sport": "Golf",
     "start": 1797416100000,
     "end": 1797417600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Op het Genesis Championship in Korea - het laatste DP World Tour-evenement vóór de play-offs - strijden vier spelers die op het randje van de afgrond staan om hun seizoen levende te houden. Met carrières en toekomst op het spel is dit golf op zijn puurst. Voor degenen die zich nog niet hebben gekwalificeerd, zal de week beslissen of ze hun DP World Tour-kaart behouden of hun speelrechten volledig verliezen.",
     "source": "epg",
     "platforms": [
@@ -791,7 +791,7 @@
     "sport": "Golf",
     "start": 1797417600000,
     "end": 1797420600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de FedEx Cup Playoffs, gespeeld in de PGA Tour van 2024.",
     "source": "epg",
     "platforms": [
@@ -814,7 +814,7 @@
     "sport": "Golf",
     "start": 1797420600000,
     "end": 1797423900000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Alle hoogtepunten van de Presidents Cup 2026, gespeeld op de Medinah Country Club in Chicago, Illinois.",
     "source": "epg",
     "platforms": [
@@ -837,7 +837,7 @@
     "sport": "Golf",
     "start": 1797423900000,
     "end": 1797434700000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de vierde en laatste dag van de AfrAsia Bank Mauritius Open, gespeeld in Grande Baie, Mauritius.",
     "source": "epg",
     "platforms": [
@@ -860,7 +860,7 @@
     "sport": "Golf",
     "start": 1797434700000,
     "end": 1797445500000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Verslag van de derde en laatste dag van de Grant Thornton Invitational, gespeeld in Naples, Florida.",
     "source": "epg",
     "platforms": [
@@ -929,7 +929,7 @@
     "sport": "Basketbal",
     "start": 1797375600000,
     "end": 1797386400000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -952,7 +952,7 @@
     "sport": null,
     "start": 1797386400000,
     "end": 1797397200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "NCAA Football\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -975,7 +975,7 @@
     "sport": "Basketbal",
     "start": 1797379200000,
     "end": 1797390000000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -998,7 +998,7 @@
     "sport": null,
     "start": 1797382800000,
     "end": 1797393600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "NBA\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -1021,7 +1021,7 @@
     "sport": null,
     "start": 1797393600000,
     "end": 1797404400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "NBA\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -1044,7 +1044,7 @@
     "sport": "Basketbal",
     "start": 1797379200000,
     "end": 1797390000000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -1067,7 +1067,7 @@
     "sport": "Basketbal",
     "start": 1797382800000,
     "end": 1797393600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "NCAA Men's Basketball\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [
@@ -1090,7 +1090,7 @@
     "sport": "Voetbal",
     "start": 1797378300000,
     "end": 1797384480000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -1113,7 +1113,7 @@
     "sport": "Voetbal",
     "start": 1797402000000,
     "end": 1797408300000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1136,7 +1136,7 @@
     "sport": "Voetbal",
     "start": 1797408300000,
     "end": 1797415140000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1159,7 +1159,7 @@
     "sport": "Voetbal",
     "start": 1797415140000,
     "end": 1797421200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
@@ -1182,7 +1182,7 @@
     "sport": "Voetbal",
     "start": 1797421200000,
     "end": 1797427620000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "source": "epg",
     "platforms": [
@@ -1205,7 +1205,7 @@
     "sport": "Voetbal",
     "start": 1797427620000,
     "end": 1797434160000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -1228,7 +1228,7 @@
     "sport": "Voetbal",
     "start": 1797434160000,
     "end": 1797440400000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Vanuit de SNP Arena in Sinsheim, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -1320,7 +1320,7 @@
     "sport": "Voetbal",
     "start": 1797375480000,
     "end": 1797382740000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "source": "epg",
     "platforms": [
@@ -1343,7 +1343,7 @@
     "sport": "Voetbal",
     "start": 1797402900000,
     "end": 1797412260000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit de Easi Arena in La Louvière, België.",
     "source": "epg",
     "platforms": [
@@ -1366,7 +1366,7 @@
     "sport": "Voetbal",
     "start": 1797412260000,
     "end": 1797418800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd AC Milan - Sunderland, gespeeld in de competitiefase van de UEFA Europa League.",
     "source": "epg",
     "platforms": [
@@ -1389,7 +1389,7 @@
     "sport": "Hockey",
     "start": 1797418800000,
     "end": 1797426000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijden gespeeld in de FIH Hockey Pro League voor vrouwen.",
     "source": "epg",
     "platforms": [
@@ -1412,7 +1412,7 @@
     "sport": "Hockey",
     "start": 1797427800000,
     "end": 1797435000000,
-    "status": "aankomend",
+    "status": "live",
     "description": null,
     "source": "epg",
     "platforms": [
@@ -1480,7 +1480,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797459600000,
-    "end": 1797460260000,
+    "end": 1797460380000,
     "status": "aankomend",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
@@ -1495,15 +1495,15 @@
     ]
   },
   {
-    "id": "sport:match:1797460260000:stvv - ajax",
+    "id": "sport:match:1797460380000:stvv - ajax",
     "externalId": null,
     "title": "STVV - Ajax",
     "home": "STVV",
     "away": "Ajax",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1797460260000,
-    "end": 1797466620000,
+    "start": 1797460380000,
+    "end": 1797466740000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd STVV - Ajax, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1527,7 +1527,7 @@
     "sport": "Tennis",
     "start": 1797378600000,
     "end": 1797384540000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
     "platforms": [
@@ -1550,7 +1550,7 @@
     "sport": "Basketbal",
     "start": 1797400800000,
     "end": 1797409380000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
     "platforms": [
@@ -1564,16 +1564,16 @@
     ]
   },
   {
-    "id": "sport:match:1797422820000:shelton - alcaraz (finale)",
+    "id": "sport:match:1797422940000:shelton - alcaraz (finale)",
     "externalId": null,
     "title": "Shelton - Alcaraz (Finale)",
     "home": "Shelton",
     "away": "Alcaraz (Finale)",
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1797422820000,
-    "end": 1797432660000,
-    "status": "aankomend",
+    "start": 1797422940000,
+    "end": 1797432780000,
+    "status": "afgelopen",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
     "platforms": [
@@ -1587,16 +1587,16 @@
     ]
   },
   {
-    "id": "sport:match:1797432660000:limburg united - aalst",
+    "id": "sport:match:1797432780000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1797432660000,
-    "end": 1797441300000,
-    "status": "aankomend",
+    "start": 1797432780000,
+    "end": 1797441480000,
+    "status": "live",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
     "platforms": [
@@ -1619,7 +1619,7 @@
     "sport": "Golf",
     "start": 1797382800000,
     "end": 1797390000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Los Angeles Golf Club - Boston Common Golf, gespeeld in de WTGL Golf League.",
     "source": "epg",
     "platforms": [
@@ -1642,7 +1642,7 @@
     "sport": "Golf",
     "start": 1797400800000,
     "end": 1797408000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Los Angeles Golf Club - Boston Common Golf, gespeeld in de WTGL Golf League.",
     "source": "epg",
     "platforms": [
@@ -1688,7 +1688,7 @@
     "sport": null,
     "start": 1797381000000,
     "end": 1797391800000,
-    "status": "live",
+    "status": "afgelopen",
     "description": "Grand Slam of Curling\nVolg alle actie op DAZN.",
     "source": "epg",
     "platforms": [

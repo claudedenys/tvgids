@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports1:1797719100000:11wg5yb",
+    "id": "playsports1:1797718980000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1797719100000,
-    "end": 1797726300000,
+    "start": 1797718980000,
+    "end": 1797725400000,
     "description": "Vanuit het BVB Stadion Dortmund in Dortmund, Duitsland.",
     "category": [
       "Sport",
@@ -30,11 +30,41 @@
     }
   },
   {
-    "id": "playsports1:1797726300000:xykime",
+    "id": "playsports1:1797725400000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1797725400000,
+    "end": 1797731520000,
+    "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585228~~2FEP033946612568%2Cimi%3A2784074446e69d6e7fe9d06a50fb3a2f0d377c8d/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026121368,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585228~~2FEP033946612568,imi:2784074446e69d6e7fe9d06a50fb3a2f0d377c8d",
+      "episodeName": "Coventry City - Aston Villa",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1797731520000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1797726300000,
-    "end": 1797746400000,
+    "start": 1797731520000,
+    "end": 1797748200000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -52,30 +82,6 @@
       "genres": [
         "Sport"
       ],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1797746400000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1797746400000,
-    "end": 1797748200000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:8370e4a704b804f8cce1d622a3ef0569cd37cfc7",
-      "episodeName": null,
-      "genres": [],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
@@ -116,7 +122,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1797754500000,
-    "end": 1797761400000,
+    "end": 1797761340000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -142,11 +148,11 @@
     }
   },
   {
-    "id": "playsports1:1797761400000:1prlzbg",
+    "id": "playsports1:1797761340000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1797761400000,
-    "end": 1797767640000,
+    "start": 1797761340000,
+    "end": 1797767520000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -172,11 +178,11 @@
     }
   },
   {
-    "id": "playsports1:1797767640000:11wg5yb",
+    "id": "playsports1:1797767520000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1797767640000,
-    "end": 1797774000000,
+    "start": 1797767520000,
+    "end": 1797773940000,
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "category": [
       "Sport",
@@ -202,10 +208,10 @@
     }
   },
   {
-    "id": "playsports1:1797774000000:228e5o",
+    "id": "playsports1:1797773940000:228e5o",
     "channel": "playsports1",
     "title": "Florian Vermeersch, als Geordie naar de Tyne-Wear Derby",
-    "start": 1797774000000,
+    "start": 1797773940000,
     "end": 1797774900000,
     "description": "Geert De Vlieger trekt met wielrenner en fervent Newcastle-fan Florian Vermeersch naar de Tyne-Wear Derby. Van een fietstocht en een Brown Ale in de pub tot de kolkende sfeer op St James' Park en de bittere ontgoocheling na de clash met Sunderland.",
     "category": [

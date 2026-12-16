@@ -1,5 +1,35 @@
 [
   {
+    "id": "vrt1:1797638400000:lg25y5",
+    "channel": "vrt1",
+    "title": "De Warmste Week",
+    "start": 1797638400000,
+    "end": 1797656400000,
+    "description": "Live-uitzending van de VRT-solidariteitsactie 'De Warmste Week' vanuit het sport- en recreatiecentrum De Nekker in Mechelen. Het thema van dit jaar is: Een warme thuis voor iedereen.",
+    "category": [
+      "Goede doelen",
+      "Muziek"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34767046~~2FEP033885110137%2Cimi%3A31f5f5a6b54164d7a00678ddf300409e126328ec/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 3,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34767046~~2FEP033885110137,imi:31f5f5a6b54164d7a00678ddf300409e126328ec",
+      "episodeName": "Aflevering 3",
+      "genres": [
+        "Goede doelen",
+        "Muziek"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F93d40643-eee7-4c26-b309-c2b93b8f1af6"
+    }
+  },
+  {
     "id": "vrt1:1797656400000:xmjr0t",
     "channel": "vrt1",
     "title": "In bed met Olly",
@@ -680,41 +710,11 @@
     }
   },
   {
-    "id": "vrt1:1797697500000:jh1745",
-    "channel": "vrt1",
-    "title": "Sporza: Veldrijden",
-    "start": 1797697500000,
-    "end": 1797699000000,
-    "description": "Samenvatting van de wereldbeker veldrijden in Antwerpen.",
-    "category": [
-      "Sport",
-      "Wielrennen"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34765173~~2FEP044848350056%2Cimi%3Acc9e7b8743a24bdd2f6424101bb09a30a5b8e378/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 102026,
-    "episode": 47,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34765173~~2FEP044848350056,imi:cc9e7b8743a24bdd2f6424101bb09a30a5b8e378",
-      "episodeName": "Aflevering 47",
-      "genres": [
-        "Sport",
-        "Wielrennen"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23113546~~2FSH044848350000"
-    }
-  },
-  {
-    "id": "vrt1:1797699000000:1kt7zc0",
+    "id": "vrt1:1797697500000:1kt7zc0",
     "channel": "vrt1",
     "title": "Kijk uit",
-    "start": 1797699000000,
-    "end": 1797699300000,
+    "start": 1797697500000,
+    "end": 1797697800000,
     "description": "Cijfers van onder meer het Nationaal Instituut voor Criminalistiek en Criminologie (NICC) tonen aan dat het gebruik van meerdere drugs tegelijk, of van drugs in combinatie met alcohol, steeg tot 30% in 2025. Politiediensten blijven daarom inzetten op controles langs de weg en op festivals. Rijden onder invloed van drugs leidt immers tot een grotere kans op verkeersongevallen en vormt een ernstige bedreiging voor onze verkeersveiligheid.",
     "category": [
       "Actua",
@@ -737,6 +737,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F92ee5ecd-1835-4648-8f6f-094452d88b8a"
+    }
+  },
+  {
+    "id": "vrt1:1797697800000:jh1745",
+    "channel": "vrt1",
+    "title": "Sporza: Veldrijden",
+    "start": 1797697800000,
+    "end": 1797699300000,
+    "description": "Samenvatting van de wereldbeker veldrijden in Antwerpen.",
+    "category": [
+      "Sport",
+      "Wielrennen"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34765173~~2FEP044848350056%2Cimi%3Acc9e7b8743a24bdd2f6424101bb09a30a5b8e378/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 102026,
+    "episode": 47,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34765173~~2FEP044848350056,imi:cc9e7b8743a24bdd2f6424101bb09a30a5b8e378",
+      "episodeName": "Aflevering 47",
+      "genres": [
+        "Sport",
+        "Wielrennen"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23113546~~2FSH044848350000"
     }
   },
   {
