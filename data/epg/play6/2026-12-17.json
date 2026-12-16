@@ -32,7 +32,7 @@
     "channel": "play6",
     "title": "The Blacklist",
     "start": 1797466500000,
-    "end": 1797470100000,
+    "end": 1797469800000,
     "description": "Dembe denkt terug aan zijn gecompliceerde verleden als hij een verontrustend telefoontje krijgt van een oude connectie. Een ambitieus congreslid zet vraagtekens bij de acties van de taskforce.",
     "category": [
       "Misdaaddrama",
@@ -58,11 +58,11 @@
     }
   },
   {
-    "id": "play6:1797470100000:oujlb",
+    "id": "play6:1797469800000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1797470100000,
-    "end": 1797473700000,
+    "start": 1797469800000,
+    "end": 1797472800000,
     "description": "In 2014 wordt een Chinese studente dood teruggevonden in een universiteitsstad in Iowa. Camerabeelden wijzen op een geplande moord. De politie start een internationaal onderzoek om de dader op te sporen.",
     "category": [
       "Docu",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "play6:1797473700000:r5y6ed",
+    "id": "play6:1797472800000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1797473700000,
-    "end": 1797477000000,
+    "start": 1797472800000,
+    "end": 1797475500000,
     "description": "De jongens doen een bod op een originele Les Paul, een 1952 Telecaster Fender en een basgitaar die door rocklegendes is gesigneerd. Rick taxeert een stukje Beatles-geschiedenis.",
     "category": [
       "Reality",
@@ -115,6 +115,34 @@
       "productionDate": "2021",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F26327442~~2FSH049858590000"
+    }
+  },
+  {
+    "id": "play6:1797475500000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797475500000,
+    "end": 1797477000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A4c14e88315abda57a5fd18c949d2b48bd58ab6f7/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:4c14e88315abda57a5fd18c949d2b48bd58ab6f7",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
@@ -142,14 +170,16 @@
     }
   },
   {
-    "id": "play6:1797480000000:48zb9",
+    "id": "play6:1797480000000:h43suv",
     "channel": "play6",
-    "title": "Geen uitzending",
+    "title": "Bockies Haardvuur",
     "start": 1797480000000,
     "end": 1797486300000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A6c916609db9b50360bc46a9bee82365dd4561a7d/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -157,9 +187,11 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:45bc56a9ca6f8e77d93a40f6be1a79f95f47a795",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:6c916609db9b50360bc46a9bee82365dd4561a7d",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Entertainment"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null

@@ -4,7 +4,7 @@
     "channel": "play6",
     "title": "The Blacklist",
     "start": 1797378900000,
-    "end": 1797382500000,
+    "end": 1797382800000,
     "description": "In Philadelphia wordt een delicatessenzaak overvallen. Red is daar aanwezig en wordt gegijzeld. Dembe en Ressler komen in actie. Ondertussen buigt senator Panabaker zich over de banden tussen de taskforce en Red.",
     "category": [
       "Misdaaddrama",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play6:1797382500000:oujlb",
+    "id": "play6:1797382800000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1797382500000,
-    "end": 1797386400000,
+    "start": 1797382800000,
+    "end": 1797385800000,
     "description": "Na een verontrustende melding over haar welzijn vinden agenten de 79-jarige Avanell Cowgill vermoord in haar huis. De rechercheurs hopen dat camerabeelden hen de nodige informatie zullen geven om de moordenaar te ontmaskeren.",
     "category": [
       "Docu",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play6:1797386400000:r5y6ed",
+    "id": "play6:1797385800000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1797386400000,
-    "end": 1797389700000,
+    "start": 1797385800000,
+    "end": 1797388200000,
     "description": "Rick en Corey ontmoeten een man die een oorlogsobligatie uit 1775 uit Massachusetts hoopt te verkopen en er zou iets verborgen kunnen zitten in de gravure. En er is een archief met items die zijn ondertekend door president Franklin Delano Roosevelt.",
     "category": [
       "Reality",
@@ -87,6 +87,34 @@
       "productionDate": "2020",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F26327442~~2FSH049858590000"
+    }
+  },
+  {
+    "id": "play6:1797388200000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797388200000,
+    "end": 1797389700000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A54eddb79232d1b7d58d83acdaaae23fd3b559a05/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:54eddb79232d1b7d58d83acdaaae23fd3b559a05",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
@@ -118,14 +146,16 @@
     }
   },
   {
-    "id": "play6:1797393600000:48zb9",
+    "id": "play6:1797393600000:h43suv",
     "channel": "play6",
-    "title": "Geen uitzending",
+    "title": "Bockies Haardvuur",
     "start": 1797393600000,
-    "end": 1797400500000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "end": 1797399300000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A0998d946d2d1011619ed20241f23059b6134c3b8/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -133,20 +163,50 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:1363eaa8274bb511a0f16f0f5f0cc30a48334b07",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:0998d946d2d1011619ed20241f23059b6134c3b8",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Entertainment"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
     }
   },
   {
-    "id": "play6:1797400500000:1k9kjtt",
+    "id": "play6:1797399300000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797399300000,
+    "end": 1797402900000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A22fa27d187ea81d68c1f37adf80c609ac3be75c9/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:22fa27d187ea81d68c1f37adf80c609ac3be75c9",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play6:1797402900000:1k9kjtt",
     "channel": "play6",
     "title": "Bar Rescue",
-    "start": 1797400500000,
-    "end": 1797402900000,
+    "start": 1797402900000,
+    "end": 1797405300000,
     "description": "Mixoloog Phil Wills reist af naar Holly in Michigan om een noodlijdende bar te redden waarvan het falen een familie uit elkaar dreigt te drijven.",
     "category": [
       "Reality"
@@ -170,11 +230,11 @@
     }
   },
   {
-    "id": "play6:1797402900000:r5y6ed",
+    "id": "play6:1797405300000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1797402900000,
-    "end": 1797406200000,
+    "start": 1797405300000,
+    "end": 1797408000000,
     "description": "Rick en Corey ontmoeten een man die een oorlogsobligatie uit 1775 uit Massachusetts hoopt te verkopen en er zou iets verborgen kunnen zitten in de gravure. En er is een archief met items die zijn ondertekend door president Franklin Delano Roosevelt.",
     "category": [
       "Reality",
@@ -200,11 +260,11 @@
     }
   },
   {
-    "id": "play6:1797406200000:19w4f7s",
+    "id": "play6:1797408000000:19w4f7s",
     "channel": "play6",
     "title": "Star Trek: Strange New Worlds",
-    "start": 1797406200000,
-    "end": 1797410100000,
+    "start": 1797408000000,
+    "end": 1797411600000,
     "description": "Kapitein Pike en zijn bemanning verwelkomen een overloper van de Klingen aan boord van de USS Enterprise.",
     "category": [
       "Dramaserie",
@@ -230,11 +290,11 @@
     }
   },
   {
-    "id": "play6:1797410100000:17ymq1k",
+    "id": "play6:1797411600000:17ymq1k",
     "channel": "play6",
     "title": "That '70s Show",
-    "start": 1797410100000,
-    "end": 1797411900000,
+    "start": 1797411600000,
+    "end": 1797413400000,
     "description": "Bob weigert om te geloven dat Midge hem heeft verlaten en Red moet hem de waarheid laten zien. Kelso neemt ondertussen Fez mee naar de Piggly Wiggly om met oudere vrouwen te flirten.",
     "category": [
       "Sitcom"
@@ -258,11 +318,11 @@
     }
   },
   {
-    "id": "play6:1797411900000:17ymq1k",
+    "id": "play6:1797413400000:17ymq1k",
     "channel": "play6",
     "title": "That '70s Show",
-    "start": 1797411900000,
-    "end": 1797413700000,
+    "start": 1797413400000,
+    "end": 1797415200000,
     "description": "Donna en Eric gaan als vrienden naar het Price Mart Ball, waar Eric een nieuw meisje ontmoet. Fez heeft geld nodig voor een nieuw paar laarzen en gaat aan de slag bij Leo's Foto Hut.",
     "category": [
       "Sitcom"
@@ -286,11 +346,11 @@
     }
   },
   {
-    "id": "play6:1797413700000:48zb9",
+    "id": "play6:1797415200000:48zb9",
     "channel": "play6",
     "title": "Geen uitzending",
-    "start": 1797413700000,
-    "end": 1797417300000,
+    "start": 1797415200000,
+    "end": 1797418800000,
     "description": null,
     "category": [],
     "image": null,
@@ -310,11 +370,11 @@
     }
   },
   {
-    "id": "play6:1797417300000:1apap4f",
+    "id": "play6:1797418800000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1797417300000,
-    "end": 1797419100000,
+    "start": 1797418800000,
+    "end": 1797420300000,
     "description": "Charlie raakt jaloers als Jennifer met een heel jong vriendje aan komt zetten. Ondertussen helpt Patrick Lacey bij de voorbereidingen voor een modellenklus.",
     "category": [
       "Sitcom"
@@ -338,11 +398,11 @@
     }
   },
   {
-    "id": "play6:1797419100000:1apap4f",
+    "id": "play6:1797420300000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1797419100000,
-    "end": 1797421200000,
+    "start": 1797420300000,
+    "end": 1797422100000,
     "description": "Charlie wordt gegijzeld tijdens een opstand in een gevangenis. Ondertussen organiseren Lacey, Nolan en Ed een surprisefeestje voor Patrick ter ere van zijn verjaardag.",
     "category": [
       "Sitcom"
@@ -366,11 +426,11 @@
     }
   },
   {
-    "id": "play6:1797421200000:1lmrwl3",
+    "id": "play6:1797422100000:1lmrwl3",
     "channel": "play6",
     "title": "Storage Wars",
-    "start": 1797421200000,
-    "end": 1797423000000,
+    "start": 1797422100000,
+    "end": 1797423900000,
     "description": "Ivy verwart 'profit' met 'prophet', maar slaagt er toch in om zijn weg naar succes te vinden. Kenny probeert de geschiedenis van San Bernardino te eren en boekt onderweg een overwinning.",
     "category": [
       "Reality",
@@ -396,11 +456,11 @@
     }
   },
   {
-    "id": "play6:1797423000000:1lmrwl3",
+    "id": "play6:1797423900000:1lmrwl3",
     "channel": "play6",
     "title": "Storage Wars",
-    "start": 1797423000000,
-    "end": 1797424800000,
+    "start": 1797423900000,
+    "end": 1797425400000,
     "description": "Kenny behandelt een bezoekje aan Perris, CA als een Europese vakantie, en pikt onderweg wat meisjes op. Jarrods waardeloze kluisje biedt hem geen enkele bescherming. Rene's gereedschap blijkt ouder dan hij verwacht.",
     "category": [
       "Reality",
@@ -426,11 +486,11 @@
     }
   },
   {
-    "id": "play6:1797424800000:oujlb",
+    "id": "play6:1797425400000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1797424800000,
-    "end": 1797428400000,
+    "start": 1797425400000,
+    "end": 1797429000000,
     "description": "Na een verontrustende melding over haar welzijn vinden agenten de 79-jarige Avanell Cowgill vermoord in haar huis. De rechercheurs hopen dat camerabeelden hen de nodige informatie zullen geven om de moordenaar te ontmaskeren.",
     "category": [
       "Docu",
@@ -456,11 +516,11 @@
     }
   },
   {
-    "id": "play6:1797428400000:1k9kjtt",
+    "id": "play6:1797429000000:1k9kjtt",
     "channel": "play6",
     "title": "Bar Rescue",
-    "start": 1797428400000,
-    "end": 1797431700000,
+    "start": 1797429000000,
+    "end": 1797432000000,
     "description": "Een bar in St. Clair, Missouri, waarvan de eigenaren, twee broers die met elkaar gebrouilleerd zijn, de zaak door hun onderlinge ruzies hebben laten verwaarlozen en die nu hulp nodig hebben om de boel te redden.",
     "category": [
       "Reality"
@@ -484,10 +544,10 @@
     }
   },
   {
-    "id": "play6:1797431700000:r5y6ed",
+    "id": "play6:1797432000000:r5y6ed",
     "channel": "play6",
     "title": "Pawn Stars: Best Of",
-    "start": 1797431700000,
+    "start": 1797432000000,
     "end": 1797435000000,
     "description": "De jongens doen een bod op een originele Les Paul, een 1952 Telecaster Fender en een basgitaar die door rocklegendes is gesigneerd. Rick taxeert een stukje Beatles-geschiedenis.",
     "category": [
@@ -518,7 +578,7 @@
     "channel": "play6",
     "title": "That '70s Show",
     "start": 1797435000000,
-    "end": 1797436800000,
+    "end": 1797437100000,
     "description": "Nadat Donna een verhaal voor de schoolkrant heeft geschreven met verwijzingen naar haar relatie met Eric waarin hij voor schut wordt gezet, besluit hij wraak te nemen met zijn eigen verhaal.",
     "category": [
       "Sitcom"
@@ -542,11 +602,11 @@
     }
   },
   {
-    "id": "play6:1797436800000:17ymq1k",
+    "id": "play6:1797437100000:17ymq1k",
     "channel": "play6",
     "title": "That '70s Show",
-    "start": 1797436800000,
-    "end": 1797438600000,
+    "start": 1797437100000,
+    "end": 1797438900000,
     "description": "Red maakt een instructievideo voor medewerkers van Price Mart, maar gebruikt Kelso in plaats van Eric. Donna brengt ondertussen veel tijd door met Kitty en dat zit Eric behoorlijk dwars.",
     "category": [
       "Sitcom"
@@ -570,11 +630,11 @@
     }
   },
   {
-    "id": "play6:1797438600000:1apap4f",
+    "id": "play6:1797438900000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1797438600000,
-    "end": 1797440400000,
+    "start": 1797438900000,
+    "end": 1797440700000,
     "description": "Charlie en Kate zijn bereid om onorthodoxe methoden aan te wenden om hun onderzoek te financieren. Verder blijkt Nolans nieuwe vriendinnetje wel heel jong te zijn.",
     "category": [
       "Sitcom"
@@ -598,10 +658,10 @@
     }
   },
   {
-    "id": "play6:1797440400000:1apap4f",
+    "id": "play6:1797440700000:1apap4f",
     "channel": "play6",
     "title": "Anger Management",
-    "start": 1797440400000,
+    "start": 1797440700000,
     "end": 1797442500000,
     "description": "Charlie probeert te voorkomen dat Kate seks heeft met een hooggeplaatste bestuurder voor de financiering van hun onderzoek. Ondertussen geeft Martin relatieadvies aan Lacey.",
     "category": [

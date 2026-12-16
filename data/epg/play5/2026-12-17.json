@@ -34,7 +34,7 @@
     "channel": "play5",
     "title": "Truth Be Told",
     "start": 1797468300000,
-    "end": 1797471900000,
+    "end": 1797471300000,
     "description": "De relatie tussen Poppy en Eva dreigt op de klippen te lopen. Markus en Poppy komen tot een ontdekking die in strijd is met de theorie die ze hebben.",
     "category": [
       "Misdaaddrama",
@@ -60,14 +60,16 @@
     }
   },
   {
-    "id": "play5:1797471900000:48zb9",
+    "id": "play5:1797471300000:h43suv",
     "channel": "play5",
-    "title": "Geen uitzending",
-    "start": 1797471900000,
-    "end": 1797480000000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "title": "Bockies Haardvuur",
+    "start": 1797471300000,
+    "end": 1797477000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A2fcc37746efdf74799b7a13c691c99400478c18a/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -75,23 +77,27 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:453d9ced261284f236e51fc95d09edf550afe567",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:2fcc37746efdf74799b7a13c691c99400478c18a",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Entertainment"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
     }
   },
   {
-    "id": "play5:1797480000000:48zb9",
+    "id": "play5:1797477000000:h43suv",
     "channel": "play5",
-    "title": "Geen uitzending",
-    "start": 1797480000000,
-    "end": 1797485700000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "title": "Bockies Haardvuur",
+    "start": 1797477000000,
+    "end": 1797480000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aea17550cac088dcee17b766fbf0dd41cd0c9c2f4/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -99,9 +105,39 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:17431801ea47dad240aceff15168cf78acfec298",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:ea17550cac088dcee17b766fbf0dd41cd0c9c2f4",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1797480000000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1797480000000,
+    "end": 1797485700000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A5246c8a1fd052369ab8a8da4b2e763dbcf641342/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:5246c8a1fd052369ab8a8da4b2e763dbcf641342",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null

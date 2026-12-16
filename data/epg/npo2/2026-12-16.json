@@ -46,7 +46,7 @@
     "title": "Nieuwsuur",
     "start": 1797377700000,
     "end": 1797380100000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Geheim Europees netwerk helpt Oekraïne De Volkskrant heeft vandaag een onderzoek...",
     "category": [
       "Actueel"
     ],
@@ -75,7 +75,7 @@
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v395/upload/o/carrousel/ongehoord-nieuws-798536882.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -96,7 +96,7 @@
     "title": "Nieuwsuur",
     "start": 1797382500000,
     "end": 1797400800000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Geheim Europees netwerk helpt Oekraïne De Volkskrant heeft vandaag een onderzoek...",
     "category": [
       "Actueel"
     ],
@@ -144,7 +144,7 @@
     "channel": "npo2",
     "title": "Tijd voor MAX",
     "start": 1797401700000,
-    "end": 1797404400000,
+    "end": 1797405000000,
     "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-804394022.jpg",
@@ -162,10 +162,32 @@
     }
   },
   {
-    "id": "npo2:1797404400000:14ri0ia",
+    "id": "npo2:1797405000000:r3sp6g",
+    "channel": "npo2",
+    "title": "Nu te zien!",
+    "start": 1797405000000,
+    "end": 1797405300000,
+    "description": "Marc de Beyer, directeur van Teylers Museum in Haarlem, ontdekt het magische effect van het pointillisme in de...",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v395/upload/n/carrousel/nu-te-zien-812589352.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo2:1797405300000:14ri0ia",
     "channel": "npo2",
     "title": "BinnensteBuiten",
-    "start": 1797404400000,
+    "start": 1797405300000,
     "end": 1797406500000,
     "description": "Met in deze uitzending: * Voor architectuurhistoricus Valentijn Carbo gaan deuren open die doorgaans gesloten...",
     "category": [],

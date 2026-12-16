@@ -1,35 +1,11 @@
 [
   {
-    "id": "npo1:1797374100000:1qmbii9",
-    "channel": "npo1",
-    "title": "NOS Journaal",
-    "start": 1797374100000,
-    "end": 1797375900000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
-    "category": [
-      "Actueel"
-    ],
-    "image": "https://tvgidsassets.nl/v395/upload/n/carrousel/nos-journaal-803563632.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
-        "actueel"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1797375900000:3776ld",
+    "id": "npo1:1797375600000:3776ld",
     "channel": "npo1",
     "title": "Eva",
-    "start": 1797375900000,
-    "end": 1797379200000,
-    "description": "Talkshow met Eva Jinek waarin de actualiteiten en cultuur centraal staan.",
+    "start": 1797375600000,
+    "end": 1797378900000,
+    "description": "Met in deze uitzending: * Vorige week spande Defensie een kort geding aan tegen de Volkskrant.",
     "category": [],
     "image": "https://tvgidsassets.nl/v395/upload/e/carrousel/eva-803549732.jpg",
     "icon": null,
@@ -46,16 +22,16 @@
     }
   },
   {
-    "id": "npo1:1797379200000:1qmbii9",
+    "id": "npo1:1797378900000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1797379200000,
-    "end": 1797381000000,
+    "start": 1797378900000,
+    "end": 1797380700000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v395/upload/n/carrousel/nos-journaal-803563632.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -71,10 +47,10 @@
     }
   },
   {
-    "id": "npo1:1797381000000:1f3cpph",
+    "id": "npo1:1797380700000:1f3cpph",
     "channel": "npo1",
     "title": "Pauw & De Wit",
-    "start": 1797381000000,
+    "start": 1797380700000,
     "end": 1797383700000,
     "description": "Talkshow over de actualiteit.",
     "category": [],
@@ -98,7 +74,7 @@
     "title": "EenVandaag",
     "start": 1797383700000,
     "end": 1797385200000,
-    "description": "Nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "Met in deze uitzending: * Gewonde zalmen liggen in de schappen, ondanks keurmerk * Minister...",
     "category": [
       "Actueel"
     ],
@@ -122,7 +98,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1797385200000,
-    "end": 1797386700000,
+    "end": 1797386400000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -143,12 +119,12 @@
     }
   },
   {
-    "id": "npo1:1797386700000:1qmbii9",
+    "id": "npo1:1797386400000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1797386700000,
+    "start": 1797386400000,
     "end": 1797396600000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "Met in deze uitzending: * Betrokkenheid Nederland bij Oekraïne-oorlog.",
     "category": [
       "Actueel"
     ],
@@ -724,7 +700,7 @@
     "end": 1797418800000,
     "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-804394022.jpg",
+    "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-812568992.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1135,7 +1111,7 @@
     "end": 1797440220000,
     "description": "Martine van Os en Sybrand Niessen ontvangen gasten.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-804394022.jpg",
+    "image": "https://tvgidsassets.nl/v395/upload/t/carrousel/tijd-voor-max-812568992.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1359,9 +1335,9 @@
     "title": "De grote Top 2000 quiz",
     "start": 1797453000000,
     "end": 1797456300000,
-    "description": "Onder leiding van Merel Westrik en Leo Blokhuis nemen bekende kandidaten het tegen elkaar op.",
+    "description": "Jim Bakkum won al De Top 4000 Quiz en pas geleden nog Hitster, maar nu gaat hij in De Grote Top 2000 Quiz voor nog...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v395/upload/d/carrousel/de-grote-top-2000-quiz-803859462.jpg",
+    "image": "https://tvgidsassets.nl/v395/upload/j/carrousel/jimbakkumdegrotetop2000quiz.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1369,7 +1345,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {

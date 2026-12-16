@@ -1,10 +1,40 @@
 [
   {
-    "id": "playsports4:1797551640000:10r9e8y",
+    "id": "playsports4:1797548520000:arbc9d",
+    "channel": "playsports4",
+    "title": "The Paddock Live: Formule 1",
+    "start": 1797548520000,
+    "end": 1797555660000,
+    "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
+    "category": [
+      "Sport",
+      "Motorsport"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F32391856~~2FEP063235100201%2Cimi%3Ae831707d01be63fff8195a5361d8ac4085ccd5b6/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 35100000,
+    "episode": 2026120601,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F32391856~~2FEP063235100201,imi:e831707d01be63fff8195a5361d8ac4085ccd5b6",
+      "episodeName": "GP van Abu Dhabi: Race",
+      "genres": [
+        "Sport",
+        "Motorsport"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F691060~~2FSH063235100000"
+    }
+  },
+  {
+    "id": "playsports4:1797555660000:10r9e8y",
     "channel": "playsports4",
     "title": "Tennis: Rolex Paris Masters 2026",
-    "start": 1797551640000,
-    "end": 1797557580000,
+    "start": 1797555660000,
+    "end": 1797561660000,
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "category": [
       "Sport",
@@ -30,34 +60,10 @@
     }
   },
   {
-    "id": "playsports4:1797557580000:48zb9",
-    "channel": "playsports4",
-    "title": "Geen uitzending",
-    "start": 1797557580000,
-    "end": 1797559200000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:080b7d686ee15d04e0cf4ebd7a85d55684142372",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports4:1797559200000:xykime",
+    "id": "playsports4:1797561660000:xykime",
     "channel": "playsports4",
     "title": "Play Sports",
-    "start": 1797559200000,
+    "start": 1797561660000,
     "end": 1797573600000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
@@ -236,7 +242,7 @@
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
     "start": 1797614100000,
-    "end": 1797619200000,
+    "end": 1797619260000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -262,11 +268,11 @@
     }
   },
   {
-    "id": "playsports4:1797619200000:ogmgyh",
+    "id": "playsports4:1797619260000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1797619200000,
-    "end": 1797625200000,
+    "start": 1797619260000,
+    "end": 1797624900000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -292,11 +298,11 @@
     }
   },
   {
-    "id": "playsports4:1797625200000:arbc9e",
+    "id": "playsports4:1797624900000:arbc9e",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 2",
-    "start": 1797625200000,
-    "end": 1797631140000,
+    "start": 1797624900000,
+    "end": 1797630840000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [
       "Sport",
@@ -322,11 +328,11 @@
     }
   },
   {
-    "id": "playsports4:1797631140000:arbc9d",
+    "id": "playsports4:1797630840000:arbc9d",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 1",
-    "start": 1797631140000,
-    "end": 1797638280000,
+    "start": 1797630840000,
+    "end": 1797637980000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [
       "Sport",
