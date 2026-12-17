@@ -4,7 +4,7 @@
     "channel": "play6",
     "title": "The Blacklist",
     "start": 1797549600000,
-    "end": 1797553200000,
+    "end": 1797553500000,
     "description": "Raymond 'Red' Reddington, 's werelds meest gezochte crimineel, leidt de FBI naar de vreemdste en gevaarlijkste criminelen.",
     "category": [
       "Misdaaddrama",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "play6:1797553200000:oujlb",
+    "id": "play6:1797553500000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1797553200000,
+    "start": 1797553500000,
     "end": 1797557100000,
     "description": "Miljoenen Amerikanen worden dagelijks gefilmd door bewakingscamera's. De meesten zijn gewone mensen die hun leven leiden. Maar sommigen worden vastgelegd terwijl ze zware misdaden plegen.",
     "category": [
@@ -64,7 +64,7 @@
     "channel": "play6",
     "title": "Pawn Stars",
     "start": 1797557100000,
-    "end": 1797560100000,
+    "end": 1797559500000,
     "description": "Rick raakt enthousiast als hij een zwaard tegenkomt dat mogelijk toebehoorde aan een Japanse admiraal uit de Tweede Wereldoorlog. Corey doet een bijzondere vondst: een Elvis-plectrum.",
     "category": [
       "Reality",
@@ -90,16 +90,16 @@
     }
   },
   {
-    "id": "play6:1797560100000:h43suv",
+    "id": "play6:1797559500000:h43suv",
     "channel": "play6",
     "title": "Bockies Haardvuur",
-    "start": 1797560100000,
-    "end": 1797566400000,
+    "start": 1797559500000,
+    "end": 1797565200000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aaabac037e2362a31b7391c1adf2aaa7616613e44/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Afa89013126a2e248254acfc299c15a21643e5980/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -107,7 +107,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:aabac037e2362a31b7391c1adf2aaa7616613e44",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:fa89013126a2e248254acfc299c15a21643e5980",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play6:1797565200000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797565200000,
+    "end": 1797566400000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ac59f587984b35d05b72f5c6eb4672f6b240b5916/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:c59f587984b35d05b72f5c6eb4672f6b240b5916",
       "episodeName": null,
       "genres": [
         "Entertainment"

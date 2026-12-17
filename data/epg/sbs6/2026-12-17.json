@@ -500,7 +500,7 @@
     "title": "Shownieuws",
     "start": 1797501360000,
     "end": 1797503460000,
-    "description": "Het laatste nieuws uit de wereld van showbizz en entertainment.",
+    "description": "Yolanthe liet zich bij Eva Jinek openhartig uit over kindermisbruik.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/s/carrousel/shownieuws-803352692.jpg",
     "icon": null,
@@ -522,11 +522,11 @@
     "title": "Nieuws van de dag",
     "start": 1797503460000,
     "end": 1797506340000,
-    "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
+    "description": "Met in deze uitzending: * Nederland heeft 20,6 miljoen inwoners in 2070, waarvan ruim een kwart in het buitenland...",
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v396/upload/n/carrousel/nieuws-van-de-dag-804330972.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -653,7 +653,7 @@
     "channel": "sbs6",
     "title": "Droomhuis op het platteland",
     "start": 1797522660000,
-    "end": 1797526140000,
+    "end": 1797526200000,
     "description": "Alistair Appleton helpt vandaag een echtpaar dat wegens een carrière-switch op het platteland van Derbyshire of...",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/d/carrousel/droomhuis-op-het-platteland-804331932.jpg",
@@ -668,10 +668,10 @@
     }
   },
   {
-    "id": "sbs6:1797526140000:1k6yy12",
+    "id": "sbs6:1797526200000:1k6yy12",
     "channel": "sbs6",
     "title": "Hart van Nederland",
-    "start": 1797526140000,
+    "start": 1797526200000,
     "end": 1797527100000,
     "description": "'Waar praat Nederland vandaag over?",
     "category": [
@@ -696,7 +696,7 @@
     "channel": "sbs6",
     "title": "Nieuws van de dag",
     "start": 1797527100000,
-    "end": 1797530100000,
+    "end": 1797530040000,
     "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
     "category": [
       "Actueel"
@@ -716,11 +716,11 @@
     }
   },
   {
-    "id": "sbs6:1797530100000:2eepw1",
+    "id": "sbs6:1797530040000:2eepw1",
     "channel": "sbs6",
     "title": "Prijzenjacht",
-    "start": 1797530100000,
-    "end": 1797532140000,
+    "start": 1797530040000,
+    "end": 1797532080000,
     "description": "In 'Prijzenjacht' draait het om het schatten van de juiste prijs.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/p/carrousel/prijzenjacht-801344812.jpg",
@@ -735,12 +735,12 @@
     }
   },
   {
-    "id": "sbs6:1797532140000:1ddldj5",
+    "id": "sbs6:1797532080000:1ddldj5",
     "channel": "sbs6",
     "title": "De bondgenoten",
-    "start": 1797532140000,
-    "end": 1797535680000,
-    "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
+    "start": 1797532080000,
+    "end": 1797535620000,
+    "description": "De finale wordt beslist en de winnaar met 100.000 euro verlaat de loods.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/d/carrousel/de-bondgenoten-802890152.jpg",
     "icon": null,
@@ -754,11 +754,11 @@
     }
   },
   {
-    "id": "sbs6:1797535680000:1ao8p9f",
+    "id": "sbs6:1797535620000:1ao8p9f",
     "channel": "sbs6",
     "title": "Medisch Centrum West",
-    "start": 1797535680000,
-    "end": 1797539880000,
+    "start": 1797535620000,
+    "end": 1797539820000,
     "description": "In Medisch Centrum West is de Spoedeisende Hulp in rep en roer, nu voor een collega.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/m/carrousel/Medisch_Centrum_West_S3_2026_Quiah_Shilue_als_Ingrid_kijktip_gids.jpg",
@@ -776,12 +776,12 @@
     }
   },
   {
-    "id": "sbs6:1797539880000:1rq69gz",
+    "id": "sbs6:1797539820000:1rq69gz",
     "channel": "sbs6",
     "title": "Vandaag inside",
-    "start": 1797539880000,
-    "end": 1797543900000,
-    "description": "In 'Vandaag inside' geven Wilfred Genee, Johan Derksen en René van der Gijp hun kijk op het nieuws en de actualiteit.",
+    "start": 1797539820000,
+    "end": 1797543840000,
+    "description": "<span class=\"label label--updated\">Update</span> Shelly Sterk schuift aan als tafelgast bij Johan Derksen, Wilfred Genee en René van der Gijp...",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/v/carrousel/vandaag-inside-802891002.jpg",
     "icon": null,
@@ -791,15 +791,17 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "updated"
+      ]
     }
   },
   {
-    "id": "sbs6:1797543900000:1k6yy12",
+    "id": "sbs6:1797543840000:1k6yy12",
     "channel": "sbs6",
     "title": "Hart van Nederland",
-    "start": 1797543900000,
-    "end": 1797545040000,
+    "start": 1797543840000,
+    "end": 1797544980000,
     "description": "'Waar praat Nederland vandaag over?",
     "category": [
       "Actueel"
@@ -819,11 +821,11 @@
     }
   },
   {
-    "id": "sbs6:1797545040000:16r3jxd",
+    "id": "sbs6:1797544980000:16r3jxd",
     "channel": "sbs6",
     "title": "Shownieuws",
-    "start": 1797545040000,
-    "end": 1797546900000,
+    "start": 1797544980000,
+    "end": 1797546840000,
     "description": "Het laatste nieuws uit de wereld van showbizz en entertainment.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/s/carrousel/shownieuws-803352692.jpg",
@@ -838,10 +840,10 @@
     }
   },
   {
-    "id": "sbs6:1797546900000:1v08pes",
+    "id": "sbs6:1797546840000:1v08pes",
     "channel": "sbs6",
     "title": "Sing with me",
-    "start": 1797546900000,
+    "start": 1797546840000,
     "end": 1797549660000,
     "description": "Waylon blikt terug op het eerste seizoen en verrast de 2 talenten die hij heeft gekozen om mee te gaan naar de finale...",
     "category": [],
