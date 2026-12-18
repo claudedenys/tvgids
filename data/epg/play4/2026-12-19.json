@@ -32,7 +32,7 @@
     "channel": "play4",
     "title": "De Tafel van de Week",
     "start": 1797639600000,
-    "end": 1797641700000,
+    "end": 1797642000000,
     "description": "De Tafel van de Week bundelt alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert, Tine of Ruben.",
     "category": [
       "Talkshow",
@@ -58,11 +58,11 @@
     }
   },
   {
-    "id": "play4:1797641700000:1f76dxw",
+    "id": "play4:1797642000000:1f76dxw",
     "channel": "play4",
     "title": "De Tafel van de Week",
-    "start": 1797641700000,
-    "end": 1797643800000,
+    "start": 1797642000000,
+    "end": 1797644100000,
     "description": "De Tafel van de Week bundelt alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert, Tine of Ruben.",
     "category": [
       "Talkshow",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "play4:1797643800000:h43suv",
+    "id": "play4:1797644100000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1797643800000,
-    "end": 1797652200000,
+    "start": 1797644100000,
+    "end": 1797649800000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -106,6 +106,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:08714d7bb694e071ac79310dba2334c90d9926c5",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797649800000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797649800000,
+    "end": 1797652200000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A332c111b9eca8b84ab9ad433668b44d4903958f5/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:332c111b9eca8b84ab9ad433668b44d4903958f5",
       "episodeName": null,
       "genres": [
         "Entertainment"
@@ -148,7 +176,7 @@
     "channel": "play4",
     "title": "Bockies Haardvuur",
     "start": 1797652800000,
-    "end": 1797663600000,
+    "end": 1797658500000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -172,11 +200,39 @@
     }
   },
   {
+    "id": "play4:1797658500000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797658500000,
+    "end": 1797663600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A3bf81c664b88479231841836f3f20077354ee0a6/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:3bf81c664b88479231841836f3f20077354ee0a6",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
     "id": "play4:1797663600000:48zb9",
     "channel": "play4",
     "title": "Geen uitzending",
     "start": 1797663600000,
-    "end": 1797670800000,
+    "end": 1797669900000,
     "description": null,
     "category": [],
     "image": null,
@@ -196,11 +252,11 @@
     }
   },
   {
-    "id": "play4:1797670800000:1w3t3sn",
+    "id": "play4:1797669900000:1w3t3sn",
     "channel": "play4",
     "title": "Zo doe je het!",
-    "start": 1797670800000,
-    "end": 1797671700000,
+    "start": 1797669900000,
+    "end": 1797670800000,
     "description": "De woonkamer wordt ingericht, en de kale muur krijgt een upgrade door middel van houtstrips. Die geven, net als steenstrips, extra authenticiteit aan een kamer. De werkmethode voor houtstrips is echter een stuk eenvoudiger.",
     "category": [
       "Doe-het-zelf",
@@ -226,11 +282,11 @@
     }
   },
   {
-    "id": "play4:1797671700000:1w3t3sn",
+    "id": "play4:1797670800000:1w3t3sn",
     "channel": "play4",
     "title": "Zo doe je het!",
-    "start": 1797671700000,
-    "end": 1797672300000,
+    "start": 1797670800000,
+    "end": 1797671400000,
     "description": "De woonkamer wordt ingericht. De ruimte is klein, en er is niet echt plaats voor een grote eettafel. Een zelfgemaakte bartafel met aangepaste maten is de oplossing. We kiezen voor steigerhout en stalen pijpen voor een stoere look.",
     "category": [
       "Doe-het-zelf",
@@ -256,11 +312,11 @@
     }
   },
   {
-    "id": "play4:1797672300000:1w3t3sn",
+    "id": "play4:1797671400000:1w3t3sn",
     "channel": "play4",
     "title": "Zo doe je het!",
-    "start": 1797672300000,
-    "end": 1797672840000,
+    "start": 1797671400000,
+    "end": 1797672300000,
     "description": "Een doe-het-zelfmagazine om te leren hoe je je woning zelf kunt verbouwen of inrichten. Van badkamers en woonkamers tot slaapkamers en tuinen: elk deel van het huis kan worden verbeterd met behulp van de aangeboden handleidingen.",
     "category": [
       "Doe-het-zelf",
@@ -286,11 +342,11 @@
     }
   },
   {
-    "id": "play4:1797672840000:a7l4pg",
+    "id": "play4:1797672300000:a7l4pg",
     "channel": "play4",
     "title": "Hallo Roger",
-    "start": 1797672840000,
-    "end": 1797673200000,
+    "start": 1797672300000,
+    "end": 1797672600000,
     "description": "Een huis moet worden voorzien van enkele rook- en CO-melders om te beschermen tegen de gevaren van brand, rook en koolmonoxide. Roger toont hoe deze kunnen worden geïnstalleerd.",
     "category": [
       "Bouwen en verbouwen",
@@ -316,11 +372,11 @@
     }
   },
   {
-    "id": "play4:1797673200000:1ppkqx9",
+    "id": "play4:1797672600000:1ppkqx9",
     "channel": "play4",
     "title": "Het zelfbouwhuis",
-    "start": 1797673200000,
-    "end": 1797674400000,
+    "start": 1797672600000,
+    "end": 1797673800000,
     "description": "Onder leiding van de aannemer graven we de funderingen. Daarvoor baseren we ons op het plan en de assen. De funderingen worden verstevigd met de wapening. Dan begint de bekisting: hoe doe je dat zelf?",
     "category": [
       "Bouwen en verbouwen",
@@ -346,11 +402,11 @@
     }
   },
   {
-    "id": "play4:1797674400000:fzr08j",
+    "id": "play4:1797673800000:fzr08j",
     "channel": "play4",
     "title": "Het feestmenu van ..",
-    "start": 1797674400000,
-    "end": 1797677700000,
+    "start": 1797673800000,
+    "end": 1797677100000,
     "description": "Laat je tijdens de feestdagen inspireren door de njam-chefs die voor een compleet en overheerlijk feestmenu zorgen. Roger Van Damme zorgt op zijn eigen manier voor een feestelijk menu zonder stress.",
     "category": [
       "Koken",
@@ -376,11 +432,11 @@
     }
   },
   {
-    "id": "play4:1797677700000:1di5c0c",
+    "id": "play4:1797677100000:1di5c0c",
     "channel": "play4",
     "title": "De Dagschotel",
-    "start": 1797677700000,
-    "end": 1797678600000,
+    "start": 1797677100000,
+    "end": 1797678000000,
     "description": "Johan Segers zorgt vandaag voor het eten en bereidt de rug van de zeeduivel uit de Noordzee. Voor de perfecte saus erbij gebruikt hij prei en garnaaltjes. Een gerecht dat ook perfect is voor de feestdagen.",
     "category": [
       "Koken",
@@ -406,11 +462,11 @@
     }
   },
   {
-    "id": "play4:1797678600000:c9owe6",
+    "id": "play4:1797678000000:c9owe6",
     "channel": "play4",
     "title": "Sarah's Sweet Table",
-    "start": 1797678600000,
-    "end": 1797679800000,
+    "start": 1797678000000,
+    "end": 1797679200000,
     "description": "Chef en diëtist Michaël Sels start de dag het liefst met een heerlijk en gezond ontbijtje. Zoals zijn chocolade pancake taco's. Daarna maakt hij jong en oud gelukkig met een portie comfortfood, maar dan met een gezonde twist.",
     "category": [
       "Koken",
@@ -436,11 +492,11 @@
     }
   },
   {
-    "id": "play4:1797679800000:1erefb",
+    "id": "play4:1797679200000:1erefb",
     "channel": "play4",
     "title": "Comfort Food",
-    "start": 1797679800000,
-    "end": 1797680700000,
+    "start": 1797679200000,
+    "end": 1797680400000,
     "description": "Gerechtjes die gezelligheid oproepen en iedereen doen glimlachen, kinderen inclusief. Het old time Favorite van Jeroen de Pauws dochter is een stevig slaatje met enorm veel gesmolten kaas en zelfgemaakte mikadostokjes.",
     "category": [
       "Doe-het-zelf",
@@ -466,11 +522,11 @@
     }
   },
   {
-    "id": "play4:1797680700000:e65eko",
+    "id": "play4:1797680400000:e65eko",
     "channel": "play4",
     "title": "Ware Delicatessen",
-    "start": 1797680700000,
-    "end": 1797682500000,
+    "start": 1797680400000,
+    "end": 1797681900000,
     "description": "Chef Bart Desmidt gaat aan de slag met ingrediënten die als een ware delicatesse worden beschouwd. Met deze ingrediënten maakt hij bijzondere gerechten iedereen zou kunnen maken in beperkte tijd. Deze keer maakt hij gebruik van kaviaar.",
     "category": [
       "Koken",
@@ -496,11 +552,11 @@
     }
   },
   {
-    "id": "play4:1797682500000:1hk0z8w",
+    "id": "play4:1797681900000:1hk0z8w",
     "channel": "play4",
     "title": "Friends",
-    "start": 1797682500000,
-    "end": 1797684300000,
+    "start": 1797681900000,
+    "end": 1797683700000,
     "description": "Wanneer Chandler Monica met iets probeert te helpen, merkt hij hoe extreem geordend zij is. Joey probeert wanhopig om niet te flirten met zijn nieuwe sexy huisgenote. Rachel geneert zich voor Phoebes hardloopstijl.",
     "category": [
       "Sitcom"
@@ -524,11 +580,11 @@
     }
   },
   {
-    "id": "play4:1797684300000:1hk0z8w",
+    "id": "play4:1797683700000:1hk0z8w",
     "channel": "play4",
     "title": "Friends",
-    "start": 1797684300000,
-    "end": 1797686100000,
+    "start": 1797683700000,
+    "end": 1797685500000,
     "description": "De jongens verkennen hun vrouwelijke kant. Phoebe zorgt voor problemen wanneer ze iemand op Rachels werk zoent. Ross bleekt zijn tanden.",
     "category": [
       "Sitcom"
@@ -552,11 +608,11 @@
     }
   },
   {
-    "id": "play4:1797686100000:1hk0z8w",
+    "id": "play4:1797685500000:1hk0z8w",
     "channel": "play4",
     "title": "Friends",
-    "start": 1797686100000,
-    "end": 1797687900000,
+    "start": 1797685500000,
+    "end": 1797687000000,
     "description": "Chandler probeert tijdens Thanksgiving in het gevlij te komen bij Monica's ouders, maar een oud geheim rond Ross zorgt voor problemen. Het toetje van de huishoudelijk weinig ontwikkelde Rachel blijkt zeer intrigerend te zijn.",
     "category": [
       "Sitcom"
@@ -580,11 +636,11 @@
     }
   },
   {
-    "id": "play4:1797687900000:1hk0z8w",
+    "id": "play4:1797687000000:1hk0z8w",
     "channel": "play4",
     "title": "Friends",
-    "start": 1797687900000,
-    "end": 1797689700000,
+    "start": 1797687000000,
+    "end": 1797688800000,
     "description": "Joey smeedt een perfect plan om Janine te kussen tijdens een dansprogramma dat op oudejaarsavond wordt uitgezonden. Ross en Monica trekken hun duffe schooldansje uit de kast voor de uitzending.",
     "category": [
       "Sitcom"
@@ -608,11 +664,11 @@
     }
   },
   {
-    "id": "play4:1797689700000:191p48k",
+    "id": "play4:1797688800000:191p48k",
     "channel": "play4",
     "title": "Huizenjagers",
-    "start": 1797689700000,
-    "end": 1797693000000,
+    "start": 1797688800000,
+    "end": 1797692100000,
     "description": "Ex-Miss België Emilie Vansteenkiste en haar vriend Jonas gaan op zoek naar hun eerste woning. Ze willen een lichtrijk huis in de regio tussen Leuven en Mechelen, met een tuin voor hun honden. Hun budget bedraagt € 400.000.",
     "category": [
       "Huis & Tuin",
@@ -638,11 +694,11 @@
     }
   },
   {
-    "id": "play4:1797693000000:191p48k",
+    "id": "play4:1797692100000:191p48k",
     "channel": "play4",
     "title": "Huizenjagers",
-    "start": 1797693000000,
-    "end": 1797696000000,
+    "start": 1797692100000,
+    "end": 1797695100000,
     "description": "Dit jonge gezin zoekt een woning in een rustige omgeving, op maximaal 45 minuten rijden van Brussel. Glenn en Soraya hebben een budget van € 415.000 voor ogen en zijn op zoek naar een woning met een grote leefruimte om hun grote familie te ontvangen.",
     "category": [
       "Huis & Tuin",
@@ -668,11 +724,11 @@
     }
   },
   {
-    "id": "play4:1797696000000:191p48k",
+    "id": "play4:1797695100000:191p48k",
     "channel": "play4",
     "title": "Huizenjagers",
-    "start": 1797696000000,
-    "end": 1797699300000,
+    "start": 1797695100000,
+    "end": 1797698700000,
     "description": "Jan en Mireille zoeken een woning met veel ruimte voor hun tango-activiteiten. Ze willen zich graag terug in de regio Heverlee vestigen, waar Mireilles familie woont. Hun budget van € 650.000 wordt ingezet voor een moderne woning.",
     "category": [
       "Huis & Tuin",
@@ -698,11 +754,11 @@
     }
   },
   {
-    "id": "play4:1797699300000:191p48k",
+    "id": "play4:1797698700000:191p48k",
     "channel": "play4",
     "title": "Huizenjagers",
-    "start": 1797699300000,
-    "end": 1797702900000,
+    "start": 1797698700000,
+    "end": 1797702600000,
     "description": "Kevin en Karlien zijn recent getrouwd en denken aan gezinsuitbreiding. Ze willen graag een open bebouwing in de rand van Leuven, bij voorkeur in Bertem. Ze hebben een budget van €425.000 en wensen een tuin, veel lichtinval en eventueel een vijver.",
     "category": [
       "Huis & Tuin",
@@ -728,10 +784,10 @@
     }
   },
   {
-    "id": "play4:1797702900000:1gr97u5",
+    "id": "play4:1797702600000:1gr97u5",
     "channel": "play4",
     "title": "De Verhulstjes",
-    "start": 1797702900000,
+    "start": 1797702600000,
     "end": 1797706800000,
     "description": "Vlaanderens bekendste en meest geliefde familie is terug voor een achtste seizoen, en het belooft opnieuw een seizoen vol grote en kleine momenten te worden.",
     "category": [
@@ -760,7 +816,7 @@
     "channel": "play4",
     "title": "Wonka",
     "start": 1797706800000,
-    "end": 1797714900000,
+    "end": 1797714300000,
     "description": "Voordat hij 's werelds beroemdste chocoladefabriek opent, droomt een jonge Willy Wonka ervan snoepmaker te worden. Hij gaat op avontuur en ontmoet tijdens zijn reis een gevangengenomen Oempa Loempa.",
     "category": [
       "Film",
@@ -786,11 +842,11 @@
     }
   },
   {
-    "id": "play4:1797714900000:1u9eker",
+    "id": "play4:1797714300000:1u9eker",
     "channel": "play4",
     "title": "Bake Off Vlaanderen",
-    "start": 1797714900000,
-    "end": 1797719100000,
+    "start": 1797714300000,
+    "end": 1797718500000,
     "description": "Speciaal voor Kerstmis verrijst de witte Bake Off-tent opnieuw. Wim Opbrouck nodigt deze keer Tine Embrechts, Jeroom, Cath Luyten en Ben Segers uit om een gezellig robbertje te bakken. Ze hebben weinig patisserietalent, maar des te meer goesting.",
     "category": [
       "Koken",
@@ -816,11 +872,11 @@
     }
   },
   {
-    "id": "play4:1797719100000:cmce3l",
+    "id": "play4:1797718500000:cmce3l",
     "channel": "play4",
     "title": "Daan & Jani",
-    "start": 1797719100000,
-    "end": 1797722100000,
+    "start": 1797718500000,
+    "end": 1797721800000,
     "description": "Daan Alferink en Jani Kazaltzis verzamelen meningen die al te vaak worden ingeslikt. Iedereen zit vol 'onpopular opinions' die zelden hardop gezegd worden, maar schreeuwen om besproken te worden. In de podcast van Daan en Jani is alles bespreekbaar.",
     "category": [
       "Talkshow"

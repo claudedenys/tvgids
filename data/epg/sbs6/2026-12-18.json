@@ -495,11 +495,11 @@
     }
   },
   {
-    "id": "sbs6:1797587700000:16r3jxd",
+    "id": "sbs6:1797587400000:16r3jxd",
     "channel": "sbs6",
     "title": "Shownieuws",
-    "start": 1797587700000,
-    "end": 1797589800000,
+    "start": 1797587400000,
+    "end": 1797589500000,
     "description": "Het laatste nieuws uit de wereld van showbizz en entertainment.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/s/carrousel/shownieuws-803352692.jpg",
@@ -517,16 +517,16 @@
     }
   },
   {
-    "id": "sbs6:1797589800000:1e1evyy",
+    "id": "sbs6:1797589500000:1e1evyy",
     "channel": "sbs6",
     "title": "Nieuws van de dag",
-    "start": 1797589800000,
-    "end": 1797592800000,
-    "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
+    "start": 1797589500000,
+    "end": 1797592500000,
+    "description": "Met in deze uitzending: * Voelen Nederlanders zich al in oorlog met Rusland?",
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v396/upload/n/carrousel/nieuws-van-de-dag-804330972.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -741,11 +741,11 @@
     }
   },
   {
-    "id": "sbs6:1797618600000:1ddldj5",
+    "id": "sbs6:1797618360000:1ddldj5",
     "channel": "sbs6",
     "title": "De bondgenoten",
-    "start": 1797618600000,
-    "end": 1797622200000,
+    "start": 1797618360000,
+    "end": 1797621900000,
     "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/d/carrousel/de-bondgenoten-802890152.jpg",
@@ -784,7 +784,7 @@
     "title": "Vandaag inside",
     "start": 1797626100000,
     "end": 1797630000000,
-    "description": "Wilfred Genee, Johan Derksen en Ren&eacute; van der Gijp schuiven aan voor de laatste Vandaag Inside-aflevering van...",
+    "description": "<span class=\"label label--updated\">Update</span> Wilfred Genee, Johan Derksen en Ren&eacute; van der Gijp schuiven aan voor de laatste Vandaag Inside-aflevering van...",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/v/carrousel/vandaag-inside-804923942.jpg",
     "icon": null,
@@ -796,7 +796,8 @@
     "meta": {
       "labels": [
         "program",
-        "tip"
+        "tip",
+        "updated"
       ]
     }
   },

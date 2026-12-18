@@ -1,10 +1,40 @@
 [
   {
-    "id": "play5:1797724800000:dswtyn",
+    "id": "play5:1797721500000:dswtyn",
     "channel": "play5",
     "title": "Criminal Minds",
-    "start": 1797724800000,
-    "end": 1797728400000,
+    "start": 1797721500000,
+    "end": 1797725100000,
+    "description": "Het BAU-team reist af naar Salt Lake City in Utah om daar een verdachte, drievoudige moord te onderzoeken. Tijdens het recherchewerk lijken de aanwijzingen al snel richting een oude bekende te wijzen.",
+    "category": [
+      "Dramaserie",
+      "Misdaaddrama"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F11287149~~2FEP027942270133%2Cimi%3A13f9cb5abc5401ef74399409d9726d3bc33e84a8/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 10,
+    "episode": 10,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F11287149~~2FEP027942270133,imi:13f9cb5abc5401ef74399409d9726d3bc33e84a8",
+      "episodeName": "Amelia Porter",
+      "genres": [
+        "Dramaserie",
+        "Misdaaddrama"
+      ],
+      "productionDate": "2014",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F8d082383-bb57-406b-b7ff-14ae1661d82f"
+    }
+  },
+  {
+    "id": "play5:1797725100000:dswtyn",
+    "channel": "play5",
+    "title": "Criminal Minds",
+    "start": 1797725100000,
+    "end": 1797728700000,
     "description": "In Nevada worden twee bevroren lichamen in het water aangetroffen, het BAU-team vermoedt dat de slachtoffers leden van een sekte waren. Intussen moet JJ lastige emoties onder ogen komen.",
     "category": [
       "Dramaserie",
@@ -30,11 +60,11 @@
     }
   },
   {
-    "id": "play5:1797728400000:dswtyn",
+    "id": "play5:1797728700000:dswtyn",
     "channel": "play5",
     "title": "Criminal Minds",
-    "start": 1797728400000,
-    "end": 1797731700000,
+    "start": 1797728700000,
+    "end": 1797731100000,
     "description": "Het BAU-team jaagt in Tallahassee op een seriemoordenaar die de autoriteiten op de hoogte brengt van zijn daden voordat hij ze pleegt. In de tussentijd verneemt Rossi het overlijden van een oude oorlogsmakker.",
     "category": [
       "Dramaserie",
@@ -60,11 +90,11 @@
     }
   },
   {
-    "id": "play5:1797731700000:h43suv",
+    "id": "play5:1797731100000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
-    "start": 1797731700000,
-    "end": 1797739200000,
+    "start": 1797731100000,
+    "end": 1797736800000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -78,6 +108,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:5431b8908c0e53b4c312305632b97cd6d279c9d6",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1797736800000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1797736800000,
+    "end": 1797739200000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A7501687020042b5855a205fa6c4e8e2b33dc9c05/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:7501687020042b5855a205fa6c4e8e2b33dc9c05",
       "episodeName": null,
       "genres": [
         "Entertainment"

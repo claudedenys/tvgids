@@ -1,10 +1,10 @@
 [
   {
-    "id": "play4:1797722100000:o5b14k",
+    "id": "play4:1797721800000:o5b14k",
     "channel": "play4",
     "title": "De Zussen Coorevits",
-    "start": 1797722100000,
-    "end": 1797725400000,
+    "start": 1797721800000,
+    "end": 1797725100000,
     "description": "Een ongefilterde tête-à-tête over flirten en flabberarmen, daten en satisfyers, maar ook over co-ouderschap en intimiteit.",
     "category": [
       "Talkshow"
@@ -28,10 +28,10 @@
     }
   },
   {
-    "id": "play4:1797725400000:1f76dxw",
+    "id": "play4:1797725100000:1f76dxw",
     "channel": "play4",
     "title": "De Tafel van de Week",
-    "start": 1797725400000,
+    "start": 1797725100000,
     "end": 1797727500000,
     "description": "De Tafel van de Week bundelt alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert, Tine of Ruben.",
     "category": [
@@ -62,7 +62,7 @@
     "channel": "play4",
     "title": "De Tafel van de Week",
     "start": 1797727500000,
-    "end": 1797729600000,
+    "end": 1797729300000,
     "description": "De Tafel van de Week bundelt alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert, Tine of Ruben.",
     "category": [
       "Talkshow",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "play4:1797729600000:1f76dxw",
+    "id": "play4:1797729300000:1f76dxw",
     "channel": "play4",
     "title": "De Tafel van de Week",
-    "start": 1797729600000,
-    "end": 1797731700000,
+    "start": 1797729300000,
+    "end": 1797731400000,
     "description": "De Tafel van de Week bundelt alle beste momenten, emotionele gesprekken, pakkende verhalen en respectvolle discussies van een ganse week aan De Tafel van Gert, Tine of Ruben.",
     "category": [
       "Talkshow",
@@ -118,16 +118,16 @@
     }
   },
   {
-    "id": "play4:1797731700000:h43suv",
+    "id": "play4:1797731400000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1797731700000,
-    "end": 1797738600000,
+    "start": 1797731400000,
+    "end": 1797737100000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A3bf81c664b88479231841836f3f20077354ee0a6/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A2f796b68ee00b93a545b6b93bdf750115a35878b/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -135,7 +135,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:3bf81c664b88479231841836f3f20077354ee0a6",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:2f796b68ee00b93a545b6b93bdf750115a35878b",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797737100000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797737100000,
+    "end": 1797738600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A19447436b6280a278bb4167c7cb93b951cc25d0f/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:19447436b6280a278bb4167c7cb93b951cc25d0f",
       "episodeName": null,
       "genres": [
         "Entertainment"
