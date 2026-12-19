@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports3:1797722820000:15p1p85",
+    "id": "playsports3:1797723240000:15p1p85",
     "channel": "playsports3",
     "title": "Croky Cup",
-    "start": 1797722820000,
-    "end": 1797730080000,
+    "start": 1797723240000,
+    "end": 1797730500000,
     "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "category": [
       "Sport",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "playsports3:1797730080000:xykime",
+    "id": "playsports3:1797730500000:xykime",
     "channel": "playsports3",
     "title": "Play Sports",
-    "start": 1797730080000,
+    "start": 1797730500000,
     "end": 1797745500000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
@@ -62,7 +62,7 @@
     "channel": "playsports3",
     "title": "Eredivisie",
     "start": 1797745500000,
-    "end": 1797751620000,
+    "end": 1797751680000,
     "description": "Verslag van de wedstrijd Ajax - SC Cambuur uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "playsports3:1797751620000:1va4v2m",
+    "id": "playsports3:1797751680000:1va4v2m",
     "channel": "playsports3",
     "title": "Eredivisie",
-    "start": 1797751620000,
-    "end": 1797757980000,
+    "start": 1797751680000,
+    "end": 1797757920000,
     "description": "Verslag van de wedstrijd PSV - Telstar uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -118,10 +118,10 @@
     }
   },
   {
-    "id": "playsports3:1797757980000:19d5ta7",
+    "id": "playsports3:1797757920000:19d5ta7",
     "channel": "playsports3",
     "title": "KNVB Beker",
-    "start": 1797757980000,
+    "start": 1797757920000,
     "end": 1797764100000,
     "description": "Verslag van de wedstrijd GVVV - Feyenoord uit de 2e ronde van de Eurojackpot KNVB Beker.",
     "category": [
@@ -328,63 +328,33 @@
     }
   },
   {
-    "id": "playsports3:1797791400000:1prlzbg",
+    "id": "playsports3:1797791400000:i67pjl",
     "channel": "playsports3",
-    "title": "Premier League",
+    "title": "Play Sports Highlights",
     "start": 1797791400000,
-    "end": 1797792060000,
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580%2Cimi%3Ab921aa8a293f98a0eb449f4de9cb954731ffe6cf/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121980,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580,imi:b921aa8a293f98a0eb449f4de9cb954731ffe6cf",
-      "episodeName": "Liverpool - Tottenham Hotspur",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports3:1797792060000:1prlzbg",
-    "channel": "playsports3",
-    "title": "Premier League",
-    "start": 1797792060000,
     "end": 1797792900000,
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585384~~2FEP033946612577%2Cimi%3Ae66ea8f5b43b1228cf9bcc091f77e018aad6c024/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563459%2Cimi%3A14eaa589a7cbe575c09fe7c668c76b5a0a87117d/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121977,
+    "season": 50390000,
+    "episode": 594563459,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585384~~2FEP033946612577,imi:e66ea8f5b43b1228cf9bcc091f77e018aad6c024",
-      "episodeName": "Brentford - Newcastle United",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563459,imi:14eaa589a7cbe575c09fe7c668c76b5a0a87117d",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
@@ -422,7 +392,7 @@
     "channel": "playsports3",
     "title": "Europa & Conference League",
     "start": 1797800100000,
-    "end": 1797801600000,
+    "end": 1797801480000,
     "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
     "category": [
       "Sport",
@@ -448,11 +418,11 @@
     }
   },
   {
-    "id": "playsports3:1797801600000:1prlzbg",
+    "id": "playsports3:1797801480000:1prlzbg",
     "channel": "playsports3",
     "title": "Premier League",
-    "start": 1797801600000,
-    "end": 1797802440000,
+    "start": 1797801480000,
+    "end": 1797802200000,
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "category": [
       "Sport",
@@ -478,11 +448,11 @@
     }
   },
   {
-    "id": "playsports3:1797802440000:29x1rm",
+    "id": "playsports3:1797802200000:29x1rm",
     "channel": "playsports3",
     "title": "UEFA Youth League",
-    "start": 1797802440000,
-    "end": 1797808560000,
+    "start": 1797802200000,
+    "end": 1797808440000,
     "description": "Verslag van de wedstrijden gespeeld in de UEFA Youth League.",
     "category": [
       "Sport",

@@ -1,10 +1,10 @@
 [
   {
-    "id": "rtl7:1797804000000:i75jsk",
+    "id": "rtl7:1797804060000:i75jsk",
     "channel": "rtl7",
     "title": "Malavita",
-    "start": 1797804000000,
-    "end": 1797812100000,
+    "start": 1797804060000,
+    "end": 1797811920000,
     "description": "Na het verraden van een aantal gangsters ontvlucht maffiabaas Fred Manzoni met zijn familie Brooklyn.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/m/carrousel/malavita-805568132.jpg",
@@ -19,11 +19,11 @@
     }
   },
   {
-    "id": "rtl7:1797812100000:1jr6glk",
+    "id": "rtl7:1797811920000:1jr6glk",
     "channel": "rtl7",
     "title": "Mr. Bean",
-    "start": 1797812100000,
-    "end": 1797813900000,
+    "start": 1797811920000,
+    "end": 1797814080000,
     "description": "Britse comedyserie waarin Rowan Atkinson, alias Mr.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/m/carrousel/mr-bean-802456992.jpg",
@@ -41,10 +41,10 @@
     }
   },
   {
-    "id": "rtl7:1797813900000:1td3lbd",
+    "id": "rtl7:1797814080000:1td3lbd",
     "channel": "rtl7",
     "title": "Teleshop",
-    "start": 1797813900000,
+    "start": 1797814080000,
     "end": 1797815400000,
     "description": "Homeshopping.",
     "category": [],
@@ -89,7 +89,7 @@
     "end": 1797836400000,
     "description": "Radioprogramma met dj Mattie Valk.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v396/upload/g/carrousel/goeiemiddag-806335502.jpg",
+    "image": "https://tvgidsassets.nl/v396/upload/q/carrousel/qmusic-hey-mattie-813894342.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -111,7 +111,7 @@
     "end": 1797841800000,
     "description": "Dj's Mattie Valk, Marieke Elsinga, Domien Verschuuren en Bram Krikke zitten opgesloten en kunnen alleen vrijkomen als...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v396/upload/g/carrousel/goeiemiddag-806335502.jpg",
+    "image": "https://tvgidsassets.nl/v396/upload/q/carrousel/qmusic-q-escape-room-813666912.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -152,10 +152,32 @@
     "channel": "rtl7",
     "title": "Stop! Politie",
     "start": 1797843600000,
-    "end": 1797845400000,
+    "end": 1797844500000,
     "description": "De mannen en vrouwen van de verkeerspolitie zijn dagelijks onderweg om het verkeer veilig te houden.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/s/carrousel/stop-politie-802892142.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "rtl7:1797844500000:19upjr0",
+    "channel": "rtl7",
+    "title": "Idioten op de weg",
+    "start": 1797844500000,
+    "end": 1797845400000,
+    "description": "Realityserie over de meest bizarre en gevaarlijke situaties op de weg.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v396/upload/i/carrousel/idioten-op-de-weg-813932302.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -262,7 +284,7 @@
     "channel": "rtl7",
     "title": "Idioten op de weg",
     "start": 1797854400000,
-    "end": 1797856200000,
+    "end": 1797854700000,
     "description": "Realityserie over de meest bizarre en gevaarlijke situaties op de weg.",
     "category": [],
     "image": "https://tvgidsassets.nl/v396/upload/i/carrousel/idioten-op-de-weg-806445292.jpg",
@@ -280,10 +302,54 @@
     }
   },
   {
-    "id": "rtl7:1797856200000:vxurgx",
+    "id": "rtl7:1797854700000:19upjr0",
+    "channel": "rtl7",
+    "title": "Idioten op de weg",
+    "start": 1797854700000,
+    "end": 1797856200000,
+    "description": "Realityserie over de meest bizarre en gevaarlijke situaties op de weg.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v396/upload/i/carrousel/idioten-op-de-weg-813932302.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "rtl7:1797856200000:19upjr0",
+    "channel": "rtl7",
+    "title": "Idioten op de weg",
+    "start": 1797856200000,
+    "end": 1797856260000,
+    "description": "Realityserie over de meest bizarre en gevaarlijke situaties op de weg.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v396/upload/i/carrousel/idioten-op-de-weg-813932302.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "rtl7:1797856260000:vxurgx",
     "channel": "rtl7",
     "title": "De sterkste man van Nederland",
-    "start": 1797856200000,
+    "start": 1797856260000,
     "end": 1797859800000,
     "description": "Verslag van 'De sterkste man van Nederland 2014'.",
     "category": [

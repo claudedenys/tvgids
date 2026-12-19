@@ -1,10 +1,10 @@
 [
   {
-    "id": "play6:1797897300000:1i1iczj",
+    "id": "play6:1797897600000:1i1iczj",
     "channel": "play6",
     "title": "The Blacklist",
-    "start": 1797897300000,
-    "end": 1797900900000,
+    "start": 1797897600000,
+    "end": 1797901200000,
     "description": "In een poging om hun waarde te bewijzen tegenover congreslid Hudson, voorziet Red de taskforce van drie strafzaken die dieper gaan dan ze lijken. Ressler helpt een vriend om het goed te maken.",
     "category": [
       "Misdaaddrama",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play6:1797900900000:oujlb",
+    "id": "play6:1797901200000:oujlb",
     "channel": "play6",
     "title": "See No Evil",
-    "start": 1797900900000,
-    "end": 1797904800000,
+    "start": 1797901200000,
+    "end": 1797904200000,
     "description": "Miljoenen Amerikanen worden dagelijks gefilmd door bewakingscamera's. De meesten zijn gewone mensen die hun leven leiden. Maar sommigen worden vastgelegd terwijl ze zware misdaden plegen.",
     "category": [
       "Docu",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play6:1797904800000:o13nu0",
+    "id": "play6:1797904200000:o13nu0",
     "channel": "play6",
     "title": "Pawn Stars",
-    "start": 1797904800000,
-    "end": 1797908100000,
+    "start": 1797904200000,
+    "end": 1797906900000,
     "description": "Chum jaagt op een Fiat Microcar uit 1963. Een zeldzaam muziekinstrument komt de winkel binnen. Rick en Corey sluiten een vriendschappelijke weddenschap op een set biljartballen. Rick onderzoekt de heilige graal van munten.",
     "category": [
       "Reality",
@@ -87,6 +87,34 @@
       "productionDate": "2021",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F4d9205fc-9c81-49d2-a8f0-5c7b6b7e6a5e"
+    }
+  },
+  {
+    "id": "play6:1797906900000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797906900000,
+    "end": 1797908100000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Af1576d15d22c5ab623baa15d289a01663c64d1c7/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:f1576d15d22c5ab623baa15d289a01663c64d1c7",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

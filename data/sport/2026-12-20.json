@@ -230,14 +230,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1797730080000:xykime",
+    "id": "sport:playsports3:1797730500000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1797730080000,
+    "start": 1797730500000,
     "end": 1797745500000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -299,6 +299,29 @@
     ]
   },
   {
+    "id": "sport:playsports3:1797791400000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797791400000,
+    "end": 1797792900000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
     "id": "sport:playsports3:1797800100000:9elx6q",
     "externalId": null,
     "title": "Hoogtepunten",
@@ -307,7 +330,7 @@
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
     "start": 1797800100000,
-    "end": 1797801600000,
+    "end": 1797801480000,
     "status": "aankomend",
     "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
     "source": "epg",
@@ -368,14 +391,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797754500000:3y5tln",
+    "id": "sport:playsports4:1797754440000:3y5tln",
     "externalId": null,
     "title": "GP van Valencia: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1797754500000,
+    "start": 1797754440000,
     "end": 1797760740000,
     "status": "aankomend",
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
@@ -414,15 +437,38 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797793560000:ogmgyh",
+    "id": "sport:playsports4:1797775200000:i67pjl",
+    "externalId": null,
+    "title": "Play Sports Highlights",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1797775200000,
+    "end": 1797777000000,
+    "status": "aankomend",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 4"
+    ],
+    "channels": [
+      "Play Sports 4"
+    ],
+    "channelIds": [
+      "playsports4"
+    ]
+  },
+  {
+    "id": "sport:playsports4:1797793680000:ogmgyh",
     "externalId": null,
     "title": "Glasgow: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1797793560000,
-    "end": 1797798780000,
+    "start": 1797793680000,
+    "end": 1797798840000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -437,15 +483,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797798780000:ogmgyh",
+    "id": "sport:playsports4:1797798840000:ogmgyh",
     "externalId": null,
     "title": "Glasgow: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1797798780000,
-    "end": 1797804420000,
+    "start": 1797798840000,
+    "end": 1797804540000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -460,15 +506,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1797804420000:arbc9e",
+    "id": "sport:playsports4:1797804540000:arbc9e",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Motorsport",
-    "start": 1797804420000,
-    "end": 1797810360000,
+    "start": 1797804540000,
+    "end": 1797810540000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -905,7 +951,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797748200000,
-    "end": 1797754500000,
+    "end": 1797754560000,
     "status": "aankomend",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
@@ -920,14 +966,14 @@
     ]
   },
   {
-    "id": "sport:match:1797754500000:manchester city - chelsea",
+    "id": "sport:match:1797754560000:manchester city - chelsea",
     "externalId": null,
     "title": "Manchester City - Chelsea",
     "home": "Manchester City",
     "away": "Chelsea",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797754500000,
+    "start": 1797754560000,
     "end": 1797761340000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
@@ -951,7 +997,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797761340000,
-    "end": 1797767520000,
+    "end": 1797767580000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -966,15 +1012,15 @@
     ]
   },
   {
-    "id": "sport:match:1797767520000:hsv - fc schalke 04",
+    "id": "sport:match:1797767580000:hsv - fc schalke 04",
     "externalId": null,
     "title": "HSV - FC Schalke 04",
     "home": "HSV",
     "away": "FC Schalke 04",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1797767520000,
-    "end": 1797773940000,
+    "start": 1797767580000,
+    "end": 1797774000000,
     "status": "aankomend",
     "description": "Vanuit het Volksparkstadion in Hamburg, Duitsland",
     "source": "epg",
@@ -989,14 +1035,14 @@
     ]
   },
   {
-    "id": "sport:match:1797773940000:florian vermeersch, als geordie naar de tyne-wear derby",
+    "id": "sport:match:1797774000000:florian vermeersch, als geordie naar de tyne-wear derby",
     "externalId": null,
     "title": "Florian Vermeersch, als Geordie naar de Tyne-Wear Derby",
     "home": "Florian Vermeersch, als Geordie naar de Tyne",
     "away": "Wear Derby",
     "competition": "Wielrennen",
     "sport": "Voetbal",
-    "start": 1797773940000,
+    "start": 1797774000000,
     "end": 1797774900000,
     "status": "aankomend",
     "description": "Geert De Vlieger trekt met wielrenner en fervent Newcastle-fan Florian Vermeersch naar de Tyne-Wear Derby. Van een fietstocht en een Brown Ale in de pub tot de kolkende sfeer op St James' Park en de bittere ontgoocheling na de clash met Sunderland.",
@@ -1196,15 +1242,15 @@
     ]
   },
   {
-    "id": "sport:match:1797722820000:beerschot - krc genk",
+    "id": "sport:match:1797723240000:beerschot - krc genk",
     "externalId": null,
     "title": "Beerschot - KRC Genk",
     "home": "Beerschot",
     "away": "KRC Genk",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1797722820000,
-    "end": 1797730080000,
+    "start": 1797723240000,
+    "end": 1797730500000,
     "status": "aankomend",
     "description": "Vanuit het Olympisch Stadion in Kiel, Antwerpen, België.",
     "source": "epg",
@@ -1227,7 +1273,7 @@
     "competition": "Eredivisie",
     "sport": "Voetbal",
     "start": 1797745500000,
-    "end": 1797751620000,
+    "end": 1797751680000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - SC Cambuur uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1242,15 +1288,15 @@
     ]
   },
   {
-    "id": "sport:match:1797751620000:psv - telstar",
+    "id": "sport:match:1797751680000:psv - telstar",
     "externalId": null,
     "title": "PSV - Telstar",
     "home": "PSV",
     "away": "Telstar",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1797751620000,
-    "end": 1797757980000,
+    "start": 1797751680000,
+    "end": 1797757920000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - Telstar uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1265,14 +1311,14 @@
     ]
   },
   {
-    "id": "sport:match:1797757980000:gvvv - feyenoord",
+    "id": "sport:match:1797757920000:gvvv - feyenoord",
     "externalId": null,
     "title": "GVVV - Feyenoord",
     "home": "GVVV",
     "away": "Feyenoord",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1797757980000,
+    "start": 1797757920000,
     "end": 1797764100000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd GVVV - Feyenoord uit de 2e ronde van de Eurojackpot KNVB Beker.",
@@ -1380,52 +1426,6 @@
     ]
   },
   {
-    "id": "sport:match:1797791400000:liverpool - tottenham hotspur",
-    "externalId": null,
-    "title": "Liverpool - Tottenham Hotspur",
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797791400000,
-    "end": 1797792060000,
-    "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:match:1797792060000:brentford - newcastle united",
-    "externalId": null,
-    "title": "Brentford - Newcastle United",
-    "home": "Brentford",
-    "away": "Newcastle United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797792060000,
-    "end": 1797792900000,
-    "status": "aankomend",
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
     "id": "sport:match:1797792900000:psv - pec zwolle",
     "externalId": null,
     "title": "PSV - PEC Zwolle",
@@ -1449,15 +1449,15 @@
     ]
   },
   {
-    "id": "sport:match:1797801600000:brentford - newcastle united",
+    "id": "sport:match:1797801480000:brentford - newcastle united",
     "externalId": null,
     "title": "Brentford - Newcastle United",
     "home": "Brentford",
     "away": "Newcastle United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1797801600000,
-    "end": 1797802440000,
+    "start": 1797801480000,
+    "end": 1797802200000,
     "status": "aankomend",
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "source": "epg",
@@ -1472,15 +1472,15 @@
     ]
   },
   {
-    "id": "sport:match:1797802440000:napoli o19 - club brugge o19",
+    "id": "sport:match:1797802200000:napoli o19 - club brugge o19",
     "externalId": null,
     "title": "Napoli O19 - Club Brugge O19",
     "home": "Napoli O19",
     "away": "Club Brugge O19",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1797802440000,
-    "end": 1797808560000,
+    "start": 1797802200000,
+    "end": 1797808440000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de UEFA Youth League.",
     "source": "epg",
@@ -1503,7 +1503,7 @@
     "competition": null,
     "sport": "Basketbal",
     "start": 1797745800000,
-    "end": 1797754500000,
+    "end": 1797754440000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",
@@ -1529,75 +1529,6 @@
     "end": 1797775200000,
     "status": "aankomend",
     "description": null,
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797775200000:brentford - newcastle united",
-    "externalId": null,
-    "title": "Brentford - Newcastle United",
-    "home": "Brentford",
-    "away": "Newcastle United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797775200000,
-    "end": 1797775860000,
-    "status": "aankomend",
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797775860000:manchester city - hull city",
-    "externalId": null,
-    "title": "Manchester City - Hull City",
-    "home": "Manchester City",
-    "away": "Hull City",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797775860000,
-    "end": 1797776520000,
-    "status": "aankomend",
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 4"
-    ],
-    "channels": [
-      "Play Sports 4"
-    ],
-    "channelIds": [
-      "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1797776520000:liverpool - tottenham hotspur",
-    "externalId": null,
-    "title": "Liverpool - Tottenham Hotspur",
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1797776520000,
-    "end": 1797777000000,
-    "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 4"
@@ -1641,7 +1572,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1797784200000,
-    "end": 1797784980000,
+    "end": 1797784920000,
     "status": "aankomend",
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "source": "epg",
@@ -1656,15 +1587,15 @@
     ]
   },
   {
-    "id": "sport:match:1797784980000:limburg united - aalst",
+    "id": "sport:match:1797784920000:limburg united - aalst",
     "externalId": null,
     "title": "Limburg United - Aalst",
     "home": "Limburg United",
     "away": "Aalst",
     "competition": null,
     "sport": "Basketbal",
-    "start": 1797784980000,
-    "end": 1797793560000,
+    "start": 1797784920000,
+    "end": 1797793680000,
     "status": "aankomend",
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "source": "epg",

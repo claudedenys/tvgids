@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports3:1797895440000:29x1rm",
+    "id": "playsports3:1797895560000:29x1rm",
     "channel": "playsports3",
     "title": "UEFA Youth League",
-    "start": 1797895440000,
-    "end": 1797901620000,
+    "start": 1797895560000,
+    "end": 1797901740000,
     "description": "Verslag van de wedstrijden gespeeld in de UEFA Youth League.",
     "category": [
       "Sport",
@@ -30,34 +30,10 @@
     }
   },
   {
-    "id": "playsports3:1797901620000:48zb9",
-    "channel": "playsports3",
-    "title": "Geen uitzending",
-    "start": 1797901620000,
-    "end": 1797903060000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:ba4101c1da0ed3fb9eaa214c89fe9084385aedad",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports3:1797903060000:xykime",
+    "id": "playsports3:1797901740000:xykime",
     "channel": "playsports3",
     "title": "Play Sports",
-    "start": 1797903060000,
+    "start": 1797901740000,
     "end": 1797919200000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
@@ -86,7 +62,7 @@
     "channel": "playsports3",
     "title": "Eredivisie",
     "start": 1797919200000,
-    "end": 1797925440000,
+    "end": 1797925320000,
     "description": "Verslag van de wedstrijd Ajax - SC Cambuur uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -112,11 +88,11 @@
     }
   },
   {
-    "id": "playsports3:1797925440000:1va4v2m",
+    "id": "playsports3:1797925320000:1va4v2m",
     "channel": "playsports3",
     "title": "Eredivisie",
-    "start": 1797925440000,
-    "end": 1797931680000,
+    "start": 1797925320000,
+    "end": 1797931620000,
     "description": "Verslag van de wedstrijd PSV - Telstar uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -142,11 +118,11 @@
     }
   },
   {
-    "id": "playsports3:1797931680000:16v40h",
+    "id": "playsports3:1797931620000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1797931680000,
-    "end": 1797938100000,
+    "start": 1797931620000,
+    "end": 1797938160000,
     "description": "Verslag van de wedstrijd Ajax - Getafe CF, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
       "Sport",
@@ -172,10 +148,10 @@
     }
   },
   {
-    "id": "playsports3:1797938100000:16v40h",
+    "id": "playsports3:1797938160000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1797938100000,
+    "start": 1797938160000,
     "end": 1797944400000,
     "description": "Verslag van de wedstrijd FC Twente - Kairat Almaty, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
@@ -232,93 +208,33 @@
     }
   },
   {
-    "id": "playsports3:1797951600000:1prlzbg",
+    "id": "playsports3:1797951600000:i67pjl",
     "channel": "playsports3",
-    "title": "Premier League",
+    "title": "Play Sports Highlights",
     "start": 1797951600000,
-    "end": 1797952320000,
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585367~~2FEP033946612576%2Cimi%3A90606fe8de379eb4c875466a14bd9e9933aa1794/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121976,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585367~~2FEP033946612576,imi:90606fe8de379eb4c875466a14bd9e9933aa1794",
-      "episodeName": "Manchester City - Hull City",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports3:1797952320000:1prlzbg",
-    "channel": "playsports3",
-    "title": "Premier League",
-    "start": 1797952320000,
-    "end": 1797953040000,
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580%2Cimi%3A12b1edc5c05f47fcce33ef2860ddb2184b19c051/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121980,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580,imi:12b1edc5c05f47fcce33ef2860ddb2184b19c051",
-      "episodeName": "Liverpool - Tottenham Hotspur",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports3:1797953040000:11wg5yb",
-    "channel": "playsports3",
-    "title": "Bundesliga",
-    "start": 1797953040000,
     "end": 1797953400000,
-    "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947%2Cimi%3Aa965659171f203f0bc27daafd919b26d19e56245/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563460%2Cimi%3Ab2f3c8053636750c779799371c329b7fdb2b8a90/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026121947,
+    "season": 50390000,
+    "episode": 594563460,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947,imi:a965659171f203f0bc27daafd919b26d19e56245",
-      "episodeName": "RB Leipzig - Borussia Dortmund",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563460,imi:b2f3c8053636750c779799371c329b7fdb2b8a90",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
@@ -356,7 +272,7 @@
     "channel": "playsports3",
     "title": "MIDMID",
     "start": 1797960600000,
-    "end": 1797967500000,
+    "end": 1797966840000,
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "category": [
       "Voetbal",
@@ -382,11 +298,11 @@
     }
   },
   {
-    "id": "playsports3:1797967500000:1prlzbg",
+    "id": "playsports3:1797966840000:1prlzbg",
     "channel": "playsports3",
     "title": "Premier League",
-    "start": 1797967500000,
-    "end": 1797968100000,
+    "start": 1797966840000,
+    "end": 1797967560000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -412,11 +328,11 @@
     }
   },
   {
-    "id": "playsports3:1797968100000:16v40h",
+    "id": "playsports3:1797967560000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1797968100000,
-    "end": 1797974460000,
+    "start": 1797967560000,
+    "end": 1797974040000,
     "description": "Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
       "Sport",
@@ -442,11 +358,11 @@
     }
   },
   {
-    "id": "playsports3:1797974460000:16v40h",
+    "id": "playsports3:1797974040000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1797974460000,
-    "end": 1797980760000,
+    "start": 1797974040000,
+    "end": 1797980520000,
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
       "Sport",

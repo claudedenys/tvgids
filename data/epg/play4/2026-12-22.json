@@ -1,10 +1,10 @@
 [
   {
-    "id": "play4:1797893700000:1u9eker",
+    "id": "play4:1797894000000:1u9eker",
     "channel": "play4",
     "title": "Bake Off Vlaanderen",
-    "start": 1797893700000,
-    "end": 1797898200000,
+    "start": 1797894000000,
+    "end": 1797898500000,
     "description": "Bake Off kruipt in een winterjasje. Enkele BV's wagen zich zonder veel talent aan de bakstiel in een overheerlijke kerstspecial. Daarmee willen ze kijkers oproepen bloed te geven voor het Rode Kruis.",
     "category": [
       "Koken",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "play4:1797898200000:1rmhpib",
+    "id": "play4:1797898500000:1rmhpib",
     "channel": "play4",
     "title": "De Expeditie: Groenland",
-    "start": 1797898200000,
+    "start": 1797898500000,
     "end": 1797902100000,
     "description": "De expeditieleden ontmoeten elkaar voor het eerst en leren alle details over hun aanstaande tocht in Groenland. Ter voorbereiding op de expeditie trekt het team op een koude training naar Noorwegen.",
     "category": [
@@ -64,7 +64,7 @@
     "channel": "play4",
     "title": "Bockies Haardvuur",
     "start": 1797902100000,
-    "end": 1797911400000,
+    "end": 1797907800000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -78,6 +78,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:c4a99b052e0c1cd3c175c12317f886b7a675a961",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797907800000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797907800000,
+    "end": 1797911400000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Af511a8ab99337f34e4ac693fbcc8327d8b75caa6/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:f511a8ab99337f34e4ac693fbcc8327d8b75caa6",
       "episodeName": null,
       "genres": [
         "Entertainment"

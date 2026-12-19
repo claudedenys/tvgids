@@ -1,10 +1,10 @@
 [
   {
-    "id": "play5:1797895500000:4hua1r",
+    "id": "play5:1797895800000:4hua1r",
     "channel": "play5",
     "title": "NCIS: Hawaii",
-    "start": 1797895500000,
-    "end": 1797899100000,
+    "start": 1797895800000,
+    "end": 1797899400000,
     "description": "De ontdekking van een dode voormalige MI6-agent brengt geheimen uit Tennants verleden aan het licht. Ze wordt gedwongen om tot het uiterste te gaan om de verantwoordelijke op te sporen.",
     "category": [
       "Misdaaddrama",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play5:1797899100000:1puyj32",
+    "id": "play5:1797899400000:1puyj32",
     "channel": "play5",
     "title": "The Act",
-    "start": 1797899100000,
-    "end": 1797903000000,
+    "start": 1797899400000,
+    "end": 1797902700000,
     "description": "Toegewijde moeder Dee Dee Blanchard en haar lieve dochter Gypsy komen aan in een nieuwe stad, waar Gypsy zich eenzaam voelt vanwege een overvloed aan medische problemen en waar ze graag vrienden wil maken.",
     "category": [
       "Misdaaddrama"
@@ -58,16 +58,16 @@
     }
   },
   {
-    "id": "play5:1797903000000:h43suv",
+    "id": "play5:1797902700000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
-    "start": 1797903000000,
-    "end": 1797912000000,
+    "start": 1797902700000,
+    "end": 1797908400000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A7bfd7d31f747b54e77cbc0db49c175fe6b5800e1/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aa614d6ce2f83a0829a43a7b7a69dd1e787464f5f/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -75,7 +75,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:7bfd7d31f747b54e77cbc0db49c175fe6b5800e1",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:a614d6ce2f83a0829a43a7b7a69dd1e787464f5f",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1797908400000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1797908400000,
+    "end": 1797912000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aec2b5e3d15a8173ca2731ada812ecfc413b598cf/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:ec2b5e3d15a8173ca2731ada812ecfc413b598cf",
       "episodeName": null,
       "genres": [
         "Entertainment"

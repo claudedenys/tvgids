@@ -182,7 +182,7 @@
     "channel": "playsports4",
     "title": "Europa & Conference League",
     "start": 1797685200000,
-    "end": 1797687000000,
+    "end": 1797686640000,
     "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
     "category": [
       "Sport",
@@ -205,6 +205,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2Fb2a79889-7a59-40a2-a7cf-278ffca2d725"
+    }
+  },
+  {
+    "id": "playsports4:1797686640000:11wg5yb",
+    "channel": "playsports4",
+    "title": "Bundesliga",
+    "start": 1797686640000,
+    "end": 1797687000000,
+    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948%2Cimi%3A0398399246bac9c02ca1d864279c243761595eaa/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026121848,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948,imi:0398399246bac9c02ca1d864279c243761595eaa",
+      "episodeName": "Bayern Munich - Werder Bremen",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
     }
   },
   {

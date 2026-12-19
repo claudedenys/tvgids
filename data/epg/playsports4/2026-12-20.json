@@ -62,7 +62,7 @@
     "channel": "playsports4",
     "title": "BNXT League",
     "start": 1797745800000,
-    "end": 1797754500000,
+    "end": 1797754440000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",
@@ -88,10 +88,10 @@
     }
   },
   {
-    "id": "playsports4:1797754500000:3y5tln",
+    "id": "playsports4:1797754440000:3y5tln",
     "channel": "playsports4",
     "title": "MotoGP",
-    "start": 1797754500000,
+    "start": 1797754440000,
     "end": 1797760740000,
     "description": "Verslag van de race van de MotoGP van Valencia, gereden in Valencia, Spanje.",
     "category": [
@@ -178,93 +178,33 @@
     }
   },
   {
-    "id": "playsports4:1797775200000:1prlzbg",
+    "id": "playsports4:1797775200000:i67pjl",
     "channel": "playsports4",
-    "title": "Premier League",
+    "title": "Play Sports Highlights",
     "start": 1797775200000,
-    "end": 1797775860000,
-    "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585384~~2FEP033946612577%2Cimi%3A74122b0b78304cd958c4c7811f625e6dcd396097/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121977,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585384~~2FEP033946612577,imi:74122b0b78304cd958c4c7811f625e6dcd396097",
-      "episodeName": "Brentford - Newcastle United",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports4:1797775860000:1prlzbg",
-    "channel": "playsports4",
-    "title": "Premier League",
-    "start": 1797775860000,
-    "end": 1797776520000,
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585367~~2FEP033946612576%2Cimi%3Aef04830029c90f0dd43f601599d5d2d19eb22b44/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121976,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585367~~2FEP033946612576,imi:ef04830029c90f0dd43f601599d5d2d19eb22b44",
-      "episodeName": "Manchester City - Hull City",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports4:1797776520000:1prlzbg",
-    "channel": "playsports4",
-    "title": "Premier League",
-    "start": 1797776520000,
     "end": 1797777000000,
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Multisportevenement"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580%2Cimi%3A5850f4f15485d6e428335e1eb906276579f234d6/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563493%2Cimi%3A488f27295c42af71a4602698d14d0a124bc3e4e4/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 46610000,
-    "episode": 2026121980,
+    "season": 50390000,
+    "episode": 594563493,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580,imi:5850f4f15485d6e428335e1eb906276579f234d6",
-      "episodeName": "Liverpool - Tottenham Hotspur",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000~~2F594563493,imi:488f27295c42af71a4602698d14d0a124bc3e4e4",
+      "episodeName": null,
       "genres": [
         "Sport",
-        "Voetbal"
+        "Multisportevenement"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F24249953~~2FSH046750390000"
     }
   },
   {
@@ -302,7 +242,7 @@
     "channel": "playsports4",
     "title": "Premier League",
     "start": 1797784200000,
-    "end": 1797784980000,
+    "end": 1797784920000,
     "description": "Vanuit het Gtech Community Stadium in Brentford, Engeland.",
     "category": [
       "Sport",
@@ -328,11 +268,11 @@
     }
   },
   {
-    "id": "playsports4:1797784980000:1ng6s",
+    "id": "playsports4:1797784920000:1ng6s",
     "channel": "playsports4",
     "title": "BNXT League",
-    "start": 1797784980000,
-    "end": 1797793560000,
+    "start": 1797784920000,
+    "end": 1797793680000,
     "description": "Vanuit Sporthal Alverberg in Hasselt, Limburg, België.",
     "category": [
       "Sport",
@@ -358,11 +298,11 @@
     }
   },
   {
-    "id": "playsports4:1797793560000:ogmgyh",
+    "id": "playsports4:1797793680000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1797793560000,
-    "end": 1797798780000,
+    "start": 1797793680000,
+    "end": 1797798840000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -388,11 +328,11 @@
     }
   },
   {
-    "id": "playsports4:1797798780000:ogmgyh",
+    "id": "playsports4:1797798840000:ogmgyh",
     "channel": "playsports4",
     "title": "UCI Wereldbeker Veldrijden",
-    "start": 1797798780000,
-    "end": 1797804420000,
+    "start": 1797798840000,
+    "end": 1797804540000,
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "category": [
       "Sport",
@@ -418,11 +358,11 @@
     }
   },
   {
-    "id": "playsports4:1797804420000:arbc9e",
+    "id": "playsports4:1797804540000:arbc9e",
     "channel": "playsports4",
     "title": "The Paddock Live: Formule 2",
-    "start": 1797804420000,
-    "end": 1797810360000,
+    "start": 1797804540000,
+    "end": 1797810540000,
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "category": [
       "Sport",
