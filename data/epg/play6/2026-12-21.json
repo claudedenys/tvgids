@@ -4,7 +4,7 @@
     "channel": "play6",
     "title": "The Girl With the Dragon Tattoo",
     "start": 1797810900000,
-    "end": 1797820800000,
+    "end": 1797820200000,
     "description": "De steenrijke Henrik Vanger vraagt journalist Mikael Blomkvist om de verdwijning van zijn nichtje, veertig jaar geleden, te onderzoeken. Blomkvist werkt samen met de zonderlinge hacker Lisbeth Salander. Ze graven diep in het verleden van de Vanger-familie en komen de donkerste geheimen tegen.",
     "category": [
       "Film",
@@ -25,6 +25,34 @@
         "Thriller"
       ],
       "productionDate": "2011",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play6:1797820200000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1797820200000,
+    "end": 1797820800000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A308f2893e5741307dc34967c3c337d2f70645b36/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:308f2893e5741307dc34967c3c337d2f70645b36",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
     }

@@ -152,7 +152,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1798023600000,
-    "end": 1798030800000,
+    "end": 1798029840000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -178,11 +178,35 @@
     }
   },
   {
+    "id": "playsports1:1798029840000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1798029840000,
+    "end": 1798030800000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:305d3d39c633e4f5c42c86861bfd46119f3d3393",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
     "id": "playsports1:1798030800000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1798030800000,
-    "end": 1798038000000,
+    "end": 1798036740000,
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "category": [
       "Sport",
@@ -205,6 +229,30 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1798036740000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1798036740000,
+    "end": 1798038000000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:010ad02fa80279474cb1ebc96bb3b563d86746f6",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
