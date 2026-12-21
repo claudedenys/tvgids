@@ -62,7 +62,7 @@
     "channel": "vtm2",
     "title": "Geen uitzending",
     "start": 1797816000000,
-    "end": 1797849000000,
+    "end": 1797846600000,
     "description": null,
     "category": [],
     "image": null,
@@ -82,11 +82,41 @@
     }
   },
   {
-    "id": "vtm2:1797849000000:71qygw",
+    "id": "vtm2:1797846600000:ap7p9e",
+    "channel": "vtm2",
+    "title": "Project Runway",
+    "start": 1797846600000,
+    "end": 1797849900000,
+    "description": "De deelnemers moeten high-fashion couture maken, maar het gaat dit keer enkel om ondergoed. Ze krijgen hier maar één dag voor. Sergio Hudson en Paulina Porizkova zijn medejuryleden.",
+    "category": [
+      "Mode",
+      "Reality-competitie"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F25048400~~2FEP027617020312%2Cimi%3Ae3c1c8b4d77690dae5d1d8532c12e9943bd961bb/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 20,
+    "episode": 7,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F25048400~~2FEP027617020312,imi:e3c1c8b4d77690dae5d1d8532c12e9943bd961bb",
+      "episodeName": "Fashion, Inside Out",
+      "genres": [
+        "Mode",
+        "Reality-competitie"
+      ],
+      "productionDate": "2023",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F97e5949f-2057-4b5b-9e5f-cd0aaac9efcd"
+    }
+  },
+  {
+    "id": "vtm2:1797849900000:71qygw",
     "channel": "vtm2",
     "title": "Achter gesloten deuren",
-    "start": 1797849000000,
-    "end": 1797852300000,
+    "start": 1797849900000,
+    "end": 1797852900000,
     "description": "Myrthe is gelukkig met haar vriend Bas en denkt erover hem ten huwelijk te vragen. Maar er moet eerst een groot geheim uit de weg worden geruimd.",
     "category": [
       "Reality"
@@ -110,10 +140,10 @@
     }
   },
   {
-    "id": "vtm2:1797852300000:1f7l3c7",
+    "id": "vtm2:1797852900000:1f7l3c7",
     "channel": "vtm2",
     "title": "Een huis vol",
-    "start": 1797852300000,
+    "start": 1797852900000,
     "end": 1797856200000,
     "description": "De familie Cudogham gaat een weekje op vakantie naar de Hollandse kust. Met een door Iven vakkundig volgeladen huurbusje vertrekt de familie naar Schoorl. In Tollebeek is het de eerste schooldag van Janna Jelies. Een bijzonder moment voor moeder Janneke omdat ze dan, totdat de negende telg komt, nog maar één kleintje thuis heeft. Hoe zou de kleine Janna het op haar eerste schooldag hebben gehad? De familie Adema is druk met de voorbereiding van een heel speciaal bezoek.",
     "category": [
@@ -142,7 +172,7 @@
     "channel": "vtm2",
     "title": "WK Darts 2027",
     "start": 1797856200000,
-    "end": 1797870300000,
+    "end": 1797870000000,
     "description": "Deze namiddag staan er in Londen vier wedstrijden uit de tweede ronde (best of 5 sets) op het programma.",
     "category": [
       "Sport",
@@ -168,10 +198,10 @@
     }
   },
   {
-    "id": "vtm2:1797870300000:r9hfq",
+    "id": "vtm2:1797870000000:r9hfq",
     "channel": "vtm2",
     "title": "Border Security: Australia's Front Line",
-    "start": 1797870300000,
+    "start": 1797870000000,
     "end": 1797871800000,
     "description": "Een cricketspeler uit het Verenigd Koninkrijk houdt zich niet aan de regels en een man uit Ierland heeft een beetje te veel plezier gehad op de bruiloft van zijn broer.",
     "category": [
@@ -203,20 +233,20 @@
     "title": "De Familie Backeljau",
     "start": 1797871800000,
     "end": 1797874200000,
-    "description": "Franky's eerste single flopt. De heren zijn depressief, maar Maria wil haar weekend met Cois en Lionel in een subtropisch zwemparadijs niet laten verpesten. Janineke krijgt ruzie met haar pa omdat hij zich als sponsor terugtrekt.",
+    "description": "Eddy van café De Vuile Hoek doet het goed als zanger. En wat een cafézoon kan, kan Franky Backeljau ongetwijfeld beter, zeker met Cois als manager en Frituur Het Half Kieken als sponsor. De bomma levert muziek aan en Lionel schrijft Franky's teksten.",
     "category": [
       "Comedy"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F20558447~~2FEP034975450017%2Cimi%3A1ce6a06aac0a5bb59dfb4d3e2f641aaeab491b75/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F20521991~~2FEP034975450014%2Cimi%3A349432ae63593f6f1a129e6fce9d4713074790f8/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 2,
-    "episode": 1,
+    "season": 1,
+    "episode": 16,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F20558447~~2FEP034975450017,imi:1ce6a06aac0a5bb59dfb4d3e2f641aaeab491b75",
-      "episodeName": "Janine Forever",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F20521991~~2FEP034975450014,imi:349432ae63593f6f1a129e6fce9d4713074790f8",
+      "episodeName": "Frank Backy",
       "genres": [
         "Comedy"
       ],
@@ -320,7 +350,7 @@
     "channel": "vtm2",
     "title": "Motorway Cops USA",
     "start": 1797893400000,
-    "end": 1797897000000,
+    "end": 1797896700000,
     "description": "Een melding over gestolen benzine leidt luitenant Frank Stacey naar de lokale school. Patrouilleagent Bill Gibson wordt opgeroepen voor een vermoedelijke autodiefstal.",
     "category": [
       "Misdaad"
