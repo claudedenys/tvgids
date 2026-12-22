@@ -1,5 +1,28 @@
 [
   {
+    "id": "sport:playsports1:1798071000000:xykime",
+    "externalId": null,
+    "title": "Play Sports",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1798071000000,
+    "end": 1798071900000,
+    "status": "aankomend",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
     "id": "sport:playsports1:1798071900000:xykime",
     "externalId": null,
     "title": "Play Sports",
@@ -184,6 +207,29 @@
     ]
   },
   {
+    "id": "sport:playsports3:1798137240000:9elx6q",
+    "externalId": null,
+    "title": "Hoogtepunten",
+    "home": null,
+    "away": null,
+    "competition": "UEFA Conference League",
+    "sport": "Voetbal",
+    "start": 1798137240000,
+    "end": 1798138800000,
+    "status": "aankomend",
+    "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
     "id": "sport:playsports4:1798078920000:xykime",
     "externalId": null,
     "title": "Play Sports",
@@ -230,15 +276,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798132500000:ogmgyh",
+    "id": "sport:playsports4:1798132440000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798132500000,
-    "end": 1798137600000,
+    "start": 1798132440000,
+    "end": 1798137900000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -253,14 +299,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798137600000:ogmgyh",
+    "id": "sport:playsports4:1798137900000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798137600000,
+    "start": 1798137900000,
     "end": 1798144200000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
@@ -368,52 +414,6 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1798070400000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 2",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798070400000,
-    "end": 1798077600000,
-    "status": "aankomend",
-    "description": "Verslag van de tweede wedstrijd in de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1798077600000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 3",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798077600000,
-    "end": 1798084800000,
-    "status": "aankomend",
-    "description": "Verslag van de derde wedstrijd in de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
     "id": "sport:playsports-golf:1798084800000:rnzpmx",
     "externalId": null,
     "title": "Club Car Championship",
@@ -494,52 +494,6 @@
     "end": 1798113600000,
     "status": "aankomend",
     "description": "Verslag van de vierde en laatste dag van de Cadillac Championship, gespeeld in Miami, Florida.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1798113600000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 2",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798113600000,
-    "end": 1798120800000,
-    "status": "aankomend",
-    "description": "Verslag van de tweede wedstrijd in de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1798120800000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 3",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798120800000,
-    "end": 1798128000000,
-    "status": "aankomend",
-    "description": "Verslag van de derde wedstrijd in de finale van de WTGL Golf League.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -721,7 +675,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798064700000,
-    "end": 1798070880000,
+    "end": 1798071000000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -744,6 +698,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798091100000,
+    "end": 1798094100000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798094100000:fc schalke 04 - borussia monchengladbach",
+    "externalId": null,
+    "title": "FC Schalke 04 - Borussia Mönchengladbach",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798094100000,
     "end": 1798097400000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
@@ -767,6 +744,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798097400000,
+    "end": 1798100400000,
+    "status": "aankomend",
+    "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798100400000:rb leipzig - borussia dortmund",
+    "externalId": null,
+    "title": "RB Leipzig - Borussia Dortmund",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798100400000,
     "end": 1798103700000,
     "status": "aankomend",
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
@@ -790,6 +790,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798103700000,
+    "end": 1798106700000,
+    "status": "aankomend",
+    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798106700000:bayern munich - werder bremen",
+    "externalId": null,
+    "title": "Bayern Munich - Werder Bremen",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798106700000,
     "end": 1798110000000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
@@ -813,7 +836,30 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798110000000,
-    "end": 1798116240000,
+    "end": 1798113000000,
+    "status": "aankomend",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798113000000:manchester city - hull city",
+    "externalId": null,
+    "title": "Manchester City - Hull City",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798113000000,
+    "end": 1798117200000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
@@ -836,7 +882,30 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798117200000,
-    "end": 1798123140000,
+    "end": 1798119300000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798119300000:liverpool - tottenham hotspur",
+    "externalId": null,
+    "title": "Liverpool - Tottenham Hotspur",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798119300000,
+    "end": 1798124400000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
@@ -859,7 +928,30 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798124400000,
-    "end": 1798130640000,
+    "end": 1798125300000,
+    "status": "aankomend",
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798125300000:arsenal - manchester united",
+    "externalId": null,
+    "title": "Arsenal - Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798125300000,
+    "end": 1798131600000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -928,7 +1020,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798151100000,
-    "end": 1798157280000,
+    "end": 1798157400000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -943,14 +1035,14 @@
     ]
   },
   {
-    "id": "sport:match:1798069200000:napoli o19 - club brugge o19",
+    "id": "sport:match:1798069500000:napoli o19 - club brugge o19",
     "externalId": null,
     "title": "Napoli O19 - Club Brugge O19",
     "home": "Napoli O19",
     "away": "Club Brugge O19",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1798069200000,
+    "start": 1798069500000,
     "end": 1798075860000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de UEFA Youth League.",
@@ -966,15 +1058,15 @@
     ]
   },
   {
-    "id": "sport:match:1798094100000:feyenoord - fc twente",
+    "id": "sport:match:1798092000000:feyenoord - fc twente",
     "externalId": null,
     "title": "Feyenoord - FC Twente",
     "home": "Feyenoord",
     "away": "FC Twente",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798094100000,
-    "end": 1798100520000,
+    "start": 1798092000000,
+    "end": 1798098420000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Feyenoord - FC Twente uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -989,15 +1081,15 @@
     ]
   },
   {
-    "id": "sport:match:1798100520000:go ahead eagles - ajax",
+    "id": "sport:match:1798098420000:go ahead eagles - ajax",
     "externalId": null,
     "title": "Go Ahead Eagles - Ajax",
     "home": "Go Ahead Eagles",
     "away": "Ajax",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798100520000,
-    "end": 1798106940000,
+    "start": 1798098420000,
+    "end": 1798104840000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1012,15 +1104,15 @@
     ]
   },
   {
-    "id": "sport:match:1798106940000:psv - pec zwolle",
+    "id": "sport:match:1798104840000:psv - pec zwolle",
     "externalId": null,
     "title": "PSV - PEC Zwolle",
     "home": "PSV",
     "away": "PEC Zwolle",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798106940000,
-    "end": 1798113180000,
+    "start": 1798104840000,
+    "end": 1798111080000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1035,15 +1127,15 @@
     ]
   },
   {
-    "id": "sport:match:1798113180000:ajax - getafe cf",
+    "id": "sport:match:1798111080000:ajax - getafe cf",
     "externalId": null,
     "title": "Ajax - Getafe CF",
     "home": "Ajax",
     "away": "Getafe CF",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798113180000,
-    "end": 1798119720000,
+    "start": 1798111080000,
+    "end": 1798117620000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - Getafe CF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1058,15 +1150,15 @@
     ]
   },
   {
-    "id": "sport:match:1798119720000:fc twente - kairat almaty",
+    "id": "sport:match:1798117620000:fc twente - kairat almaty",
     "externalId": null,
     "title": "FC Twente - Kairat Almaty",
     "home": "FC Twente",
     "away": "Kairat Almaty",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798119720000,
-    "end": 1798125960000,
+    "start": 1798117620000,
+    "end": 1798123860000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd FC Twente - Kairat Almaty, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1081,15 +1173,15 @@
     ]
   },
   {
-    "id": "sport:match:1798125960000:feyenoord - fc twente",
+    "id": "sport:match:1798123860000:feyenoord - fc twente",
     "externalId": null,
     "title": "Feyenoord - FC Twente",
     "home": "Feyenoord",
     "away": "FC Twente",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798125960000,
-    "end": 1798132380000,
+    "start": 1798123860000,
+    "end": 1798130280000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Feyenoord - FC Twente uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1104,17 +1196,40 @@
     ]
   },
   {
-    "id": "sport:match:1798132380000:go ahead eagles - ajax",
+    "id": "sport:match:1798130280000:go ahead eagles - ajax",
     "externalId": null,
     "title": "Go Ahead Eagles - Ajax",
     "home": "Go Ahead Eagles",
     "away": "Ajax",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798132380000,
-    "end": 1798138800000,
+    "start": 1798130280000,
+    "end": 1798136700000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:match:1798136700000:psv - pec zwolle",
+    "externalId": null,
+    "title": "PSV - PEC Zwolle",
+    "home": "PSV",
+    "away": "PEC Zwolle",
+    "competition": "Eredivisie",
+    "sport": "Voetbal",
+    "start": 1798136700000,
+    "end": 1798137240000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1158,7 +1273,7 @@
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
     "start": 1798145100000,
-    "end": 1798152000000,
+    "end": 1798151700000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1173,15 +1288,15 @@
     ]
   },
   {
-    "id": "sport:match:1798152000000:panathinaikos - brighton & hove albion",
+    "id": "sport:match:1798151700000:panathinaikos - brighton & hove albion",
     "externalId": null,
     "title": "Panathinaikos - Brighton & Hove Albion",
     "home": "Panathinaikos",
     "away": "Brighton & Hove Albion",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798152000000,
-    "end": 1798158360000,
+    "start": 1798151700000,
+    "end": 1798158060000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1319,7 +1434,7 @@
     "competition": "Tennis",
     "sport": "Tennis",
     "start": 1798122660000,
-    "end": 1798132500000,
+    "end": 1798132440000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
@@ -1377,6 +1492,98 @@
     ],
     "channelIds": [
       "playsports4"
+    ]
+  },
+  {
+    "id": "sport:match:1798070400000:finale, game 2: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 2: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 2: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798070400000,
+    "end": 1798077600000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 2 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1798077600000:finale, game 3: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 3: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798077600000,
+    "end": 1798084800000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1798113600000:finale, game 2: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 2: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 2: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798113600000,
+    "end": 1798120800000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 2 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1798120800000:finale, game 3: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 3: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798120800000,
+    "end": 1798128000000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
     ]
   }
 ]

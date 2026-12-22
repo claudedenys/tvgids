@@ -1,10 +1,10 @@
 [
   {
-    "id": "play7:1797981300000:rakobd",
+    "id": "play7:1797981600000:rakobd",
     "channel": "play7",
     "title": "Christmas at the Amish Bakery",
-    "start": 1797981300000,
-    "end": 1797988200000,
+    "start": 1797981600000,
+    "end": 1797987600000,
     "description": "Nadat ze in haar jeugd haar Amish-gemeenschap heeft verlaten, heeft boekenredacteur Sarah dringend een nieuw kookboek nodig om haar baan te behouden. Ze keert terug naar de boerderij van haar familie om de band met haar wortels te herstellen en werkt samen met een buitenstaander om de familiebakkerij te redden.",
     "category": [
       "Film",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "play7:1797988200000:h43suv",
+    "id": "play7:1797987600000:h43suv",
     "channel": "play7",
     "title": "Bockies Haardvuur",
-    "start": 1797988200000,
-    "end": 1797998400000,
+    "start": 1797987600000,
+    "end": 1797993300000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A032f566ad7a46a7890a2cea146f33f0fef121ce7/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Abc31f07772b37f738b5293c564814cd9ac702a36/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:032f566ad7a46a7890a2cea146f33f0fef121ce7",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:bc31f07772b37f738b5293c564814cd9ac702a36",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1797993300000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1797993300000,
+    "end": 1797998400000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A11b913113aa049e47658528fe8e8fa2a4f902818/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:11b913113aa049e47658528fe8e8fa2a4f902818",
       "episodeName": null,
       "genres": [
         "Entertainment"

@@ -1,5 +1,28 @@
 [
   {
+    "id": "sport:playsports1:1798157400000:xykime",
+    "externalId": null,
+    "title": "Play Sports",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1798157400000,
+    "end": 1798158300000,
+    "status": "aankomend",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
     "id": "sport:playsports1:1798158300000:xykime",
     "externalId": null,
     "title": "Play Sports",
@@ -8,7 +31,7 @@
     "competition": null,
     "sport": null,
     "start": 1798158300000,
-    "end": 1798178100000,
+    "end": 1798178400000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -184,14 +207,14 @@
     ]
   },
   {
-    "id": "sport:playsports3:1798164900000:xykime",
+    "id": "sport:playsports3:1798164600000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798164900000,
+    "start": 1798164600000,
     "end": 1798178700000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -299,15 +322,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798218900000:ogmgyh",
+    "id": "sport:playsports4:1798218840000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798218900000,
-    "end": 1798224000000,
+    "start": 1798218840000,
+    "end": 1798224300000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -322,14 +345,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798224000000:ogmgyh",
+    "id": "sport:playsports4:1798224300000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798224000000,
+    "start": 1798224300000,
     "end": 1798230600000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
@@ -437,52 +460,6 @@
     ]
   },
   {
-    "id": "sport:playsports-golf:1798153200000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 2",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798153200000,
-    "end": 1798160400000,
-    "status": "aankomend",
-    "description": "Verslag van de tweede wedstrijd in de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1798160400000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 3",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798160400000,
-    "end": 1798167600000,
-    "status": "aankomend",
-    "description": "Verslag van de derde wedstrijd in de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
     "id": "sport:playsports-golf:1798167600000:yw0r97",
     "externalId": null,
     "title": "LINK Hong Kong Open",
@@ -586,29 +563,6 @@
     "end": 1798200000000,
     "status": "aankomend",
     "description": "Verslag van de vierde en laatste dag van de FedEx St. Jude Championship, gespeeld in Memphis, Tennessee.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:playsports-golf:1798200000000:brfzum",
-    "externalId": null,
-    "title": "Finale, Game 3",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798200000000,
-    "end": 1798207200000,
-    "status": "aankomend",
-    "description": "Verslag van de derde wedstrijd in de finale van de WTGL Golf League.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -813,7 +767,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798151100000,
-    "end": 1798157280000,
+    "end": 1798157400000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -828,15 +782,15 @@
     ]
   },
   {
-    "id": "sport:match:1798178100000:manchester city - hull city",
+    "id": "sport:match:1798180500000:manchester city - hull city",
     "externalId": null,
     "title": "Manchester City - Hull City",
     "home": "Manchester City",
     "away": "Hull City",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798178100000,
-    "end": 1798184340000,
+    "start": 1798180500000,
+    "end": 1798187100000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
@@ -851,15 +805,15 @@
     ]
   },
   {
-    "id": "sport:match:1798185300000:liverpool - tottenham hotspur",
+    "id": "sport:match:1798187100000:liverpool - tottenham hotspur",
     "externalId": null,
     "title": "Liverpool - Tottenham Hotspur",
     "home": "Liverpool",
     "away": "Tottenham Hotspur",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798185300000,
-    "end": 1798191240000,
+    "start": 1798187100000,
+    "end": 1798193400000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
@@ -874,15 +828,15 @@
     ]
   },
   {
-    "id": "sport:match:1798192500000:arsenal - manchester united",
+    "id": "sport:match:1798193400000:arsenal - manchester united",
     "externalId": null,
     "title": "Arsenal - Manchester United",
     "home": "Arsenal",
     "away": "Manchester United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798192500000,
-    "end": 1798198740000,
+    "start": 1798193400000,
+    "end": 1798199700000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -974,7 +928,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798226700000,
-    "end": 1798232940000,
+    "end": 1798233000000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
@@ -989,15 +943,15 @@
     ]
   },
   {
-    "id": "sport:match:1798233900000:liverpool - tottenham hotspur",
+    "id": "sport:match:1798233000000:liverpool - tottenham hotspur",
     "externalId": null,
     "title": "Liverpool - Tottenham Hotspur",
     "home": "Liverpool",
     "away": "Tottenham Hotspur",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798233900000,
-    "end": 1798239840000,
+    "start": 1798233000000,
+    "end": 1798239000000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
@@ -1012,15 +966,38 @@
     ]
   },
   {
-    "id": "sport:match:1798152000000:panathinaikos - brighton & hove albion",
+    "id": "sport:match:1798239000000:arsenal - manchester united",
+    "externalId": null,
+    "title": "Arsenal - Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798239000000,
+    "end": 1798245300000,
+    "status": "aankomend",
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798151700000:panathinaikos - brighton & hove albion",
     "externalId": null,
     "title": "Panathinaikos - Brighton & Hove Albion",
     "home": "Panathinaikos",
     "away": "Brighton & Hove Albion",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798152000000,
-    "end": 1798158360000,
+    "start": 1798151700000,
+    "end": 1798158060000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1035,15 +1012,15 @@
     ]
   },
   {
-    "id": "sport:match:1798158360000:fc groningen - feyenoord",
+    "id": "sport:match:1798158060000:fc groningen - feyenoord",
     "externalId": null,
     "title": "FC Groningen - Feyenoord",
     "home": "FC Groningen",
     "away": "Feyenoord",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798158360000,
-    "end": 1798164900000,
+    "start": 1798158060000,
+    "end": 1798164600000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd FC Groningen - Feyenoord uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1388,7 +1365,7 @@
     "competition": "Tennis",
     "sport": "Tennis",
     "start": 1798209060000,
-    "end": 1798218900000,
+    "end": 1798218840000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
@@ -1446,6 +1423,75 @@
     ],
     "channelIds": [
       "playsports4"
+    ]
+  },
+  {
+    "id": "sport:match:1798153200000:finale, game 2: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 2: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 2: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798153200000,
+    "end": 1798160400000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 2 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1798160400000:finale, game 3: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 3: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798160400000,
+    "end": 1798167600000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:match:1798200000000:finale, game 3: new york golf club - motor city golf club",
+    "externalId": null,
+    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
+    "home": "Finale, Game 3: New York Golf Club",
+    "away": "Motor City Golf Club",
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798200000000,
+    "end": 1798207200000,
+    "status": "aankomend",
+    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
     ]
   }
 ]

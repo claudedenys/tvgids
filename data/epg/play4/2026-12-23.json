@@ -1,9 +1,9 @@
 [
   {
-    "id": "play4:1797980100000:1u9eker",
+    "id": "play4:1797980400000:1u9eker",
     "channel": "play4",
     "title": "Bake Off Vlaanderen",
-    "start": 1797980100000,
+    "start": 1797980400000,
     "end": 1797984600000,
     "description": "In de kerstspecial strijden vier bekende Vlamingen om de titel van Beste Kerstbakker van 2023.",
     "category": [
@@ -34,7 +34,7 @@
     "channel": "play4",
     "title": "De Expeditie: Groenland",
     "start": 1797984600000,
-    "end": 1797988500000,
+    "end": 1797988200000,
     "description": "Na de eerste realitycheck tijdens de koude stage in Noorwegen, bereidt het expeditieteam zich voor op het echte werk. Hun avontuur in Groenland begint succesvol, maar al na enkele uren stuiten de expeditieleden op een ijzige en genadeloze wind.",
     "category": [
       "Docu",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play4:1797988500000:h43suv",
+    "id": "play4:1797988200000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1797988500000,
-    "end": 1797997800000,
+    "start": 1797988200000,
+    "end": 1797993900000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -78,6 +78,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:c999de3b1809121cf23de2f9755e7d67c2e68906",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1797993900000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1797993900000,
+    "end": 1797997800000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A7cdffdd1c65cc7d1689d81621c2d0d37fffb4acc/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:7cdffdd1c65cc7d1689d81621c2d0d37fffb4acc",
       "episodeName": null,
       "genres": [
         "Entertainment"

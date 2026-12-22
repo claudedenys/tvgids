@@ -4,7 +4,7 @@
     "channel": "playsports1",
     "title": "Bundesliga",
     "start": 1798151100000,
-    "end": 1798157280000,
+    "end": 1798157400000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
@@ -30,14 +30,16 @@
     }
   },
   {
-    "id": "playsports1:1798157280000:48zb9",
+    "id": "playsports1:1798157400000:xykime",
     "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798157280000,
+    "title": "Play Sports",
+    "start": 1798157400000,
     "end": 1798158300000,
-    "description": null,
-    "category": [],
-    "image": null,
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A17db45a2f3627ab98b31cbe27f8e6ed2030e5cea/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -45,9 +47,11 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:ecdde86eb5d6695f8ffc059d054a24f296e8ffbe",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:17db45a2f3627ab98b31cbe27f8e6ed2030e5cea",
       "episodeName": null,
-      "genres": [],
+      "genres": [
+        "Sport"
+      ],
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
@@ -58,7 +62,7 @@
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1798158300000,
-    "end": 1798178100000,
+    "end": 1798178400000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -82,11 +86,35 @@
     }
   },
   {
-    "id": "playsports1:1798178100000:1prlzbg",
+    "id": "playsports1:1798178400000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1798178400000,
+    "end": 1798180500000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:350900578f0f80338590446ec9575902c8946af7",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1798180500000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798178100000,
-    "end": 1798184340000,
+    "start": 1798180500000,
+    "end": 1798187100000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -112,35 +140,11 @@
     }
   },
   {
-    "id": "playsports1:1798184340000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798184340000,
-    "end": 1798185300000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:350900578f0f80338590446ec9575902c8946af7",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1798185300000:1prlzbg",
+    "id": "playsports1:1798187100000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798185300000,
-    "end": 1798191240000,
+    "start": 1798187100000,
+    "end": 1798193400000,
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "category": [
       "Sport",
@@ -166,35 +170,11 @@
     }
   },
   {
-    "id": "playsports1:1798191240000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798191240000,
-    "end": 1798192500000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:80830935bd9d9838ca9cb711205d9241e0a56629",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1798192500000:1prlzbg",
+    "id": "playsports1:1798193400000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798192500000,
-    "end": 1798198740000,
+    "start": 1798193400000,
+    "end": 1798199700000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -217,30 +197,6 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
-    }
-  },
-  {
-    "id": "playsports1:1798198740000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798198740000,
-    "end": 1798199700000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:29cddd3da8f09464a5efeacca6969ab3f9d2931d",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
     }
   },
   {
@@ -428,7 +384,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1798226700000,
-    "end": 1798232940000,
+    "end": 1798233000000,
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -454,35 +410,11 @@
     }
   },
   {
-    "id": "playsports1:1798232940000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798232940000,
-    "end": 1798233900000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:f110b6b1d055b258dca9d58093d220165add27c8",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1798233900000:1prlzbg",
+    "id": "playsports1:1798233000000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798233900000,
-    "end": 1798239840000,
+    "start": 1798233000000,
+    "end": 1798239000000,
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "category": [
       "Sport",
@@ -498,6 +430,36 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33585409~~2FEP033946612580,imi:1c49b210d1ffff014ae649510f5913565fc64458",
       "episodeName": "Liverpool - Tottenham Hotspur",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1798239000000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1798239000000,
+    "end": 1798245300000,
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585%2Cimi%3A8bbde7ea9be6d9f97500cb01ead9bb8a59f6a6f6/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026122085,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585,imi:8bbde7ea9be6d9f97500cb01ead9bb8a59f6a6f6",
+      "episodeName": "Arsenal - Manchester United",
       "genres": [
         "Sport",
         "Voetbal"
