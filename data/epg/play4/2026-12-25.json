@@ -1,10 +1,10 @@
 [
   {
-    "id": "play4:1798153800000:1rmhpib",
+    "id": "play4:1798154400000:1rmhpib",
     "channel": "play4",
     "title": "De Expeditie: Groenland",
-    "start": 1798153800000,
-    "end": 1798158000000,
+    "start": 1798154400000,
+    "end": 1798158900000,
     "description": "Een van de expeditieleden neemt een ingrijpende beslissing, waarna de groep samen probeert te ontdekken hoe ze de lange expeditie op een positieve manier kunnen voortzetten. Average Rob viert zijn verjaardag op een unieke manier.",
     "category": [
       "Docu",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play4:1798158000000:h43suv",
+    "id": "play4:1798158900000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1798158000000,
-    "end": 1798170600000,
+    "start": 1798158900000,
+    "end": 1798164600000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -48,6 +48,62 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:bdf70930fbef618ba609291c0b9b158c90aaab06",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1798164600000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1798164600000,
+    "end": 1798170300000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Aeaa579984423fc32cc3dff70dbb8626be3b1d579/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:eaa579984423fc32cc3dff70dbb8626be3b1d579",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1798170300000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1798170300000,
+    "end": 1798170600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Adafe78bbf24adfc713b180f7db764736fde03459/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:dafe78bbf24adfc713b180f7db764736fde03459",
       "episodeName": null,
       "genres": [
         "Entertainment"

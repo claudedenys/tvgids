@@ -1,16 +1,16 @@
 [
   {
-    "id": "playsports1:1798239000000:1prlzbg",
+    "id": "playsports1:1798239120000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798239000000,
+    "start": 1798239120000,
     "end": 1798245300000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585%2Cimi%3A8bbde7ea9be6d9f97500cb01ead9bb8a59f6a6f6/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585%2Cimi%3A5570b9c389737dd6b7646cdd89e2b257d06b5caf/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -18,7 +18,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585,imi:8bbde7ea9be6d9f97500cb01ead9bb8a59f6a6f6",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585431~~2FEP033946612585,imi:5570b9c389737dd6b7646cdd89e2b257d06b5caf",
       "episodeName": "Arsenal - Manchester United",
       "genres": [
         "Sport",
@@ -34,7 +34,7 @@
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1798245300000,
-    "end": 1798265700000,
+    "end": 1798245420000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -58,33 +58,31 @@
     }
   },
   {
-    "id": "playsports1:1798265700000:11wg5yb",
+    "id": "playsports1:1798245420000:xykime",
     "channel": "playsports1",
-    "title": "Bundesliga",
-    "start": 1798265700000,
+    "title": "Play Sports",
+    "start": 1798245420000,
     "end": 1798272000000,
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
-      "Sport",
-      "Voetbal"
+      "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618606~~2FEP033948601941%2Cimi%3A2ad4b8189112ccddf01b9e33eb2b9619a854eff8/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3Ad1daa65aa8cf35c8346908541140996563fde0a3/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 48600000,
-    "episode": 2026122041,
+    "season": null,
+    "episode": null,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618606~~2FEP033948601941,imi:2ad4b8189112ccddf01b9e33eb2b9619a854eff8",
-      "episodeName": "FC Schalke 04 - Borussia Mönchengladbach",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:d1daa65aa8cf35c8346908541140996563fde0a3",
+      "episodeName": null,
       "genres": [
-        "Sport",
-        "Voetbal"
+        "Sport"
       ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

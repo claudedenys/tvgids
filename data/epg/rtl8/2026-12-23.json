@@ -64,7 +64,7 @@
     "channel": "rtl8",
     "title": "Teleshop 8: Telvero",
     "start": 1798003800000,
-    "end": 1798009200000,
+    "end": 1798021800000,
     "description": "Homeshoppingprogramma.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/t/carrousel/teleshop-8-telvero-802893052.jpg",
@@ -82,14 +82,14 @@
     }
   },
   {
-    "id": "rtl8:1798009200000:w1o0ot",
+    "id": "rtl8:1798021800000:16iekd8",
     "channel": "rtl8",
-    "title": "Qmusic: Q-escape room",
-    "start": 1798009200000,
-    "end": 1798045380000,
-    "description": "Dj's Mattie Valk, Marieke Elsinga, Domien Verschuuren en Bram Krikke zitten opgesloten en kunnen alleen vrijkomen als...",
+    "title": "Teleshop 8: Telvero",
+    "start": 1798021800000,
+    "end": 1798042560000,
+    "description": "Homeshoppingprogramma.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/q/carrousel/qmusic-q-escape-room-813666912.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -97,7 +97,32 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "rtl8:1798042560000:1y76a8y",
+    "channel": "rtl8",
+    "title": "Undercover boss USA",
+    "start": 1798042560000,
+    "end": 1798045380000,
+    "description": "Colie Edison van Bowlero gaat undercover in haar eigen bedrijf.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v397/upload/u/carrousel/undercover-boss-usa-815333402.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
+      ]
     }
   },
   {

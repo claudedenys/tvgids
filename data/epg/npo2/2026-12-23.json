@@ -5,7 +5,7 @@
     "title": "Nieuwsuur",
     "start": 1797980100000,
     "end": 1797982500000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Na waarschuwing AIVD geen livestreams meer van snelwegen.",
     "category": [
       "Actueel"
     ],
@@ -30,7 +30,7 @@
     "title": "Nieuwsuur",
     "start": 1797982500000,
     "end": 1798002000000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Na waarschuwing AIVD geen livestreams meer van snelwegen.",
     "category": [
       "Actueel"
     ],
@@ -1005,7 +1005,7 @@
     "end": 1798025700000,
     "description": "Animatieserie over een jonge draak.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/d/carrousel/draak-dries-812576952.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1643,9 +1643,9 @@
     "title": "Joris' kerstboom",
     "start": 1798052100000,
     "end": 1798053900000,
-    "description": "Joris Linssen rijdt met zijn kerstboom door het land op zoek naar ontroerende verhalen.",
+    "description": "Afgelopen maart kwam Tessa (50) om bij een verkeersongeluk.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/j/carrousel/joris-kerstboom-807140652.jpg",
+    "image": "https://tvgidsassets.nl/v397/upload/j/carrousel/joris-kerstboom-joris-linssen.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1653,7 +1653,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {

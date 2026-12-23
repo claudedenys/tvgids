@@ -1,14 +1,14 @@
 [
   {
-    "id": "sport:playsports1:1798157400000:xykime",
+    "id": "sport:playsports1:1798157160000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798157400000,
-    "end": 1798158300000,
+    "start": 1798157160000,
+    "end": 1798179300000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -23,17 +23,17 @@
     ]
   },
   {
-    "id": "sport:playsports1:1798158300000:xykime",
+    "id": "sport:playsports1:1798216560000:i67pjl",
     "externalId": null,
-    "title": "Play Sports",
+    "title": "Play Sports Highlights",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798158300000,
-    "end": 1798178400000,
+    "start": 1798216560000,
+    "end": 1798218600000,
     "status": "aankomend",
-    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -54,6 +54,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798218600000,
+    "end": 1798218900000,
+    "status": "aankomend",
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1798218900000:amnfa6",
+    "externalId": null,
+    "title": "Premier League Review",
+    "home": null,
+    "away": null,
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798218900000,
     "end": 1798221900000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
@@ -77,6 +100,29 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798221900000,
+    "end": 1798222020000,
+    "status": "aankomend",
+    "description": "Alle samenvattingen van de afgelopen speeldag uit de Duitse Bundesliga.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1798222020000:fly4em",
+    "externalId": null,
+    "title": "Aflevering 14",
+    "home": null,
+    "away": null,
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798222020000,
     "end": 1798225200000,
     "status": "aankomend",
     "description": "Alle samenvattingen van de afgelopen speeldag uit de Duitse Bundesliga.",
@@ -207,15 +253,15 @@
     ]
   },
   {
-    "id": "sport:playsports3:1798164600000:xykime",
+    "id": "sport:playsports3:1798164480000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798164600000,
-    "end": 1798178700000,
+    "start": 1798164480000,
+    "end": 1798179000000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -253,15 +299,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798155480000:arbc9d",
+    "id": "sport:playsports4:1798156080000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1798155480000,
-    "end": 1798162620000,
+    "start": 1798156080000,
+    "end": 1798163160000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -276,14 +322,14 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798162620000:xykime",
+    "id": "sport:playsports4:1798163160000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798162620000,
+    "start": 1798163160000,
     "end": 1798178400000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
@@ -299,15 +345,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798201920000:arbc9d",
+    "id": "sport:playsports4:1798202160000:arbc9d",
     "externalId": null,
     "title": "GP van Abu Dhabi: Race",
     "home": null,
     "away": null,
     "competition": "Formule 1",
     "sport": "Motorsport",
-    "start": 1798201920000,
-    "end": 1798209060000,
+    "start": 1798202160000,
+    "end": 1798209300000,
     "status": "aankomend",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
@@ -322,15 +368,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798218840000:ogmgyh",
+    "id": "sport:playsports4:1798219200000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Vrouwen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798218840000,
-    "end": 1798224300000,
+    "start": 1798219200000,
+    "end": 1798224780000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -345,15 +391,15 @@
     ]
   },
   {
-    "id": "sport:playsports4:1798224300000:ogmgyh",
+    "id": "sport:playsports4:1798224780000:ogmgyh",
     "externalId": null,
     "title": "Antwerpen: Mannen",
     "home": null,
     "away": null,
     "competition": null,
     "sport": "Wielrennen",
-    "start": 1798224300000,
-    "end": 1798230600000,
+    "start": 1798224780000,
+    "end": 1798231140000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in de UCI wereldbeker veldrijden.",
     "source": "epg",
@@ -759,17 +805,40 @@
     ]
   },
   {
-    "id": "sport:match:1798151100000:bayern munich - werder bremen",
+    "id": "sport:match:1798150980000:bayern munich - werder bremen",
     "externalId": null,
     "title": "Bayern Munich - Werder Bremen",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1798151100000,
-    "end": 1798157400000,
+    "start": 1798150980000,
+    "end": 1798157160000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798179300000:manchester city - hull city",
+    "externalId": null,
+    "title": "Manchester City - Hull City",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798179300000,
+    "end": 1798180500000,
+    "status": "aankomend",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -790,9 +859,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798180500000,
-    "end": 1798187100000,
+    "end": 1798185540000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798185540000:liverpool - tottenham hotspur",
+    "externalId": null,
+    "title": "Liverpool - Tottenham Hotspur",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798185540000,
+    "end": 1798187100000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -813,9 +905,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798187100000,
-    "end": 1798193400000,
+    "end": 1798191540000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798191540000:arsenal - manchester united",
+    "externalId": null,
+    "title": "Arsenal - Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798191540000,
+    "end": 1798193400000,
+    "status": "aankomend",
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -836,9 +951,32 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798193400000,
-    "end": 1798199700000,
+    "end": 1798197780000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798197780000:fc schalke 04 - borussia monchengladbach",
+    "externalId": null,
+    "title": "FC Schalke 04 - Borussia Mönchengladbach",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798197780000,
+    "end": 1798199700000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -859,9 +997,32 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798199700000,
-    "end": 1798206000000,
+    "end": 1798204020000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798204020000:rb leipzig - borussia dortmund",
+    "externalId": null,
+    "title": "RB Leipzig - Borussia Dortmund",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798204020000,
+    "end": 1798206000000,
+    "status": "aankomend",
+    "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -882,9 +1043,32 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798206000000,
-    "end": 1798212300000,
+    "end": 1798210260000,
     "status": "aankomend",
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798210260000:bayern munich - werder bremen",
+    "externalId": null,
+    "title": "Bayern Munich - Werder Bremen",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798210260000,
+    "end": 1798212300000,
+    "status": "aankomend",
+    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -905,7 +1089,7 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798212300000,
-    "end": 1798218600000,
+    "end": 1798216560000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -928,6 +1112,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798226700000,
+    "end": 1798226760000,
+    "status": "aankomend",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798226760000:manchester city - hull city",
+    "externalId": null,
+    "title": "Manchester City - Hull City",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798226760000,
     "end": 1798233000000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
@@ -951,6 +1158,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798233000000,
+    "end": 1798233120000,
+    "status": "aankomend",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798233120000:liverpool - tottenham hotspur",
+    "externalId": null,
+    "title": "Liverpool - Tottenham Hotspur",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798233120000,
     "end": 1798239000000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
@@ -974,6 +1204,29 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798239000000,
+    "end": 1798239120000,
+    "status": "aankomend",
+    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798239120000:arsenal - manchester united",
+    "externalId": null,
+    "title": "Arsenal - Manchester United",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "competition": "Premier League",
+    "sport": "Voetbal",
+    "start": 1798239120000,
     "end": 1798245300000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
@@ -989,14 +1242,14 @@
     ]
   },
   {
-    "id": "sport:match:1798151700000:panathinaikos - brighton & hove albion",
+    "id": "sport:match:1798151520000:panathinaikos - brighton & hove albion",
     "externalId": null,
     "title": "Panathinaikos - Brighton & Hove Albion",
     "home": "Panathinaikos",
     "away": "Brighton & Hove Albion",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798151700000,
+    "start": 1798151520000,
     "end": 1798158060000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
@@ -1020,7 +1273,7 @@
     "competition": "Eredivisie",
     "sport": "Voetbal",
     "start": 1798158060000,
-    "end": 1798164600000,
+    "end": 1798164480000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd FC Groningen - Feyenoord uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1035,15 +1288,15 @@
     ]
   },
   {
-    "id": "sport:match:1798178700000:feyenoord - fc twente",
+    "id": "sport:match:1798179000000:feyenoord - fc twente",
     "externalId": null,
     "title": "Feyenoord - FC Twente",
     "home": "Feyenoord",
     "away": "FC Twente",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798178700000,
-    "end": 1798185120000,
+    "start": 1798179000000,
+    "end": 1798185300000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Feyenoord - FC Twente uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1058,15 +1311,15 @@
     ]
   },
   {
-    "id": "sport:match:1798185120000:go ahead eagles - ajax",
+    "id": "sport:match:1798185300000:go ahead eagles - ajax",
     "externalId": null,
     "title": "Go Ahead Eagles - Ajax",
     "home": "Go Ahead Eagles",
     "away": "Ajax",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798185120000,
-    "end": 1798191540000,
+    "start": 1798185300000,
+    "end": 1798191600000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1081,14 +1334,14 @@
     ]
   },
   {
-    "id": "sport:match:1798191540000:psv - pec zwolle",
+    "id": "sport:match:1798191600000:psv - pec zwolle",
     "externalId": null,
     "title": "PSV - PEC Zwolle",
     "home": "PSV",
     "away": "PEC Zwolle",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798191540000,
+    "start": 1798191600000,
     "end": 1798197900000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
@@ -1319,7 +1572,7 @@
     "competition": "Jupiler Pro League",
     "sport": "Hockey",
     "start": 1798190700000,
-    "end": 1798196580000,
+    "end": 1798196760000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de FIH Hockey Pro League voor vrouwen.",
     "source": "epg",
@@ -1334,15 +1587,15 @@
     ]
   },
   {
-    "id": "sport:match:1798196580000:belgie - duitsland",
+    "id": "sport:match:1798196760000:belgie - duitsland",
     "externalId": null,
     "title": "België - Duitsland",
     "home": "België",
     "away": "Duitsland",
     "competition": "Jupiler Pro League",
     "sport": "Hockey",
-    "start": 1798196580000,
-    "end": 1798201920000,
+    "start": 1798196760000,
+    "end": 1798202160000,
     "status": "aankomend",
     "description": null,
     "source": "epg",
@@ -1357,15 +1610,15 @@
     ]
   },
   {
-    "id": "sport:match:1798209060000:shelton - alcaraz (finale)",
+    "id": "sport:match:1798209300000:shelton - alcaraz (finale)",
     "externalId": null,
     "title": "Shelton - Alcaraz (Finale)",
     "home": "Shelton",
     "away": "Alcaraz (Finale)",
     "competition": "Tennis",
     "sport": "Tennis",
-    "start": 1798209060000,
-    "end": 1798218840000,
+    "start": 1798209300000,
+    "end": 1798219200000,
     "status": "aankomend",
     "description": "Verslag van de Rolex Paris Masters, gespeeld in Parijs, Frankrijk.",
     "source": "epg",
@@ -1380,15 +1633,15 @@
     ]
   },
   {
-    "id": "sport:match:1798230600000:spanje - belgie",
+    "id": "sport:match:1798231140000:spanje - belgie",
     "externalId": null,
     "title": "Spanje - België",
     "home": "Spanje",
     "away": "België",
     "competition": "Jupiler Pro League",
     "sport": "Hockey",
-    "start": 1798230600000,
-    "end": 1798236300000,
+    "start": 1798231140000,
+    "end": 1798236840000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijden gespeeld in de FIH Hockey Pro League voor vrouwen.",
     "source": "epg",
@@ -1403,15 +1656,15 @@
     ]
   },
   {
-    "id": "sport:match:1798236300000:spanje - belgie",
+    "id": "sport:match:1798236840000:spanje - belgie",
     "externalId": null,
     "title": "Spanje - België",
     "home": "Spanje",
     "away": "België",
     "competition": "Jupiler Pro League",
     "sport": "Hockey",
-    "start": 1798236300000,
-    "end": 1798241880000,
+    "start": 1798236840000,
+    "end": 1798242480000,
     "status": "aankomend",
     "description": null,
     "source": "epg",
