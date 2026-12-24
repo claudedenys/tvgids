@@ -4,7 +4,7 @@
     "channel": "play6",
     "title": "The Lord of the Rings: The Two Towers",
     "start": 1798320300000,
-    "end": 1798332300000,
+    "end": 1798332600000,
     "description": "De verschillende leden van het genootschap proberen op hun eigen manier Frodo te helpen. Het mysterieuze wezen Gollum leidt Frodo en Sam naar Mordor.",
     "category": [
       "Film",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play6:1798332300000:w10blv",
+    "id": "play6:1798332600000:w10blv",
     "channel": "play6",
     "title": "Bad Santa",
-    "start": 1798332300000,
-    "end": 1798338600000,
+    "start": 1798332600000,
+    "end": 1798338300000,
     "description": "Een belabberde oplichter en zijn partner doen zich voor als de Kerstman en diens elf om op kerstavond warenhuizen te beroven. Maar ze komen in de problemen als de oplichter vriendschap sluit met een zielig jongetje.",
     "category": [
       "Film",
@@ -55,6 +55,34 @@
         "Zwarte komedie"
       ],
       "productionDate": "2003",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play6:1798338300000:h43suv",
+    "channel": "play6",
+    "title": "Bockies Haardvuur",
+    "start": 1798338300000,
+    "end": 1798338600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A26f132142375dde701ca08b9fcf17d0cbd30e264/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:26f132142375dde701ca08b9fcf17d0cbd30e264",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
     }

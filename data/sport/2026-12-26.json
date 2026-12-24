@@ -1,28 +1,5 @@
 [
   {
-    "id": "sport:playsports1:1798245300000:xykime",
-    "externalId": null,
-    "title": "Play Sports",
-    "home": null,
-    "away": null,
-    "competition": null,
-    "sport": null,
-    "start": 1798245300000,
-    "end": 1798245420000,
-    "status": "aankomend",
-    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
     "id": "sport:playsports1:1798245420000:xykime",
     "externalId": null,
     "title": "Play Sports",
@@ -31,7 +8,7 @@
     "competition": null,
     "sport": null,
     "start": 1798245420000,
-    "end": 1798272000000,
+    "end": 1798264800000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
@@ -46,17 +23,40 @@
     ]
   },
   {
-    "id": "sport:playsports1:1798284600000:amnfa6",
+    "id": "sport:playsports1:1798283580000:amnfa6",
     "externalId": null,
     "title": "Premier League Review",
     "home": null,
     "away": null,
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798284600000,
-    "end": 1798287900000,
+    "start": 1798283580000,
+    "end": 1798286760000,
     "status": "aankomend",
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1798286760000:1dvjy1m",
+    "externalId": null,
+    "title": "De offensieve puzzel van Man. United",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1798286760000,
+    "end": 1798287900000,
+    "status": "aankomend",
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -138,15 +138,38 @@
     ]
   },
   {
-    "id": "sport:playsports1:1798322100000:qjkkk5",
+    "id": "sport:playsports1:1798322100000:1dvjy1m",
+    "externalId": null,
+    "title": "De offensieve puzzel van Man. United",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1798322100000,
+    "end": 1798323300000,
+    "status": "aankomend",
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1798323300000:qjkkk5",
     "externalId": null,
     "title": "Bruno Guimarães",
     "home": null,
     "away": null,
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798322100000,
-    "end": 1798323600000,
+    "start": 1798323300000,
+    "end": 1798324860000,
     "status": "aankomend",
     "description": "We gaan met Bruno Guimarães in gesprek om zijn opmerkelijke reis te volgen, van de straten van Brazilië tot het sterrendom in de Premier League bij Newcastle United.",
     "source": "epg",
@@ -253,17 +276,63 @@
     ]
   },
   {
-    "id": "sport:playsports3:1798250700000:xykime",
+    "id": "sport:playsports3:1798250580000:xykime",
     "externalId": null,
     "title": "Play Sports",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798250700000,
-    "end": 1798268400000,
+    "start": 1798250580000,
+    "end": 1798266000000,
     "status": "aankomend",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:playsports3:1798266000000:9elx6q",
+    "externalId": null,
+    "title": "Hoogtepunten",
+    "home": null,
+    "away": null,
+    "competition": "UEFA Conference League",
+    "sport": "Voetbal",
+    "start": 1798266000000,
+    "end": 1798267260000,
+    "status": "aankomend",
+    "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:playsports3:1798286280000:9elx6q",
+    "externalId": null,
+    "title": "Hoogtepunten",
+    "home": null,
+    "away": null,
+    "competition": "UEFA Conference League",
+    "sport": "Voetbal",
+    "start": 1798286280000,
+    "end": 1798287660000,
+    "status": "aankomend",
+    "description": "Samenvattingen van alle wedstrijden uit de Conference League.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -836,7 +905,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798239120000,
-    "end": 1798245300000,
+    "end": 1798245420000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -851,15 +920,38 @@
     ]
   },
   {
-    "id": "sport:match:1798272000000:rb leipzig - borussia dortmund",
+    "id": "sport:match:1798264800000:fc schalke 04 - borussia monchengladbach",
+    "externalId": null,
+    "title": "FC Schalke 04 - Borussia Mönchengladbach",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "competition": "Bundesliga",
+    "sport": "Voetbal",
+    "start": 1798264800000,
+    "end": 1798271040000,
+    "status": "aankomend",
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:match:1798271040000:rb leipzig - borussia dortmund",
     "externalId": null,
     "title": "RB Leipzig - Borussia Dortmund",
     "home": "RB Leipzig",
     "away": "Borussia Dortmund",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1798272000000,
-    "end": 1798278300000,
+    "start": 1798271040000,
+    "end": 1798277280000,
     "status": "aankomend",
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
     "source": "epg",
@@ -874,15 +966,15 @@
     ]
   },
   {
-    "id": "sport:match:1798278300000:bayern munich - werder bremen",
+    "id": "sport:match:1798277280000:bayern munich - werder bremen",
     "externalId": null,
     "title": "Bayern Munich - Werder Bremen",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1798278300000,
-    "end": 1798284600000,
+    "start": 1798277280000,
+    "end": 1798283580000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -989,17 +1081,17 @@
     ]
   },
   {
-    "id": "sport:match:1798323600000:everton - sunderland",
+    "id": "sport:match:1798324860000:aston villa - leeds united",
     "externalId": null,
-    "title": "Everton - Sunderland",
-    "home": "Everton",
-    "away": "Sunderland",
+    "title": "Aston Villa - Leeds United",
+    "home": "Aston Villa",
+    "away": "Leeds United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798323600000,
-    "end": 1798324500000,
+    "start": 1798324860000,
+    "end": 1798325580000,
     "status": "aankomend",
-    "description": "Vanuit het Hill Dickinson Stadium in Liverpool, Engeland.",
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1012,15 +1104,15 @@
     ]
   },
   {
-    "id": "sport:match:1798324500000:bayern munich - werder bremen",
+    "id": "sport:match:1798325580000:bayern munich - werder bremen",
     "externalId": null,
     "title": "Bayern Munich - Werder Bremen",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
     "competition": "Bundesliga",
     "sport": "Voetbal",
-    "start": 1798324500000,
-    "end": 1798330800000,
+    "start": 1798325580000,
+    "end": 1798331940000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
@@ -1058,15 +1150,15 @@
     ]
   },
   {
-    "id": "sport:match:1798237740000:psv - pec zwolle",
+    "id": "sport:match:1798237860000:psv - pec zwolle",
     "externalId": null,
     "title": "PSV - PEC Zwolle",
     "home": "PSV",
     "away": "PEC Zwolle",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798237740000,
-    "end": 1798244100000,
+    "start": 1798237860000,
+    "end": 1798244160000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1081,15 +1173,15 @@
     ]
   },
   {
-    "id": "sport:match:1798244100000:atalanta - mjallby aif",
+    "id": "sport:match:1798244160000:atalanta - mjallby aif",
     "externalId": null,
     "title": "Atalanta - Mjällby AIF",
     "home": "Atalanta",
     "away": "Mjällby AIF",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798244100000,
-    "end": 1798250700000,
+    "start": 1798244160000,
+    "end": 1798250580000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1104,15 +1196,15 @@
     ]
   },
   {
-    "id": "sport:match:1798268400000:ajax - sc cambuur",
+    "id": "sport:match:1798267260000:ajax - sc cambuur",
     "externalId": null,
     "title": "Ajax - SC Cambuur",
     "home": "Ajax",
     "away": "SC Cambuur",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798268400000,
-    "end": 1798274700000,
+    "start": 1798267260000,
+    "end": 1798273440000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - SC Cambuur uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1127,15 +1219,15 @@
     ]
   },
   {
-    "id": "sport:match:1798274700000:gvvv - feyenoord",
+    "id": "sport:match:1798273440000:gvvv - feyenoord",
     "externalId": null,
     "title": "GVVV - Feyenoord",
     "home": "GVVV",
     "away": "Feyenoord",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1798274700000,
-    "end": 1798281000000,
+    "start": 1798273440000,
+    "end": 1798279620000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd GVVV - Feyenoord uit de 2e ronde van de Eurojackpot KNVB Beker.",
     "source": "epg",
@@ -1150,15 +1242,15 @@
     ]
   },
   {
-    "id": "sport:match:1798281000000:ajax - getafe cf",
+    "id": "sport:match:1798279620000:ajax - getafe cf",
     "externalId": null,
     "title": "Ajax - Getafe CF",
     "home": "Ajax",
     "away": "Getafe CF",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798281000000,
-    "end": 1798287720000,
+    "start": 1798279620000,
+    "end": 1798286280000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - Getafe CF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1173,17 +1265,17 @@
     ]
   },
   {
-    "id": "sport:match:1798287720000:fc twente - kairat almaty",
+    "id": "sport:match:1798287660000:2026-special",
     "externalId": null,
-    "title": "FC Twente - Kairat Almaty",
-    "home": "FC Twente",
-    "away": "Kairat Almaty",
-    "competition": "UEFA Conference League",
+    "title": "2026-Special",
+    "home": "2026",
+    "away": "Special",
+    "competition": null,
     "sport": "Voetbal",
-    "start": 1798287720000,
+    "start": 1798287660000,
     "end": 1798293900000,
     "status": "aankomend",
-    "description": "Verslag van de wedstrijd FC Twente - Kairat Almaty, gespeeld in de competitiefase van de UEFA Conference League.",
+    "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1296,7 +1388,7 @@
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
     "start": 1798321320000,
-    "end": 1798327680000,
+    "end": 1798327800000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",

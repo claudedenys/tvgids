@@ -46,7 +46,7 @@
     "title": "Nieuwsuur",
     "start": 1798068300000,
     "end": 1798070400000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Kerst in Oekraïne.",
     "category": [
       "Actueel"
     ],
@@ -71,7 +71,7 @@
     "title": "Nieuwsuur",
     "start": 1798070400000,
     "end": 1798088460000,
-    "description": "Het nieuws met achtergronden, duiding en analyse.",
+    "description": "Met in deze uitzending: * Kerst in Oekraïne.",
     "category": [
       "Actueel"
     ],
@@ -1037,7 +1037,7 @@
     "end": 1798112100000,
     "description": "Juffrouw Draak is haar vuurkracht kwijt!",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/z/carrousel/zogg-812713702.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1436,14 +1436,14 @@
     }
   },
   {
-    "id": "npo2:1798130400000:1qu24hd",
+    "id": "npo2:1798130400000:1wr5op8",
     "channel": "npo2",
-    "title": "Zapp kerstclip",
+    "title": "Zapp kerstclip: De serie",
     "start": 1798130400000,
     "end": 1798131000000,
-    "description": "Esthers groep krijgt een onaangename verrassing tijdens de opnames van hun kerstclip.",
+    "description": "Esthers groep neemt hun kerstclip op, maar ze krijgen een onaangename verrassing.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/z/carrousel/zapp-kerstclip-806634082.jpg",
+    "image": "https://tvgidsassets.nl/v397/upload/z/carrousel/zapp-kerstclip-de-serie-815868032.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1606,9 +1606,9 @@
     "title": "Joris' kerstboom",
     "start": 1798138500000,
     "end": 1798140300000,
-    "description": "Deze keer het verhaal van de gevluchte Aziz die in 2016 alleen en hoogzwanger in Hurwenen aankwam.",
+    "description": "In april doneerde Kim haar nier aan Joni (14), die ze daarvoor nog niet kende.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/j/carrousel/joris-kerstboom-807599972.jpg",
+    "image": "https://tvgidsassets.nl/v397/upload/j/carrousel/joris-kerstboom-807599982.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1616,7 +1616,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {

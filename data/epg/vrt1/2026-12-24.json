@@ -910,7 +910,7 @@
     "channel": "vrt1",
     "title": "Switch BV's",
     "start": 1798137600000,
-    "end": 1798139700000,
+    "end": 1798139820000,
     "description": "Fien Germijns ontvangt vijf bekende Vlamingen die de strijd met elkaar aangaan voor het goede doel.",
     "category": [
       "Spelprogramma"
@@ -934,10 +934,10 @@
     }
   },
   {
-    "id": "vrt1:1798139700000:1rw80yh",
+    "id": "vrt1:1798139820000:1rw80yh",
     "channel": "vrt1",
     "title": "Het weer",
-    "start": 1798139700000,
+    "start": 1798139820000,
     "end": 1798140300000,
     "description": "Dagelijks programma waarin de weersvoorspelling wordt gepresenteerd.",
     "category": [
@@ -1026,7 +1026,7 @@
     "channel": "vrt1",
     "title": "De goldies",
     "start": 1798145700000,
-    "end": 1798147500000,
+    "end": 1798148100000,
     "description": "Ook bij de goldies is het de mooiste tijd van het jaar. Met een vrolijke jinglebus trekken de vijf vriendinnen naar de kerstmarkt in Aken. Als ervaren marktkraamsters weten Mieke en Flory dat ge u maar beter goed induffelt tijdens de wintermaanden, maar ook Flory's vapeurs zorgen voor wat extra kerstwarmte. Terwijl Maria vooral aan kerstmannen denkt, doen de andere madammen waar ze goed in zijn: eten, drinken en plannen smeden.",
     "category": [
       "Reality"
@@ -1050,11 +1050,11 @@
     }
   },
   {
-    "id": "vrt1:1798147500000:177kr0q",
+    "id": "vrt1:1798148100000:177kr0q",
     "channel": "vrt1",
     "title": "Radio 2 Eregalerij 2026",
-    "start": 1798147500000,
-    "end": 1798152900000,
+    "start": 1798148100000,
+    "end": 1798153500000,
     "description": "In het Concertgebouw in Brugge worden Bart Peeters en Dana Winner bekroond voor een leven vol muziek. Collega-artiesten en verrassingsgasten brengen samen met een liveband nieuwe versies van hun grootste hits en andere legendarische nummers.",
     "category": [
       "Muziek"
@@ -1075,34 +1075,6 @@
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": null
-    }
-  },
-  {
-    "id": "vrt1:1798152900000:183mej4",
-    "channel": "vrt1",
-    "title": "Joker+ en Lotto",
-    "start": 1798152900000,
-    "end": 1798153200000,
-    "description": "Trekkingen van de Joker+ en de Lotto.",
-    "category": [
-      "Spelprogramma"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F26247030~~2FEP032301540249%2Cimi%3A330cd3fd534230eac01f62761942a5e74f419d08/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 102023,
-    "episode": 106,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F26247030~~2FEP032301540249,imi:330cd3fd534230eac01f62761942a5e74f419d08",
-      "episodeName": "Extra Lotto",
-      "genres": [
-        "Spelprogramma"
-      ],
-      "productionDate": "2023",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F773e7cf6-660c-45d6-a307-b2e92a445776"
     }
   }
 ]

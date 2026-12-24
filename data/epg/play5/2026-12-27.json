@@ -1,10 +1,10 @@
 [
   {
-    "id": "play5:1798329300000:dswtyn",
+    "id": "play5:1798329600000:dswtyn",
     "channel": "play5",
     "title": "Criminal Minds",
-    "start": 1798329300000,
-    "end": 1798332900000,
+    "start": 1798329600000,
+    "end": 1798333500000,
     "description": "Het BAU-team wordt ingeschakeld in Californië. Kate past op haar nichtje terwijl Meg een date heeft met een jongen die ze via het internet heeft leren kennen.",
     "category": [
       "Dramaserie",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play5:1798332900000:dswtyn",
+    "id": "play5:1798333500000:dswtyn",
     "channel": "play5",
     "title": "Criminal Minds",
-    "start": 1798332900000,
-    "end": 1798336500000,
+    "start": 1798333500000,
+    "end": 1798336200000,
     "description": "Twee cipiers van een zwaarbeveiligde gevangenis in Texas worden vermoord. Het BAU-team vermoedt dat er meerdere daders in de gevangenis actief zijn.",
     "category": [
       "Dramaserie",
@@ -60,11 +60,11 @@
     }
   },
   {
-    "id": "play5:1798336500000:h43suv",
+    "id": "play5:1798336200000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
-    "start": 1798336500000,
-    "end": 1798344000000,
+    "start": 1798336200000,
+    "end": 1798341600000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -78,6 +78,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:1350fc5bde4a4a2ef7917bb8967b7e5f3bde6a57",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1798341600000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1798341600000,
+    "end": 1798344000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ad2116e9d584c06180ffcd3d35d3ccdb64e1eac43/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:d2116e9d584c06180ffcd3d35d3ccdb64e1eac43",
       "episodeName": null,
       "genres": [
         "Entertainment"

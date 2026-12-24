@@ -4,7 +4,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1798239120000,
-    "end": 1798245300000,
+    "end": 1798245420000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -30,39 +30,11 @@
     }
   },
   {
-    "id": "playsports1:1798245300000:xykime",
-    "channel": "playsports1",
-    "title": "Play Sports",
-    "start": 1798245300000,
-    "end": 1798245420000,
-    "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
-    "category": [
-      "Sport"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A7f721a9eccb1442691addf64da7a31f418a9ac3a/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:7f721a9eccb1442691addf64da7a31f418a9ac3a",
-      "episodeName": null,
-      "genres": [
-        "Sport"
-      ],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
     "id": "playsports1:1798245420000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1798245420000,
-    "end": 1798272000000,
+    "end": 1798264800000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -86,17 +58,47 @@
     }
   },
   {
-    "id": "playsports1:1798272000000:11wg5yb",
+    "id": "playsports1:1798264800000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798272000000,
-    "end": 1798278300000,
+    "start": 1798264800000,
+    "end": 1798271040000,
+    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618606~~2FEP033948601941%2Cimi%3A96f1cdb6a03704b09de6261a4cf91c9b5120222b/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 48600000,
+    "episode": 2026122041,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618606~~2FEP033948601941,imi:96f1cdb6a03704b09de6261a4cf91c9b5120222b",
+      "episodeName": "FC Schalke 04 - Borussia Mönchengladbach",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3589962~~2FSH033948600000"
+    }
+  },
+  {
+    "id": "playsports1:1798271040000:11wg5yb",
+    "channel": "playsports1",
+    "title": "Bundesliga",
+    "start": 1798271040000,
+    "end": 1798277280000,
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947%2Cimi%3A75ab5cfea63bdc471b3c8afcfa338a2e9a11901a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947%2Cimi%3A6142e795ba1f67b006b3805beadbb144730f6969/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -104,7 +106,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947,imi:75ab5cfea63bdc471b3c8afcfa338a2e9a11901a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618801~~2FEP033948601947,imi:6142e795ba1f67b006b3805beadbb144730f6969",
       "episodeName": "RB Leipzig - Borussia Dortmund",
       "genres": [
         "Sport",
@@ -116,17 +118,17 @@
     }
   },
   {
-    "id": "playsports1:1798278300000:11wg5yb",
+    "id": "playsports1:1798277280000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798278300000,
-    "end": 1798284600000,
+    "start": 1798277280000,
+    "end": 1798283580000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948%2Cimi%3A01b1e5e1bb7e143b77c1598f40db2f5bb83b4e7e/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948%2Cimi%3A5a9b6abf9eafe8f1c2fff3561b920edb99240366/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -134,7 +136,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948,imi:01b1e5e1bb7e143b77c1598f40db2f5bb83b4e7e",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948,imi:5a9b6abf9eafe8f1c2fff3561b920edb99240366",
       "episodeName": "Bayern Munich - Werder Bremen",
       "genres": [
         "Sport",
@@ -146,17 +148,17 @@
     }
   },
   {
-    "id": "playsports1:1798284600000:amnfa6",
+    "id": "playsports1:1798283580000:amnfa6",
     "channel": "playsports1",
     "title": "Premier League Review",
-    "start": 1798284600000,
-    "end": 1798287900000,
+    "start": 1798283580000,
+    "end": 1798286760000,
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34828947~~2FEP055411400078%2Cimi%3Ada6234162a139ed35571d5d7836b78142e8da23a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34828947~~2FEP055411400078%2Cimi%3A19510b6922b456548ec594bccdf33e5724539fc4/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 102026,
@@ -164,7 +166,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34828947~~2FEP055411400078,imi:da6234162a139ed35571d5d7836b78142e8da23a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34828947~~2FEP055411400078,imi:19510b6922b456548ec594bccdf33e5724539fc4",
       "episodeName": null,
       "genres": [
         "Sport",
@@ -173,6 +175,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
+    }
+  },
+  {
+    "id": "playsports1:1798286760000:1dvjy1m",
+    "channel": "playsports1",
+    "title": "Meester Tacticus",
+    "start": 1798286760000,
+    "end": 1798287900000,
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005%2Cimi%3A09bdb8e48a1609831eaf89f96693160a183f0a1e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 86550000,
+    "episode": 2026122605,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005,imi:09bdb8e48a1609831eaf89f96693160a183f0a1e",
+      "episodeName": "De offensieve puzzel van Man. United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34022384~~2FSH065986550000"
     }
   },
   {
@@ -386,11 +418,41 @@
     }
   },
   {
-    "id": "playsports1:1798322100000:qjkkk5",
+    "id": "playsports1:1798322100000:1dvjy1m",
+    "channel": "playsports1",
+    "title": "Meester Tacticus",
+    "start": 1798322100000,
+    "end": 1798323300000,
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005%2Cimi%3A45036886aedafaff92534236014faa857d8a386e/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 86550000,
+    "episode": 2026122605,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005,imi:45036886aedafaff92534236014faa857d8a386e",
+      "episodeName": "De offensieve puzzel van Man. United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34022384~~2FSH065986550000"
+    }
+  },
+  {
+    "id": "playsports1:1798323300000:qjkkk5",
     "channel": "playsports1",
     "title": "Premier League Stories",
-    "start": 1798322100000,
-    "end": 1798323600000,
+    "start": 1798323300000,
+    "end": 1798324860000,
     "description": "We gaan met Bruno Guimarães in gesprek om zijn opmerkelijke reis te volgen, van de straten van Brazilië tot het sterrendom in de Premier League bij Newcastle United.",
     "category": [
       "Docu",
@@ -416,26 +478,26 @@
     }
   },
   {
-    "id": "playsports1:1798323600000:1prlzbg",
+    "id": "playsports1:1798324860000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798323600000,
-    "end": 1798324500000,
-    "description": "Vanuit het Hill Dickinson Stadium in Liverpool, Engeland.",
+    "start": 1798324860000,
+    "end": 1798325580000,
+    "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585478~~2FEP033946612587%2Cimi%3A58dcf0982f805511c2fd063fef6aa6760af4c446/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585515~~2FEP033946612594%2Cimi%3Acf4af3eab2b0a9719f3abcbb70ec0092812d022b/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
-    "episode": 2026122687,
+    "episode": 2026122694,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585478~~2FEP033946612587,imi:58dcf0982f805511c2fd063fef6aa6760af4c446",
-      "episodeName": "Everton - Sunderland",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585515~~2FEP033946612594,imi:cf4af3eab2b0a9719f3abcbb70ec0092812d022b",
+      "episodeName": "Aston Villa - Leeds United",
       "genres": [
         "Sport",
         "Voetbal"
@@ -446,11 +508,11 @@
     }
   },
   {
-    "id": "playsports1:1798324500000:11wg5yb",
+    "id": "playsports1:1798325580000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798324500000,
-    "end": 1798330800000,
+    "start": 1798325580000,
+    "end": 1798331940000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",

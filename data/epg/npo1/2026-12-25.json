@@ -5,7 +5,7 @@
     "title": "NPO Radio 2 Top 2000",
     "start": 1798153200000,
     "end": 1798157100000,
-    "description": "Rechtstreeks verslag van de Top 2000 vanuit Beeld en Geluid in Hilversum.",
+    "description": "De NPO Radio 2 Top 2000 hoor je van 25 t/m 31 december.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/npo-radio-2-top-2000-807596842.jpg",
     "icon": null,
@@ -74,7 +74,7 @@
     "title": "EenVandaag",
     "start": 1798161900000,
     "end": 1798163400000,
-    "description": "Het laatste nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "Met in deze uitzending: * Hoe kijkt het Opiniepanel naar de ontwikkelingen rond kunstmatige intelligentie?",
     "category": [
       "Actueel"
     ],
@@ -123,7 +123,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798164600000,
-    "end": 1798176300000,
+    "end": 1798175700000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -145,11 +145,11 @@
     }
   },
   {
-    "id": "npo1:1798176300000:1c293u9",
+    "id": "npo1:1798175700000:1c293u9",
     "channel": "npo1",
     "title": "Nederland in beweging",
-    "start": 1798176300000,
-    "end": 1798177500000,
+    "start": 1798175700000,
+    "end": 1798176900000,
     "description": "Beweeg mee met 'Nederland in beweging'.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nederland-in-beweging-808845702.jpg",
@@ -167,11 +167,11 @@
     }
   },
   {
-    "id": "npo1:1798177500000:1dw9gp4",
+    "id": "npo1:1798176900000:1dw9gp4",
     "channel": "npo1",
     "title": "MAX geheugentrainer",
-    "start": 1798177500000,
-    "end": 1798178400000,
+    "start": 1798176900000,
+    "end": 1798178100000,
     "description": "Naarmate iemand ouder wordt, wil het geheugen nog wel eens iets minder scherp worden.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/m/carrousel/max-geheugentrainer-808845552.jpg",
@@ -189,11 +189,11 @@
     }
   },
   {
-    "id": "npo1:1798178400000:icmjqi",
+    "id": "npo1:1798178100000:icmjqi",
     "channel": "npo1",
     "title": "Kerst met de zandtovenaar",
-    "start": 1798178400000,
-    "end": 1798181100000,
+    "start": 1798178100000,
+    "end": 1798180800000,
     "description": "Het kerstverhaal komt tot leven in deze bijzondere vertelling met zandkunst van Zandtovenaar Gert van der Vijver.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/k/carrousel/kerst-met-de-zandtovenaar-805261842.jpg",
@@ -212,10 +212,10 @@
     }
   },
   {
-    "id": "npo1:1798181100000:1y2tvtp",
+    "id": "npo1:1798180800000:1y2tvtp",
     "channel": "npo1",
     "title": "De kerststal van Nederland",
-    "start": 1798181100000,
+    "start": 1798180800000,
     "end": 1798184700000,
     "description": "Het eeuwenoude kerstverhaal komt tot leven met dit muzikale live-evenement in Venlo.",
     "category": [],
@@ -365,7 +365,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798200300000,
-    "end": 1798201500000,
+    "end": 1798201200000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -385,11 +385,11 @@
     }
   },
   {
-    "id": "npo1:1798201500000:14hbg8y",
+    "id": "npo1:1798201200000:14hbg8y",
     "channel": "npo1",
     "title": "MAX Kerstconcert",
-    "start": 1798201500000,
-    "end": 1798206300000,
+    "start": 1798201200000,
+    "end": 1798205400000,
     "description": "Het MAX Kerstconcert bestaat tien jaar en dat wordt gevierd met een selectie liedjes uit die periode, aan elkaar...",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/m/carrousel/maxkerstconcertmetmartineenjanslagterkerst2026.jpg",
@@ -403,6 +403,28 @@
       "labels": [
         "program",
         "tip"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798205400000:vg9k6u",
+    "channel": "npo1",
+    "title": "Bak mee met MAX",
+    "start": 1798205400000,
+    "end": 1798206300000,
+    "description": "Toegankelijke en inspirerende lekkernijen worden bereid.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v397/upload/b/carrousel/bak-mee-met-max-815756472.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "rerun"
       ]
     }
   },
@@ -510,7 +532,8 @@
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "actueel",
+        "rerun"
       ]
     }
   },
@@ -543,7 +566,7 @@
     "channel": "npo1",
     "title": "Kersttoespraak koning Willem-Alexander",
     "start": 1798218300000,
-    "end": 1798218900000,
+    "end": 1798219200000,
     "description": "Koning Willem-Alexander spreekt zijn jaarlijkse kerstboodschap uit.",
     "category": [
       "Actueel"
@@ -565,10 +588,10 @@
     }
   },
   {
-    "id": "npo1:1798218900000:1pnxezh",
+    "id": "npo1:1798219200000:1pnxezh",
     "channel": "npo1",
     "title": "48ste Circusfestival van Monte Carlo",
-    "start": 1798218900000,
+    "start": 1798219200000,
     "end": 1798221900000,
     "description": "Vaste prik tijdens de kerstdagen is het 48ste Circusfestival van Monte Carlo, waarbij het rond de kerstdis genieten...",
     "category": [],
@@ -657,7 +680,7 @@
     "channel": "npo1",
     "title": "De grote Top 2000 quiz",
     "start": 1798230900000,
-    "end": 1798234200000,
+    "end": 1798234500000,
     "description": "Onder leiding van Merel Westrik en Leo Blokhuis nemen bekende kandidaten het tegen elkaar op.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/d/carrousel/de-grote-top-2000-quiz-808073372.jpg",
@@ -672,11 +695,11 @@
     }
   },
   {
-    "id": "npo1:1798234200000:vpbven",
+    "id": "npo1:1798234500000:vpbven",
     "channel": "npo1",
     "title": "Guus Hiddink: 't Kump good",
-    "start": 1798234200000,
-    "end": 1798238100000,
+    "start": 1798234500000,
+    "end": 1798238400000,
     "description": "Ter gelegenheid van zijn tachtigste verjaardag blikt Guus Hiddink samen met oud-spelers, vrienden en zijn geliefde...",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/g/carrousel/guus-hiddink-t-kump-good-808322592.jpg",
@@ -694,11 +717,11 @@
     }
   },
   {
-    "id": "npo1:1798238100000:1qmbii9",
+    "id": "npo1:1798238400000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798238100000,
-    "end": 1798238700000,
+    "start": 1798238400000,
+    "end": 1798239000000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -718,11 +741,11 @@
     }
   },
   {
-    "id": "npo1:1798238700000:1lvru9h",
+    "id": "npo1:1798239000000:1lvru9h",
     "channel": "npo1",
     "title": "Wat speelt er",
-    "start": 1798238700000,
-    "end": 1798241700000,
+    "start": 1798239000000,
+    "end": 1798242000000,
     "description": "Patrick Lodiers duikt samen met Ruben van der Meer, Katinka Polderman, René van Meurs, Ruud Smulders en Andries Tunru...",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/w/carrousel/wat-speelt-er-808073492.jpg",

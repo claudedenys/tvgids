@@ -31,32 +31,9 @@
     "competition": null,
     "sport": null,
     "start": 1798216560000,
-    "end": 1798218600000,
-    "status": "aankomend",
-    "description": "Een greep uit het aanbod van afgelopen weekend.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:playsports1:1798218600000:amnfa6",
-    "externalId": null,
-    "title": "Premier League Review",
-    "home": null,
-    "away": null,
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798218600000,
     "end": 1798218900000,
     "status": "aankomend",
-    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "description": "Een greep uit het aanbod van afgelopen weekend.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -77,32 +54,9 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798218900000,
-    "end": 1798221900000,
-    "status": "aankomend",
-    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:playsports1:1798221900000:fly4em",
-    "externalId": null,
-    "title": "Aflevering 14",
-    "home": null,
-    "away": null,
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1798221900000,
     "end": 1798222020000,
     "status": "aankomend",
-    "description": "Alle samenvattingen van de afgelopen speeldag uit de Duitse Bundesliga.",
+    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -146,7 +100,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798225200000,
-    "end": 1798226700000,
+    "end": 1798226760000,
     "status": "aankomend",
     "description": "We gaan met Bruno Guimarães in gesprek om zijn opmerkelijke reis te volgen, van de straten van Brazilië tot het sterrendom in de Premier League bij Newcastle United.",
     "source": "epg",
@@ -836,29 +790,6 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798179300000,
-    "end": 1798180500000,
-    "status": "aankomend",
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798180500000:manchester city - hull city",
-    "externalId": null,
-    "title": "Manchester City - Hull City",
-    "home": "Manchester City",
-    "away": "Hull City",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798180500000,
     "end": 1798185540000,
     "status": "aankomend",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
@@ -882,29 +813,6 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798185540000,
-    "end": 1798187100000,
-    "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798187100000:liverpool - tottenham hotspur",
-    "externalId": null,
-    "title": "Liverpool - Tottenham Hotspur",
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798187100000,
     "end": 1798191540000,
     "status": "aankomend",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
@@ -928,29 +836,6 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798191540000,
-    "end": 1798193400000,
-    "status": "aankomend",
-    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798193400000:arsenal - manchester united",
-    "externalId": null,
-    "title": "Arsenal - Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798193400000,
     "end": 1798197780000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
@@ -974,29 +859,6 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798197780000,
-    "end": 1798199700000,
-    "status": "aankomend",
-    "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798199700000:fc schalke 04 - borussia monchengladbach",
-    "externalId": null,
-    "title": "FC Schalke 04 - Borussia Mönchengladbach",
-    "home": "FC Schalke 04",
-    "away": "Borussia Mönchengladbach",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1798199700000,
     "end": 1798204020000,
     "status": "aankomend",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
@@ -1020,29 +882,6 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798204020000,
-    "end": 1798206000000,
-    "status": "aankomend",
-    "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798206000000:rb leipzig - borussia dortmund",
-    "externalId": null,
-    "title": "RB Leipzig - Borussia Dortmund",
-    "home": "RB Leipzig",
-    "away": "Borussia Dortmund",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1798206000000,
     "end": 1798210260000,
     "status": "aankomend",
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
@@ -1066,55 +905,9 @@
     "competition": "Bundesliga",
     "sport": "Voetbal",
     "start": 1798210260000,
-    "end": 1798212300000,
-    "status": "aankomend",
-    "description": "Vanuit de Fussball Arena München in München, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798212300000:bayern munich - werder bremen",
-    "externalId": null,
-    "title": "Bayern Munich - Werder Bremen",
-    "home": "Bayern Munich",
-    "away": "Werder Bremen",
-    "competition": "Bundesliga",
-    "sport": "Voetbal",
-    "start": 1798212300000,
     "end": 1798216560000,
     "status": "aankomend",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798226700000:manchester city - hull city",
-    "externalId": null,
-    "title": "Manchester City - Hull City",
-    "home": "Manchester City",
-    "away": "Hull City",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798226700000,
-    "end": 1798226760000,
-    "status": "aankomend",
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1135,32 +928,9 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798226760000,
-    "end": 1798233000000,
-    "status": "aankomend",
-    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798233000000:liverpool - tottenham hotspur",
-    "externalId": null,
-    "title": "Liverpool - Tottenham Hotspur",
-    "home": "Liverpool",
-    "away": "Tottenham Hotspur",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798233000000,
     "end": 1798233120000,
     "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
+    "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1181,32 +951,9 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798233120000,
-    "end": 1798239000000,
-    "status": "aankomend",
-    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 1"
-    ],
-    "channels": [
-      "Play Sports 1"
-    ],
-    "channelIds": [
-      "playsports1"
-    ]
-  },
-  {
-    "id": "sport:match:1798239000000:arsenal - manchester united",
-    "externalId": null,
-    "title": "Arsenal - Manchester United",
-    "home": "Arsenal",
-    "away": "Manchester United",
-    "competition": "Premier League",
-    "sport": "Voetbal",
-    "start": 1798239000000,
     "end": 1798239120000,
     "status": "aankomend",
-    "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
+    "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -1227,7 +974,7 @@
     "competition": "Premier League",
     "sport": "Voetbal",
     "start": 1798239120000,
-    "end": 1798245300000,
+    "end": 1798245420000,
     "status": "aankomend",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
@@ -1411,7 +1158,7 @@
     "competition": null,
     "sport": "Voetbal",
     "start": 1798212300000,
-    "end": 1798218600000,
+    "end": 1798218540000,
     "status": "aankomend",
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "source": "epg",
@@ -1426,15 +1173,15 @@
     ]
   },
   {
-    "id": "sport:match:1798218600000:ajax - getafe cf",
+    "id": "sport:match:1798218540000:ajax - getafe cf",
     "externalId": null,
     "title": "Ajax - Getafe CF",
     "home": "Ajax",
     "away": "Getafe CF",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798218600000,
-    "end": 1798225020000,
+    "start": 1798218540000,
+    "end": 1798225140000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Ajax - Getafe CF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1449,15 +1196,15 @@
     ]
   },
   {
-    "id": "sport:match:1798225020000:go ahead eagles - ajax",
+    "id": "sport:match:1798225140000:go ahead eagles - ajax",
     "externalId": null,
     "title": "Go Ahead Eagles - Ajax",
     "home": "Go Ahead Eagles",
     "away": "Ajax",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798225020000,
-    "end": 1798231500000,
+    "start": 1798225140000,
+    "end": 1798231560000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
@@ -1472,15 +1219,15 @@
     ]
   },
   {
-    "id": "sport:match:1798231500000:2026-special",
+    "id": "sport:match:1798231560000:2026-special",
     "externalId": null,
     "title": "2026-Special",
     "home": "2026",
     "away": "Special",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1798231500000,
-    "end": 1798237740000,
+    "start": 1798231560000,
+    "end": 1798237860000,
     "status": "aankomend",
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "source": "epg",
@@ -1495,15 +1242,15 @@
     ]
   },
   {
-    "id": "sport:match:1798237740000:psv - pec zwolle",
+    "id": "sport:match:1798237860000:psv - pec zwolle",
     "externalId": null,
     "title": "PSV - PEC Zwolle",
     "home": "PSV",
     "away": "PEC Zwolle",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798237740000,
-    "end": 1798244100000,
+    "start": 1798237860000,
+    "end": 1798244160000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
