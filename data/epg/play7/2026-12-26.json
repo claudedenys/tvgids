@@ -4,7 +4,7 @@
     "channel": "play7",
     "title": "Unwrapping Christmas: Mia's Prince",
     "start": 1798240200000,
-    "end": 1798246500000,
+    "end": 1798246200000,
     "description": "Mia ontmoet weldoener Beau Cavannagh. Hij lijkt sprekend op de favoriete held uit een van haar romans, waardoor ze zich afvraagt of hij wel echt is. Mia kan zich niet voorstellen dat iemand zoals hij in haar geïnteresseerd zou zijn.",
     "category": [
       "Film",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "play7:1798246500000:h43suv",
+    "id": "play7:1798246200000:h43suv",
     "channel": "play7",
     "title": "Bockies Haardvuur",
-    "start": 1798246500000,
-    "end": 1798257600000,
+    "start": 1798246200000,
+    "end": 1798251900000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ad9a8c0acd213bb989ef2020544432560cd5f60f0/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A747ff3d60089867f3eb5094eefb55cb51024b309/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,35 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:d9a8c0acd213bb989ef2020544432560cd5f60f0",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:747ff3d60089867f3eb5094eefb55cb51024b309",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1798251900000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1798251900000,
+    "end": 1798257600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ad344316082cbf104ae3ab1de1b151d9396493248/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:d344316082cbf104ae3ab1de1b151d9396493248",
       "episodeName": null,
       "genres": [
         "Entertainment"
@@ -62,7 +90,7 @@
     "channel": "play7",
     "title": "Bockies Haardvuur",
     "start": 1798257600000,
-    "end": 1798263000000,
+    "end": 1798260000000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -86,11 +114,39 @@
     }
   },
   {
-    "id": "play7:1798263000000:c9owe6",
+    "id": "play7:1798260000000:h43suv",
+    "channel": "play7",
+    "title": "Bockies Haardvuur",
+    "start": 1798260000000,
+    "end": 1798265700000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A05fae42aadecdf04c11b986349cfdd45a68880e0/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:05fae42aadecdf04c11b986349cfdd45a68880e0",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play7:1798265700000:c9owe6",
     "channel": "play7",
     "title": "Sarah's Sweet Table",
-    "start": 1798263000000,
-    "end": 1798264200000,
+    "start": 1798265700000,
+    "end": 1798267200000,
     "description": "Vandaag maakt Sarah haar topdessert klaar: verse bokkenpootjes. Ze laat zien hoe die in de patisseriezaak zo krokant én smeuïg gebakken worden. In het weekend zijn pannenkoeken haar go to, zoals haar kruidige versie van de klassieke Crêpe Suzette.",
     "category": [
       "Koken",
@@ -116,11 +172,11 @@
     }
   },
   {
-    "id": "play7:1798264200000:cdfm5g",
+    "id": "play7:1798267200000:cdfm5g",
     "channel": "play7",
     "title": "De Sterrenkaart",
-    "start": 1798264200000,
-    "end": 1798266300000,
+    "start": 1798267200000,
+    "end": 1798269300000,
     "description": "Matthieu Beudaert studeerde kunstgeschiedenis, maar na een culinaire Aha-erlebnis in restaurant Oud Sluis van Sergio Herman was hij klaar voor een carrièreswitch. Hij opende Table d'Amis: een gezellig en intiem restaurant aan de rand van Kortrijk.",
     "category": [
       "Koken",
@@ -146,11 +202,11 @@
     }
   },
   {
-    "id": "play7:1798266300000:16ryljw",
+    "id": "play7:1798269300000:16ryljw",
     "channel": "play7",
     "title": "De Gastentafel",
-    "start": 1798266300000,
-    "end": 1798269000000,
+    "start": 1798269300000,
+    "end": 1798271700000,
     "description": "Jan Buytaert bereidt verschillende gerechtjes die je enkel af hoeft te werken op het moment dat de gasten binnen zijn. De rest van de avond is het ook voor de gastvrouw- of heer alleen nog maar genieten.",
     "category": [
       "Koken",
@@ -176,11 +232,11 @@
     }
   },
   {
-    "id": "play7:1798269000000:1di5c0c",
+    "id": "play7:1798271700000:1di5c0c",
     "channel": "play7",
     "title": "De Dagschotel",
-    "start": 1798269000000,
-    "end": 1798269600000,
+    "start": 1798271700000,
+    "end": 1798272300000,
     "description": "Bart Desmidt mixt drie smaken die de meesten onder ons enkel in hun puurste vorm kennen. Maar hij bewijst dat de combinatie van kabeljauw, spinazie en ei het geheel een echte smaakboost geeft.",
     "category": [
       "Koken",
@@ -206,11 +262,11 @@
     }
   },
   {
-    "id": "play7:1798269600000:1mlb9yk",
+    "id": "play7:1798272300000:1mlb9yk",
     "channel": "play7",
     "title": "Unwrapping Christmas: Lily's Destiny",
-    "start": 1798269600000,
-    "end": 1798275600000,
+    "start": 1798272300000,
+    "end": 1798277700000,
     "description": "Terwijl de verantwoordelijkheden zich tijdens de feestdagen opstapelen, accepteert winkeleigenaar Lily gretig een afspraakje met een knappe lokale makelaar. Maar zal hij degene zijn die haar hart verovert?",
     "category": [
       "Film",
@@ -236,11 +292,11 @@
     }
   },
   {
-    "id": "play7:1798275600000:ssd6yz",
+    "id": "play7:1798277700000:ssd6yz",
     "channel": "play7",
     "title": "Honey's Christmas Wish",
-    "start": 1798275600000,
-    "end": 1798281600000,
+    "start": 1798277700000,
+    "end": 1798283400000,
     "description": "Mysterieuze kerstcadeaus bij Honey's Guesthouse leiden Brittany naar een onverwachte romance, terwijl ze de identiteit van de geheime gever ontdekt.",
     "category": [
       "Film",
@@ -266,11 +322,11 @@
     }
   },
   {
-    "id": "play7:1798281600000:ruzwgb",
+    "id": "play7:1798283400000:ruzwgb",
     "channel": "play7",
     "title": "Designing Christmas",
-    "start": 1798281600000,
-    "end": 1798287600000,
+    "start": 1798283400000,
+    "end": 1798289100000,
     "description": "Stella heeft de afgelopen zes jaar met Pablo samengewerkt als medepresentator van een programma over huis renovatie. Nu ze nauwer samenwerken dan ooit tevoren, krijgt ze ingewikkelde en onuitgesproken gevoelens. Deze kunnen alles in gevaar brengen.",
     "category": [
       "Film",
@@ -296,11 +352,11 @@
     }
   },
   {
-    "id": "play7:1798287600000:ssd6yz",
+    "id": "play7:1798289100000:ssd6yz",
     "channel": "play7",
     "title": "Honey's Christmas Wish",
-    "start": 1798287600000,
-    "end": 1798294200000,
+    "start": 1798289100000,
+    "end": 1798295100000,
     "description": "Mysterieuze kerstcadeaus bij Honey's Guesthouse leiden Brittany naar een onverwachte romance, terwijl ze de identiteit van de geheime gever ontdekt.",
     "category": [
       "Film",
@@ -326,11 +382,11 @@
     }
   },
   {
-    "id": "play7:1798294200000:gswogl",
+    "id": "play7:1798295100000:gswogl",
     "channel": "play7",
     "title": "Merry Memories",
-    "start": 1798294200000,
-    "end": 1798300500000,
+    "start": 1798295100000,
+    "end": 1798300800000,
     "description": "Michaela helpt haar neefje een kerstplakboek te maken voor zijn moeder, die in het buitenland gestationeerd is. Hiervoor werkt ze samen met zijn leraar Bryan. Hun onverwachte romance bewijst dat de liefde de allermooiste thuiskomst kan zijn.",
     "category": [
       "Film",
@@ -356,10 +412,10 @@
     }
   },
   {
-    "id": "play7:1798300500000:n78knh",
+    "id": "play7:1798300800000:n78knh",
     "channel": "play7",
     "title": "Sincerely, Truly Christmas",
-    "start": 1798300500000,
+    "start": 1798300800000,
     "end": 1798307400000,
     "description": "Christina wenst dat iedereen eens eerlijk vertelt wat ze echt willen voor kerst. De wens komt uit.",
     "category": [
@@ -450,7 +506,7 @@
     "channel": "play7",
     "title": "A Not So Royal Christmas",
     "start": 1798320000000,
-    "end": 1798326600000,
+    "end": 1798326300000,
     "description": "Een roddeljournalist probeert een interview te krijgen met een teruggetrokken graaf. De koninklijke familie vraagt een tuinman zich voor te doen als de graaf, aangezien de echte graaf jaren geleden is verdwenen.",
     "category": [
       "Film",

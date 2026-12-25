@@ -58,7 +58,7 @@
     "channel": "vtm4",
     "title": "Willy",
     "start": 1798264800000,
-    "end": 1798291500000,
+    "end": 1798275600000,
     "description": "De Willy-dj's zorgen voor de beste platen met de nodige rock-'n-roll.",
     "category": [
       "Muziek"
@@ -79,6 +79,54 @@
       "productionDate": null,
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F29111332~~2FSH055005000000"
+    }
+  },
+  {
+    "id": "vtm4:1798275600000:48zb9",
+    "channel": "vtm4",
+    "title": "Geen uitzending",
+    "start": 1798275600000,
+    "end": 1798286400000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:e09baa43879af40be67ad04c16fe3f58d84ced31",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "vtm4:1798286400000:48zb9",
+    "channel": "vtm4",
+    "title": "Geen uitzending",
+    "start": 1798286400000,
+    "end": 1798291500000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:f9a664a963e112e7fd095f147e5442e29b37dd29",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
@@ -142,41 +190,11 @@
     }
   },
   {
-    "id": "vtm4:1798298700000:1x35yt8",
-    "channel": "vtm4",
-    "title": "Escape From Alcatraz",
-    "start": 1798298700000,
-    "end": 1798306200000,
-    "description": "Frank Morris, een crimineel die bekend staat om het feit dat hij makkelijk ontsnapt, wordt vastgezet op Alcatraz en besluit dat hij daar niet wil blijven. Samen met twee broers maakt hij een ontsnappingsplan.",
-    "category": [
-      "Film",
-      "Thriller"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F3635~~2FMV015411990000%2Cimi%3A3a0b5c2206ae71667fb85f9168b9fdf92b170a60/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F3635~~2FMV015411990000,imi:3a0b5c2206ae71667fb85f9168b9fdf92b170a60",
-      "episodeName": null,
-      "genres": [
-        "Film",
-        "Thriller"
-      ],
-      "productionDate": "1979",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "vtm4:1798306200000:1kt63bh",
+    "id": "vtm4:1798298700000:1kt63bh",
     "channel": "vtm4",
     "title": "Caught on Dashcam Holiday Specials",
-    "start": 1798306200000,
-    "end": 1798309500000,
+    "start": 1798298700000,
+    "end": 1798302000000,
     "description": "Bereid je voor op een kerstige special vol clips van winterse afdalingen, wonderbaarlijke ontsnappingen en feestelijke actie vanuit alle hoeken van de wereld.",
     "category": [
       "Entertainment"
@@ -200,11 +218,11 @@
     }
   },
   {
-    "id": "vtm4:1798309500000:1kt63bh",
+    "id": "vtm4:1798302000000:1kt63bh",
     "channel": "vtm4",
     "title": "Caught on Dashcam Holiday Specials",
-    "start": 1798309500000,
-    "end": 1798313400000,
+    "start": 1798302000000,
+    "end": 1798305600000,
     "description": "Een feestelijk clipfestijn met knotsgekke uitglijders, vechtende kerstmannen, mislukte winterstunts, hartverwarmende kerstmomenten en een hilarische ontmoeting met een verliefde stier.",
     "category": [
       "Entertainment"
@@ -225,6 +243,36 @@
       "productionDate": "2022",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23569558~~2FSH054648720000"
+    }
+  },
+  {
+    "id": "vtm4:1798305600000:1x35yt8",
+    "channel": "vtm4",
+    "title": "Escape From Alcatraz",
+    "start": 1798305600000,
+    "end": 1798313400000,
+    "description": "Frank Morris, een crimineel die bekend staat om het feit dat hij makkelijk ontsnapt, wordt vastgezet op Alcatraz en besluit dat hij daar niet wil blijven. Samen met twee broers maakt hij een ontsnappingsplan.",
+    "category": [
+      "Film",
+      "Thriller"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F3635~~2FMV015411990000%2Cimi%3A3a0b5c2206ae71667fb85f9168b9fdf92b170a60/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F3635~~2FMV015411990000,imi:3a0b5c2206ae71667fb85f9168b9fdf92b170a60",
+      "episodeName": null,
+      "genres": [
+        "Film",
+        "Thriller"
+      ],
+      "productionDate": "1979",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

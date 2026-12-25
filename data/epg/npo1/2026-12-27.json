@@ -1,10 +1,10 @@
 [
   {
-    "id": "npo1:1798320300000:14toc77",
+    "id": "npo1:1798320600000:14toc77",
     "channel": "npo1",
     "title": "Golden Earring - One last night",
-    "start": 1798320300000,
-    "end": 1798329000000,
+    "start": 1798320600000,
+    "end": 1798329600000,
     "description": "De rockband Golden Earring neemt afscheid van het publiek.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/g/carrousel/golden-earring-one-last-night-808439882.jpg",
@@ -22,11 +22,11 @@
     }
   },
   {
-    "id": "npo1:1798329000000:153xciv",
+    "id": "npo1:1798329600000:153xciv",
     "channel": "npo1",
     "title": "Top 2000 a gogo",
-    "start": 1798329000000,
-    "end": 1798332900000,
+    "start": 1798329600000,
+    "end": 1798333500000,
     "description": "De Belgische seksuoloog Goedele Liekens vertelt wat ze op nummer 1 wil.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/t/carrousel/top-2000-a-gogo-808439942.jpg",
@@ -44,11 +44,11 @@
     }
   },
   {
-    "id": "npo1:1798332900000:1qmbii9",
+    "id": "npo1:1798333500000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798332900000,
-    "end": 1798333800000,
+    "start": 1798333500000,
+    "end": 1798334400000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -69,11 +69,11 @@
     }
   },
   {
-    "id": "npo1:1798333800000:1ccimmj",
+    "id": "npo1:1798334400000:1ccimmj",
     "channel": "npo1",
     "title": "Mindf*ck",
-    "start": 1798333800000,
-    "end": 1798336920000,
+    "start": 1798334400000,
+    "end": 1798337700000,
     "description": "In deze speciale kerstuitzending staan de illusies van Victor Mids volledig in het teken van de feestdagen.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/m/carrousel/mindf-ck-813571612.jpg",
@@ -91,11 +91,11 @@
     }
   },
   {
-    "id": "npo1:1798336920000:1qmbii9",
+    "id": "npo1:1798337700000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798336920000,
-    "end": 1798337700000,
+    "start": 1798337700000,
+    "end": 1798338300000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -116,10 +116,10 @@
     }
   },
   {
-    "id": "npo1:1798337700000:1qmbii9",
+    "id": "npo1:1798338300000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798337700000,
+    "start": 1798338300000,
     "end": 1798347900000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
@@ -348,7 +348,7 @@
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798365600000,
-    "end": 1798374600000,
+    "end": 1798369200000,
     "description": "De sprinters en de allrounders schaatsen om de Nederlandse kampioenschappen in Thialf.",
     "category": [
       "Sport"
@@ -370,11 +370,59 @@
     }
   },
   {
+    "id": "npo1:1798369200000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798369200000,
+    "end": 1798369500000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-809249632.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798369500000:1h2jqyt",
+    "channel": "npo1",
+    "title": "Studio sport live",
+    "start": 1798369500000,
+    "end": 1798374600000,
+    "description": "Livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/studio-sport-live-816107292.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "sport"
+      ]
+    }
+  },
+  {
     "id": "npo1:1798374600000:f10ll2",
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798374600000,
-    "end": 1798377900000,
+    "end": 1798376400000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
       "Sport"
@@ -390,6 +438,55 @@
       "labels": [
         "program",
         "live",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798376400000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798376400000,
+    "end": 1798376700000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-809249632.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798376700000:1h2jqyt",
+    "channel": "npo1",
+    "title": "Studio sport live",
+    "start": 1798376700000,
+    "end": 1798377900000,
+    "description": "Livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/studio-sport-live-816107292.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "sport"
       ]
     }
@@ -449,7 +546,7 @@
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798385700000,
-    "end": 1798390800000,
+    "end": 1798387500000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
       "Sport"
@@ -465,6 +562,54 @@
       "labels": [
         "program",
         "live",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798387500000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798387500000,
+    "end": 1798387800000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798387800000:1h2jqyt",
+    "channel": "npo1",
+    "title": "Studio sport live",
+    "start": 1798387800000,
+    "end": 1798390800000,
+    "description": "Livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/studio-sport-live-816107292.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "sport"
       ]
     }
@@ -593,7 +738,7 @@
     "channel": "npo1",
     "title": "Top 2000 a gogo",
     "start": 1798402800000,
-    "end": 1798407000000,
+    "end": 1798407300000,
     "description": "Presentator Sosha Duysker en zangeres Shary-An spelen de quiz.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/t/carrousel/top-2000-a-gogo-808439942.jpg",
@@ -608,11 +753,11 @@
     }
   },
   {
-    "id": "npo1:1798407000000:122atfg",
+    "id": "npo1:1798407300000:122atfg",
     "channel": "npo1",
     "title": "Uit het leven 2026",
-    "start": 1798407000000,
-    "end": 1798410300000,
+    "start": 1798407300000,
+    "end": 1798410600000,
     "description": "Voor het derde jaar op rij presenteert Dione de Graaff Uit het Leven, een eerbetoon aan de overledenen van het...",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/u/carrousel/uithetlevenmetdionedegraaff2026.jpg",
@@ -630,11 +775,11 @@
     }
   },
   {
-    "id": "npo1:1798410300000:1qmbii9",
+    "id": "npo1:1798410600000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798410300000,
-    "end": 1798410600000,
+    "start": 1798410600000,
+    "end": 1798410900000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -645,20 +790,22 @@
     "season": null,
     "episode": null,
     "actors": [],
-    "live": false,
+    "live": true,
     "meta": {
       "labels": [
         "program",
-        "actueel"
+        "live",
+        "actueel",
+        "rerun"
       ]
     }
   },
   {
-    "id": "npo1:1798410600000:153xciv",
+    "id": "npo1:1798410900000:153xciv",
     "channel": "npo1",
     "title": "Top 2000 a gogo",
-    "start": 1798410600000,
-    "end": 1798414740000,
+    "start": 1798410900000,
+    "end": 1798415100000,
     "description": "Presentator Sosha Duysker en zangeres Shary-An spelen de quiz.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/t/carrousel/top-2000-a-gogo-808439942.jpg",

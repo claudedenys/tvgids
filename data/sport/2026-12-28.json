@@ -345,6 +345,29 @@
     ]
   },
   {
+    "id": "sport:playsports-golf:1798412400000:brfzum",
+    "externalId": null,
+    "title": "WTGL Golf League",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798412400000,
+    "end": 1798419600000,
+    "status": "aankomend",
+    "description": "Verslag van de WTGL Golf League, een innovatieve indoor golfcompetitie. Het combineert traditionele golfelementen met moderne technologie en entertainment. De wedstrijden worden gespeeld in een speciaal ontworpen arena.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
     "id": "sport:playsports-golf:1798419600000:u5yv5e",
     "externalId": null,
     "title": "ISPS HANDA Women's Scottish Open: Dag 4",
@@ -1354,29 +1377,6 @@
     ],
     "channelIds": [
       "playsports4"
-    ]
-  },
-  {
-    "id": "sport:match:1798412400000:finale, game 3: new york golf club - motor city golf club",
-    "externalId": null,
-    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
-    "home": "Finale, Game 3: New York Golf Club",
-    "away": "Motor City Golf Club",
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798412400000,
-    "end": 1798419600000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
     ]
   },
   {

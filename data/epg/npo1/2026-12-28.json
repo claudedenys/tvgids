@@ -1,10 +1,10 @@
 [
   {
-    "id": "npo1:1798410600000:153xciv",
+    "id": "npo1:1798410900000:153xciv",
     "channel": "npo1",
     "title": "Top 2000 a gogo",
-    "start": 1798410600000,
-    "end": 1798414740000,
+    "start": 1798410900000,
+    "end": 1798415100000,
     "description": "Presentator Sosha Duysker en zangeres Shary-An spelen de quiz.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/t/carrousel/top-2000-a-gogo-808439942.jpg",
@@ -22,36 +22,37 @@
     }
   },
   {
-    "id": "npo1:1798414740000:1qmbii9",
+    "id": "npo1:1798415100000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798414740000,
-    "end": 1798415400000,
+    "start": 1798415100000,
+    "end": 1798416000000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-809249632.jpg",
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
     "episode": null,
     "actors": [],
-    "live": false,
+    "live": true,
     "meta": {
       "labels": [
         "program",
+        "live",
         "actueel",
         "rerun"
       ]
     }
   },
   {
-    "id": "npo1:1798415400000:1kvpyp1",
+    "id": "npo1:1798416000000:1kvpyp1",
     "channel": "npo1",
     "title": "Sportjaar 2026",
-    "start": 1798415400000,
-    "end": 1798418100000,
+    "start": 1798416000000,
+    "end": 1798418700000,
     "description": "Een terugblik op de mooiste, meest bijzondere en spraakmakende momenten uit het sportjaar 2026.",
     "category": [
       "Sport"
@@ -72,11 +73,11 @@
     }
   },
   {
-    "id": "npo1:1798418100000:122atfg",
+    "id": "npo1:1798418700000:122atfg",
     "channel": "npo1",
     "title": "Uit het leven 2026",
-    "start": 1798418100000,
-    "end": 1798421700000,
+    "start": 1798418700000,
+    "end": 1798422300000,
     "description": "Eerbetoon aan de nalatenschap en betekenis van bekende en minder bekende personen die in 2026 zijn overleden.",
     "category": [],
     "image": "https://tvgidsassets.nl/v397/upload/l/carrousel/la-noche-en-24-horas-809294532.jpg",
@@ -94,11 +95,37 @@
     }
   },
   {
-    "id": "npo1:1798421700000:1qmbii9",
+    "id": "npo1:1798422300000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798421700000,
-    "end": 1798422300000,
+    "start": 1798422300000,
+    "end": 1798422900000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": true,
+    "meta": {
+      "labels": [
+        "program",
+        "live",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798422900000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798422900000,
+    "end": 1798433700000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -113,32 +140,6 @@
     "meta": {
       "labels": [
         "program",
-        "actueel",
-        "rerun"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1798422300000:1qmbii9",
-    "channel": "npo1",
-    "title": "NOS Journaal",
-    "start": 1798422300000,
-    "end": 1798433700000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
-    "category": [
-      "Actueel"
-    ],
-    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-809249632.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": true,
-    "meta": {
-      "labels": [
-        "program",
-        "live",
         "actueel",
         "rerun"
       ]
@@ -295,7 +296,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798437600000,
-    "end": 1798438200000,
+    "end": 1798438500000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -315,11 +316,11 @@
     }
   },
   {
-    "id": "npo1:1798438200000:1qmbii9",
+    "id": "npo1:1798438500000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798438200000,
-    "end": 1798438800000,
+    "start": 1798438500000,
+    "end": 1798439100000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -340,11 +341,11 @@
     }
   },
   {
-    "id": "npo1:1798438800000:1qmbii9",
+    "id": "npo1:1798439100000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798438800000,
-    "end": 1798439400000,
+    "start": 1798439100000,
+    "end": 1798439700000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -365,11 +366,11 @@
     }
   },
   {
-    "id": "npo1:1798439400000:1qmbii9",
+    "id": "npo1:1798439700000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798439400000,
-    "end": 1798440000000,
+    "start": 1798439700000,
+    "end": 1798440300000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -390,10 +391,10 @@
     }
   },
   {
-    "id": "npo1:1798440000000:1qmbii9",
+    "id": "npo1:1798440300000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798440000000,
+    "start": 1798440300000,
     "end": 1798441200000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
@@ -660,7 +661,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798449000000,
-    "end": 1798449600000,
+    "end": 1798449900000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -681,10 +682,10 @@
     }
   },
   {
-    "id": "npo1:1798449600000:f10ll2",
+    "id": "npo1:1798449900000:f10ll2",
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
-    "start": 1798449600000,
+    "start": 1798449900000,
     "end": 1798453800000,
     "description": "Met livebeelden en/of samenvattingen van de belangrijkste sportwedstrijden en -evenementen van de dag.",
     "category": [
@@ -710,7 +711,7 @@
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798453800000,
-    "end": 1798457100000,
+    "end": 1798456200000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
       "Sport"
@@ -731,10 +732,58 @@
     }
   },
   {
-    "id": "npo1:1798457100000:f10ll2",
+    "id": "npo1:1798456200000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798456200000,
+    "end": 1798456500000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798456500000:f10ll2",
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
-    "start": 1798457100000,
+    "start": 1798456500000,
+    "end": 1798458300000,
+    "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/schaatsen-nk-allround-en-sprint-816107142.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798458300000:f10ll2",
+    "channel": "npo1",
+    "title": "Schaatsen: NK allround en sprint",
+    "start": 1798458300000,
     "end": 1798460400000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
@@ -760,7 +809,7 @@
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798460400000,
-    "end": 1798463400000,
+    "end": 1798462800000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
       "Sport"
@@ -781,10 +830,58 @@
     }
   },
   {
+    "id": "npo1:1798462800000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798462800000,
+    "end": 1798463400000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
     "id": "npo1:1798463400000:f10ll2",
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798463400000,
+    "end": 1798464900000,
+    "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/schaatsen-nk-allround-en-sprint-816107142.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798464900000:f10ll2",
+    "channel": "npo1",
+    "title": "Schaatsen: NK allround en sprint",
+    "start": 1798464900000,
     "end": 1798467000000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
@@ -835,7 +932,7 @@
     "channel": "npo1",
     "title": "Schaatsen: NK allround en sprint",
     "start": 1798470900000,
-    "end": 1798477200000,
+    "end": 1798472700000,
     "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
     "category": [
       "Sport"
@@ -851,6 +948,54 @@
       "labels": [
         "program",
         "live",
+        "sport"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798472700000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798472700000,
+    "end": 1798473000000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/n/carrousel/nos-journaal-816107382.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798473000000:f10ll2",
+    "channel": "npo1",
+    "title": "Schaatsen: NK allround en sprint",
+    "start": 1798473000000,
+    "end": 1798477200000,
+    "description": "Verslag van schaatsen: Nederlands kampioenschap allround en sprint in Thialf, Heerenveen.",
+    "category": [
+      "Sport"
+    ],
+    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/schaatsen-nk-allround-en-sprint-816107142.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "sport"
       ]
     }
@@ -908,7 +1053,7 @@
     "channel": "npo1",
     "title": "EenVandaag",
     "start": 1798479000000,
-    "end": 1798481100000,
+    "end": 1798480800000,
     "description": "Het laatste nieuws en achtergronden uit binnen- en buitenland.",
     "category": [
       "Actueel"
@@ -928,10 +1073,10 @@
     }
   },
   {
-    "id": "npo1:1798481100000:1f7l3c7",
+    "id": "npo1:1798480800000:1f7l3c7",
     "channel": "npo1",
     "title": "Een huis vol",
-    "start": 1798481100000,
+    "start": 1798480800000,
     "end": 1798484400000,
     "description": "Familie De Lange is weer van de partij.",
     "category": [],

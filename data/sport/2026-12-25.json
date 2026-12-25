@@ -9,7 +9,7 @@
     "sport": null,
     "start": 1798157160000,
     "end": 1798179300000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -124,7 +124,7 @@
     "sport": null,
     "start": 1798153200000,
     "end": 1798174800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -147,7 +147,7 @@
     "sport": null,
     "start": 1798174800000,
     "end": 1798196400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -170,7 +170,7 @@
     "sport": null,
     "start": 1798196400000,
     "end": 1798218000000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -216,7 +216,7 @@
     "sport": null,
     "start": 1798164480000,
     "end": 1798179000000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -239,7 +239,7 @@
     "sport": "Voetbal",
     "start": 1798197900000,
     "end": 1798200900000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Joris Brys en Evert Winkelmans duiken in een opvallend verhaal uit de Belgische voetbalgeschiedenis en verzamelen de beste anekdotes van ooggetuigen.",
     "source": "epg",
     "platforms": [
@@ -262,7 +262,7 @@
     "sport": "Motorsport",
     "start": 1798156080000,
     "end": 1798163160000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanaf het Yas Marina Circuit op Yas Island, Abu Dhabi, Verenigde Arabische Emiraten.",
     "source": "epg",
     "platforms": [
@@ -285,7 +285,7 @@
     "sport": null,
     "start": 1798163160000,
     "end": 1798178400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -377,7 +377,7 @@
     "sport": null,
     "start": 1798153200000,
     "end": 1798174800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -400,7 +400,7 @@
     "sport": null,
     "start": 1798174800000,
     "end": 1798196400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -423,7 +423,7 @@
     "sport": null,
     "start": 1798196400000,
     "end": 1798218000000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "source": "epg",
     "platforms": [
@@ -460,6 +460,29 @@
     ]
   },
   {
+    "id": "sport:playsports-golf:1798160400000:brfzum",
+    "externalId": null,
+    "title": "WTGL Golf League",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798160400000,
+    "end": 1798167600000,
+    "status": "afgelopen",
+    "description": "Verslag van de WTGL Golf League, een innovatieve indoor golfcompetitie. Het combineert traditionele golfelementen met moderne technologie en entertainment. De wedstrijden worden gespeeld in een speciaal ontworpen arena.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
     "id": "sport:playsports-golf:1798167600000:yw0r97",
     "externalId": null,
     "title": "LINK Hong Kong Open",
@@ -469,7 +492,7 @@
     "sport": "Golf",
     "start": 1798167600000,
     "end": 1798171200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de LINK Hong Kong Open, gespeeld op de Hong Kong Golf Club in de Asian Tour.",
     "source": "epg",
     "platforms": [
@@ -492,7 +515,7 @@
     "sport": "Golf",
     "start": 1798171200000,
     "end": 1798174800000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van het Compliance Solutions Championship, gespeeld op de Korn Ferry Tour.",
     "source": "epg",
     "platforms": [
@@ -515,7 +538,7 @@
     "sport": "Golf",
     "start": 1798174800000,
     "end": 1798178400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Hoogtepunten van de PNC Championship 2026, gespeeld in de PGA Tour Champions.",
     "source": "epg",
     "platforms": [
@@ -538,7 +561,7 @@
     "sport": "Golf",
     "start": 1798178400000,
     "end": 1798189200000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de vierde en laatste dag van de KLM Open, gespeeld in Amsterdam, Nederland.",
     "source": "epg",
     "platforms": [
@@ -561,8 +584,31 @@
     "sport": "Golf",
     "start": 1798189200000,
     "end": 1798200000000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Verslag van de vierde en laatste dag van de FedEx St. Jude Championship, gespeeld in Memphis, Tennessee.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports Golf"
+    ],
+    "channels": [
+      "Play Sports Golf"
+    ],
+    "channelIds": [
+      "playsports-golf"
+    ]
+  },
+  {
+    "id": "sport:playsports-golf:1798200000000:brfzum",
+    "externalId": null,
+    "title": "WTGL Golf League",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Golf",
+    "start": 1798200000000,
+    "end": 1798207200000,
+    "status": "aankomend",
+    "description": "Verslag van de WTGL Golf League, een innovatieve indoor golfcompetitie. Het combineert traditionele golfelementen met moderne technologie en entertainment. De wedstrijden worden gespeeld in een speciaal ontworpen arena.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
@@ -768,7 +814,7 @@
     "sport": "Voetbal",
     "start": 1798150980000,
     "end": 1798157160000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -791,7 +837,7 @@
     "sport": "Voetbal",
     "start": 1798179300000,
     "end": 1798185540000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Etihad Stadium in Manchester, Engeland.",
     "source": "epg",
     "platforms": [
@@ -814,7 +860,7 @@
     "sport": "Voetbal",
     "start": 1798185540000,
     "end": 1798191540000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit Anfield in Liverpool, Merseyside, Engeland.",
     "source": "epg",
     "platforms": [
@@ -837,7 +883,7 @@
     "sport": "Voetbal",
     "start": 1798191540000,
     "end": 1798197780000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "source": "epg",
     "platforms": [
@@ -860,7 +906,7 @@
     "sport": "Voetbal",
     "start": 1798197780000,
     "end": 1798204020000,
-    "status": "aankomend",
+    "status": "live",
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "source": "epg",
     "platforms": [
@@ -998,7 +1044,7 @@
     "sport": "Voetbal",
     "start": 1798151520000,
     "end": 1798158060000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
     "platforms": [
@@ -1021,7 +1067,7 @@
     "sport": "Voetbal",
     "start": 1798158060000,
     "end": 1798164480000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd FC Groningen - Feyenoord uit de 16e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1044,7 +1090,7 @@
     "sport": "Voetbal",
     "start": 1798179000000,
     "end": 1798185300000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Feyenoord - FC Twente uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1067,7 +1113,7 @@
     "sport": "Voetbal",
     "start": 1798185300000,
     "end": 1798191600000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1090,7 +1136,7 @@
     "sport": "Voetbal",
     "start": 1798191600000,
     "end": 1798197900000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
@@ -1274,7 +1320,7 @@
     "sport": "Hockey",
     "start": 1798178400000,
     "end": 1798184340000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijden gespeeld in de FIH Hockey Pro League voor vrouwen.",
     "source": "epg",
     "platforms": [
@@ -1297,7 +1343,7 @@
     "sport": "Hockey",
     "start": 1798184340000,
     "end": 1798190700000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": null,
     "source": "epg",
     "platforms": [
@@ -1320,7 +1366,7 @@
     "sport": "Hockey",
     "start": 1798190700000,
     "end": 1798196760000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijden gespeeld in de FIH Hockey Pro League voor vrouwen.",
     "source": "epg",
     "platforms": [
@@ -1343,7 +1389,7 @@
     "sport": "Hockey",
     "start": 1798196760000,
     "end": 1798202160000,
-    "status": "aankomend",
+    "status": "live",
     "description": null,
     "source": "epg",
     "platforms": [
@@ -1435,54 +1481,8 @@
     "sport": "Golf",
     "start": 1798153200000,
     "end": 1798160400000,
-    "status": "aankomend",
+    "status": "afgelopen",
     "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 2 van de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:match:1798160400000:finale, game 3: new york golf club - motor city golf club",
-    "externalId": null,
-    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
-    "home": "Finale, Game 3: New York Golf Club",
-    "away": "Motor City Golf Club",
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798160400000,
-    "end": 1798167600000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports Golf"
-    ],
-    "channels": [
-      "Play Sports Golf"
-    ],
-    "channelIds": [
-      "playsports-golf"
-    ]
-  },
-  {
-    "id": "sport:match:1798200000000:finale, game 3: new york golf club - motor city golf club",
-    "externalId": null,
-    "title": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
-    "home": "Finale, Game 3: New York Golf Club",
-    "away": "Motor City Golf Club",
-    "competition": null,
-    "sport": "Golf",
-    "start": 1798200000000,
-    "end": 1798207200000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd New York Golf Club - Motor City Golf Club, gespeeld in game 3 van de finale van de WTGL Golf League.",
     "source": "epg",
     "platforms": [
       "Play Sports Golf"
