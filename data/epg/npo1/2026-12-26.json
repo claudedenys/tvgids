@@ -121,7 +121,7 @@
     "title": "NOS Journaal",
     "start": 1798252800000,
     "end": 1798265700000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "Met in deze uitzending: * Treinverkeer Zuid-Holland ontregeld * 40 jaar Wereldkerstcircus in Carré *...",
     "category": [
       "Actueel"
     ],
@@ -237,7 +237,7 @@
     "end": 1798283700000,
     "description": "Margôt Ros schittert als eerste vrouwelijke Scrooge.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/s/carrousel/scrooge-live-805572852.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -502,9 +502,9 @@
     "title": "Bökkers, leaven in de brouweri-je",
     "start": 1798308600000,
     "end": 1798311600000,
-    "description": "Het is tijd voor het grootste optreden van het jaar: de Zwarte Cross.",
+    "description": "Zanger en acteur Hendrik Jan B&ouml;kkers trekt zijn geluksonderbroek aan.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v397/upload/b/carrousel/bokkers-leaven-in-de-brouweri-je-810087222.jpg",
+    "image": "https://tvgidsassets.nl/v397/upload/b/carrousel/bokkers-leaven-in-de-brouweri-je-810087232.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -512,7 +512,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {
