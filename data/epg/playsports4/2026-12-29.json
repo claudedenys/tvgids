@@ -272,7 +272,7 @@
     "channel": "playsports4",
     "title": "Superprestige Veldrijden",
     "start": 1798569240000,
-    "end": 1798575960000,
+    "end": 1798575000000,
     "description": "Verslag van de races gereden in het Superprestige veldrijden.",
     "category": [
       "Sport",
@@ -295,6 +295,30 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F27079673~~2FSH054141920000"
+    }
+  },
+  {
+    "id": "playsports4:1798575000000:48zb9",
+    "channel": "playsports4",
+    "title": "Geen uitzending",
+    "start": 1798575000000,
+    "end": 1798575960000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:c591d0bd647bac4a2bffbb5ea0e856e8ba2af9e3",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {
