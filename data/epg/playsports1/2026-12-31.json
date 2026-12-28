@@ -1,10 +1,10 @@
 [
   {
-    "id": "playsports1:1798674780000:1prlzbg",
+    "id": "playsports1:1798675080000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798674780000,
-    "end": 1798681380000,
+    "start": 1798675080000,
+    "end": 1798681800000,
     "description": "Vanuit het Stadium of Light in Sunderland, Engeland.",
     "category": [
       "Sport",
@@ -30,10 +30,10 @@
     }
   },
   {
-    "id": "playsports1:1798681380000:xykime",
+    "id": "playsports1:1798681800000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1798681380000,
+    "start": 1798681800000,
     "end": 1798696800000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
@@ -272,7 +272,7 @@
     "channel": "playsports1",
     "title": "Premier League",
     "start": 1798740960000,
-    "end": 1798748160000,
+    "end": 1798747140000,
     "description": "Vanuit Old Trafford in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -295,6 +295,30 @@
       "productionDate": "2026",
       "isSportsTeamEvent": true,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1798747140000:48zb9",
+    "channel": "playsports1",
+    "title": "Geen uitzending",
+    "start": 1798747140000,
+    "end": 1798748160000,
+    "description": null,
+    "category": [],
+    "image": null,
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:0c4aa9d9402ddcff5091d5c9d40ecb6e34709104",
+      "episodeName": null,
+      "genres": [],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
     }
   },
   {

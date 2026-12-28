@@ -34,7 +34,7 @@
     "channel": "playsports1",
     "title": "Play Sports",
     "start": 1798591620000,
-    "end": 1798610400000,
+    "end": 1798610100000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
@@ -58,11 +58,11 @@
     }
   },
   {
-    "id": "playsports1:1798610400000:1prlzbg",
+    "id": "playsports1:1798610100000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798610400000,
-    "end": 1798617000000,
+    "start": 1798610100000,
+    "end": 1798616400000,
     "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "category": [
       "Sport",
@@ -88,11 +88,11 @@
     }
   },
   {
-    "id": "playsports1:1798617000000:1prlzbg",
+    "id": "playsports1:1798616400000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798617000000,
-    "end": 1798623300000,
+    "start": 1798616400000,
+    "end": 1798622700000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -118,11 +118,11 @@
     }
   },
   {
-    "id": "playsports1:1798623300000:1prlzbg",
+    "id": "playsports1:1798622700000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798623300000,
-    "end": 1798629900000,
+    "start": 1798622700000,
+    "end": 1798629000000,
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "category": [
       "Sport",
@@ -148,11 +148,11 @@
     }
   },
   {
-    "id": "playsports1:1798629900000:11wg5yb",
+    "id": "playsports1:1798629000000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798629900000,
-    "end": 1798636200000,
+    "start": 1798629000000,
+    "end": 1798635300000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",
@@ -178,11 +178,11 @@
     }
   },
   {
-    "id": "playsports1:1798636200000:11wg5yb",
+    "id": "playsports1:1798635300000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798636200000,
-    "end": 1798642500000,
+    "start": 1798635300000,
+    "end": 1798641600000,
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
     "category": [
       "Sport",
@@ -208,11 +208,11 @@
     }
   },
   {
-    "id": "playsports1:1798642500000:11wg5yb",
+    "id": "playsports1:1798641600000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798642500000,
-    "end": 1798648980000,
+    "start": 1798641600000,
+    "end": 1798647900000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
@@ -238,11 +238,11 @@
     }
   },
   {
-    "id": "playsports1:1798648980000:1prlzbg",
+    "id": "playsports1:1798647900000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798648980000,
-    "end": 1798655400000,
+    "start": 1798647900000,
+    "end": 1798654320000,
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "category": [
       "Sport",
@@ -268,11 +268,11 @@
     }
   },
   {
-    "id": "playsports1:1798655400000:amnfa6",
+    "id": "playsports1:1798654320000:amnfa6",
     "channel": "playsports1",
     "title": "Premier League Review",
-    "start": 1798655400000,
-    "end": 1798658700000,
+    "start": 1798654320000,
+    "end": 1798657500000,
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "category": [
       "Sport",
@@ -295,6 +295,36 @@
       "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
+    }
+  },
+  {
+    "id": "playsports1:1798657500000:1dvjy1m",
+    "channel": "playsports1",
+    "title": "Meester Tacticus",
+    "start": 1798657500000,
+    "end": 1798658700000,
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005%2Cimi%3A8f6016e2b9541ed0227fe8ccfbce7a16dc08d340/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 86550000,
+    "episode": 2026122605,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005,imi:8f6016e2b9541ed0227fe8ccfbce7a16dc08d340",
+      "episodeName": "De offensieve puzzel van Man. United",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34022384~~2FSH065986550000"
     }
   },
   {
@@ -328,41 +358,41 @@
     }
   },
   {
-    "id": "playsports1:1798665900000:1dvjy1m",
+    "id": "playsports1:1798665900000:12mk2vp",
     "channel": "playsports1",
-    "title": "Meester Tacticus",
+    "title": "The Big Interview",
     "start": 1798665900000,
-    "end": 1798667100000,
-    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "end": 1798667400000,
+    "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
     "category": [
       "Sport",
-      "Voetbal"
+      "Interview"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005%2Cimi%3A8f6016e2b9541ed0227fe8ccfbce7a16dc08d340/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004%2Cimi%3A5e7f414dbffa06fb69bbea7cf273c17d63875cf0/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 86550000,
-    "episode": 2026122605,
+    "season": 63370000,
+    "episode": 2026121004,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34950737~~2FEP065986550005,imi:8f6016e2b9541ed0227fe8ccfbce7a16dc08d340",
-      "episodeName": "De offensieve puzzel van Man. United",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004,imi:5e7f414dbffa06fb69bbea7cf273c17d63875cf0",
+      "episodeName": "Senne Lammens",
       "genres": [
         "Sport",
-        "Voetbal"
+        "Interview"
       ],
       "productionDate": "2026",
       "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34022384~~2FSH065986550000"
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F9754235~~2FSH050563370000"
     }
   },
   {
-    "id": "playsports1:1798667100000:qjkkk5",
+    "id": "playsports1:1798667400000:qjkkk5",
     "channel": "playsports1",
     "title": "Premier League Stories",
-    "start": 1798667100000,
-    "end": 1798668600000,
+    "start": 1798667400000,
+    "end": 1798668900000,
     "description": "We gaan met Bruno Guimarães in gesprek om zijn opmerkelijke reis te volgen, van de straten van Brazilië tot het sterrendom in de Premier League bij Newcastle United.",
     "category": [
       "Docu",
@@ -388,11 +418,11 @@
     }
   },
   {
-    "id": "playsports1:1798668600000:11wg5yb",
+    "id": "playsports1:1798668900000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798668600000,
-    "end": 1798674780000,
+    "start": 1798668900000,
+    "end": 1798675080000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
