@@ -1,10 +1,10 @@
 [
   {
-    "id": "play4:1798586400000:1rmhpib",
+    "id": "play4:1798587000000:1rmhpib",
     "channel": "play4",
     "title": "De Expeditie: Groenland",
-    "start": 1798586400000,
-    "end": 1798590300000,
+    "start": 1798587000000,
+    "end": 1798591200000,
     "description": "Tijdens een hevige storm blaast een krachtige windstoot de kooktent weg. Zonder kookstellen kunnen de expeditieleden geen eten bereiden. Dit zou het einde van de expeditie kunnen betekenen.",
     "category": [
       "Docu",
@@ -30,11 +30,11 @@
     }
   },
   {
-    "id": "play4:1798590300000:h43suv",
+    "id": "play4:1798591200000:h43suv",
     "channel": "play4",
     "title": "Bockies Haardvuur",
-    "start": 1798590300000,
-    "end": 1798602600000,
+    "start": 1798591200000,
+    "end": 1798596900000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
@@ -48,6 +48,34 @@
     "live": false,
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:eb1918c89226171a9fd3f273ab4c56b29f6ed095",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play4:1798596900000:h43suv",
+    "channel": "play4",
+    "title": "Bockies Haardvuur",
+    "start": 1798596900000,
+    "end": 1798602600000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A341bdfe3c84a00a8427edf0dafc4c1cf44230793/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:341bdfe3c84a00a8427edf0dafc4c1cf44230793",
       "episodeName": null,
       "genres": [
         "Entertainment"

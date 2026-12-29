@@ -1,16 +1,16 @@
 [
   {
-    "id": "playsports1:1798761600000:11wg5yb",
+    "id": "playsports1:1798759320000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798761600000,
-    "end": 1798767840000,
+    "start": 1798759320000,
+    "end": 1798765560000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948%2Cimi%3A08f5ef0920837b8969f991d6be6a4297b85cb90b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948%2Cimi%3Aa6f651e51ebab226bb6fc6c04ac20d0cd574c4e0/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 48600000,
@@ -18,7 +18,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948,imi:08f5ef0920837b8969f991d6be6a4297b85cb90b",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33618810~~2FEP033948601948,imi:a6f651e51ebab226bb6fc6c04ac20d0cd574c4e0",
       "episodeName": "Bayern Munich - Werder Bremen",
       "genres": [
         "Sport",
@@ -30,16 +30,16 @@
     }
   },
   {
-    "id": "playsports1:1798767840000:xykime",
+    "id": "playsports1:1798765560000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1798767840000,
-    "end": 1798783200000,
+    "start": 1798765560000,
+    "end": 1798784100000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3Ac7ab37890e681d2f8282c9c1d4acb15ef79127cf/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A3600bc14b048db71f5146cf7e350253f845e10df/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +47,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:c7ab37890e681d2f8282c9c1d4acb15ef79127cf",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:3600bc14b048db71f5146cf7e350253f845e10df",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -58,35 +58,11 @@
     }
   },
   {
-    "id": "playsports1:1798783200000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798783200000,
-    "end": 1798784700000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:c83dc7f8c2810eb68725bc58856df236b75fe589",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1798784700000:1prlzbg",
+    "id": "playsports1:1798784100000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798784700000,
-    "end": 1798791000000,
+    "start": 1798784100000,
+    "end": 1798790280000,
     "description": "Vanuit het Villa Park in Birmingham, Engeland.",
     "category": [
       "Sport",
@@ -112,11 +88,11 @@
     }
   },
   {
-    "id": "playsports1:1798791000000:1prlzbg",
+    "id": "playsports1:1798790280000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798791000000,
-    "end": 1798797300000,
+    "start": 1798790280000,
+    "end": 1798796820000,
     "description": "Vanuit het St. James' Park in Newcastle upon Tyne, Engeland.",
     "category": [
       "Sport",
@@ -142,11 +118,11 @@
     }
   },
   {
-    "id": "playsports1:1798797300000:1prlzbg",
+    "id": "playsports1:1798796820000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798797300000,
-    "end": 1798803900000,
+    "start": 1798796820000,
+    "end": 1798803420000,
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "category": [
       "Sport",
@@ -172,11 +148,11 @@
     }
   },
   {
-    "id": "playsports1:1798803900000:11wg5yb",
+    "id": "playsports1:1798803420000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798803900000,
-    "end": 1798810200000,
+    "start": 1798803420000,
+    "end": 1798809720000,
     "description": "Vanuit de Arena AufSchalke in Gelsenkirchen, Duitsland.",
     "category": [
       "Sport",
@@ -202,11 +178,11 @@
     }
   },
   {
-    "id": "playsports1:1798810200000:11wg5yb",
+    "id": "playsports1:1798809720000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798810200000,
-    "end": 1798816500000,
+    "start": 1798809720000,
+    "end": 1798816020000,
     "description": "Vanuit het Leipzig Stadion in Leipzig, Duitsland.",
     "category": [
       "Sport",
@@ -232,11 +208,11 @@
     }
   },
   {
-    "id": "playsports1:1798816500000:11wg5yb",
+    "id": "playsports1:1798816020000:11wg5yb",
     "channel": "playsports1",
     "title": "Bundesliga",
-    "start": 1798816500000,
-    "end": 1798822800000,
+    "start": 1798816020000,
+    "end": 1798822320000,
     "description": "Vanuit de Fussball Arena München in München, Duitsland.",
     "category": [
       "Sport",
@@ -262,11 +238,11 @@
     }
   },
   {
-    "id": "playsports1:1798822800000:1prlzbg",
+    "id": "playsports1:1798822320000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798822800000,
-    "end": 1798828920000,
+    "start": 1798822320000,
+    "end": 1798828500000,
     "description": "Vanuit Old Trafford in Manchester, Engeland.",
     "category": [
       "Sport",
@@ -292,35 +268,11 @@
     }
   },
   {
-    "id": "playsports1:1798828920000:48zb9",
-    "channel": "playsports1",
-    "title": "Geen uitzending",
-    "start": 1798828920000,
-    "end": 1798830000000,
-    "description": null,
-    "category": [],
-    "image": null,
-    "icon": null,
-    "source": "telenet.tv",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F480440~~2FSH030038440000~~2Foffair,imi:3cb4bbda122d01c754c9685e15aae93fc7270398",
-      "episodeName": null,
-      "genres": [],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": null
-    }
-  },
-  {
-    "id": "playsports1:1798830000000:amnfa6",
+    "id": "playsports1:1798828500000:amnfa6",
     "channel": "playsports1",
     "title": "Premier League Review",
-    "start": 1798830000000,
-    "end": 1798833300000,
+    "start": 1798828500000,
+    "end": 1798831800000,
     "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
     "category": [
       "Sport",
@@ -343,6 +295,36 @@
       "productionDate": "2027",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
+    }
+  },
+  {
+    "id": "playsports1:1798831800000:12mk2vp",
+    "channel": "playsports1",
+    "title": "The Big Interview",
+    "start": 1798831800000,
+    "end": 1798833300000,
+    "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
+    "category": [
+      "Sport",
+      "Interview"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004%2Cimi%3A63de57da7280288d155a4cec59e3338334983f66/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 63370000,
+    "episode": 2026121004,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004,imi:63de57da7280288d155a4cec59e3338334983f66",
+      "episodeName": "Senne Lammens",
+      "genres": [
+        "Sport",
+        "Interview"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F9754235~~2FSH050563370000"
     }
   },
   {
