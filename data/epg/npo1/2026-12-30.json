@@ -74,7 +74,7 @@
     "title": "EenVandaag",
     "start": 1798593300000,
     "end": 1798595100000,
-    "description": "Het laatste nieuws en achtergronden uit binnen- en buitenland.",
+    "description": "Met in deze uitzending: * Woningnood oplossen?",
     "category": [
       "Actueel"
     ],
@@ -124,7 +124,7 @@
     "title": "NOS Journaal",
     "start": 1798596300000,
     "end": 1798606200000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
+    "description": "Met in deze uitzending: * Drie banken melden cyberproblemen * VN-Veiligheidsraad bijeen over Cuba *...",
     "category": [
       "Actueel"
     ],
@@ -757,31 +757,6 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798626900000,
-    "end": 1798627500000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
-    "category": [
-      "Actueel"
-    ],
-    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-810600162.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
-        "actueel",
-        "rerun"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1798627500000:1qmbii9",
-    "channel": "npo1",
-    "title": "NOS Journaal",
-    "start": 1798627500000,
     "end": 1798628400000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
@@ -886,7 +861,7 @@
     "category": [
       "Actueel"
     ],
-    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-810600162.jpg",
+    "image": null,
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1263,7 +1238,7 @@
     "title": "Sportjournaal",
     "start": 1798650900000,
     "end": 1798651800000,
-    "description": "Aandacht voor het laatste sportnieuws.",
+    "description": "<span class=\"label label--updated\">Update</span> Met in deze uitzending: * Schaatsen - reportage Gioya Lancee * Shorttrack - reportage Daan.....",
     "category": [
       "Sport"
     ],
@@ -1277,7 +1252,8 @@
     "meta": {
       "labels": [
         "program",
-        "sport"
+        "sport",
+        "updated"
       ]
     }
   },
@@ -1311,9 +1287,9 @@
     "title": "Een huis vol",
     "start": 1798653900000,
     "end": 1798657200000,
-    "description": "De familie Bal ontdekt tijdens hun huwelijksreis de stad van de liefde, en dat doen ze op de fiets.",
+    "description": "De Rotterdamse familie Vianen met zeven kinderen is dit seizoen aangehaakt bij Een Huis Vol.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/e/carrousel/een-huis-vol-813925122.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/d/carrousel/defamilievianenineenhuisvolkroncrvtip.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1323,7 +1299,8 @@
     "meta": {
       "labels": [
         "program",
-        "audiodescription"
+        "audiodescription",
+        "tip"
       ]
     }
   },
@@ -1424,9 +1401,9 @@
     "title": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
     "start": 1798667700000,
     "end": 1798670700000,
-    "description": "Sophie Hilbrand duikt in de geschiedenis van de oudejaarsconference, van Wim Kan in 1954 tot Claudia de Breij.",
+    "description": "Hoeveel is de oudejaarsconference veranderd in vergelijking met bijvoorbeeld dertig jaar geleden?",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/v/carrousel/van-kan-tot-claudia-de-traditie-van-de-oudejaarsconference-813456352.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/v/carrousel/vankantotclaudiametsophieenmarcmarie.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1434,7 +1411,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {

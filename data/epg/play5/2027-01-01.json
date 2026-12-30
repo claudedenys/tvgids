@@ -34,7 +34,7 @@
     "channel": "play5",
     "title": "NCIS",
     "start": 1798763700000,
-    "end": 1798767000000,
+    "end": 1798766400000,
     "description": "De dochter van secretaresse Sarah Porter is ontvoerd. Om haar te vinden werkt het NCIS-team samen met de FBI. Een oude jeugdvriendin van McGee, Special Agent Valerie Page, helpt het team met geavanceerde tactieken.",
     "category": [
       "Misdaaddrama",
@@ -60,16 +60,16 @@
     }
   },
   {
-    "id": "play5:1798767000000:h43suv",
+    "id": "play5:1798766400000:h43suv",
     "channel": "play5",
     "title": "Bockies Haardvuur",
-    "start": 1798767000000,
-    "end": 1798782000000,
+    "start": 1798766400000,
+    "end": 1798772100000,
     "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
     "category": [
       "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A2716071cf152d3043d649037bbb59ae60b8bb86a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3Ab0d1830451e9c5af84ff4a5fe79764d530f146b1/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -77,7 +77,63 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:2716071cf152d3043d649037bbb59ae60b8bb86a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:b0d1830451e9c5af84ff4a5fe79764d530f146b1",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1798772100000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1798772100000,
+    "end": 1798776000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A041314ea9ebbcdb56e2b2cbff86e1d128a01c973/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:041314ea9ebbcdb56e2b2cbff86e1d128a01c973",
+      "episodeName": null,
+      "genres": [
+        "Entertainment"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "play5:1798776000000:h43suv",
+    "channel": "play5",
+    "title": "Bockies Haardvuur",
+    "start": 1798776000000,
+    "end": 1798782000000,
+    "description": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen.",
+    "category": [
+      "Entertainment"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial%2Cimi%3A35407b21dc0e0527fe25f9b93f9fc823faf4ef03/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34730911~~2FSH067391310000~~2Fspecial,imi:35407b21dc0e0527fe25f9b93f9fc823faf4ef03",
       "episodeName": null,
       "genres": [
         "Entertainment"

@@ -4,7 +4,7 @@
     "channel": "rtl4",
     "title": "De nationale Oud & Nieuw klok",
     "start": 1798757700000,
-    "end": 1798758600000,
+    "end": 1798758780000,
     "description": "Live vanuit het hart van Amsterdam wordt er afgeteld naar 2027.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/d/carrousel/de-nationale-oud-nieuw-klok-810630302.jpg",
@@ -19,10 +19,10 @@
     }
   },
   {
-    "id": "rtl4:1798758600000:fiuk91",
+    "id": "rtl4:1798758780000:fiuk91",
     "channel": "rtl4",
     "title": "Vrienden van Amstel Live 2026",
-    "start": 1798758600000,
+    "start": 1798758780000,
     "end": 1798766100000,
     "description": "Compilatie van de Vrienden van Amstel Live 2026.",
     "category": [],
@@ -45,7 +45,7 @@
     "channel": "rtl4",
     "title": "Teleshop 4: Tommy teleshopping",
     "start": 1798765500000,
-    "end": 1798779600000,
+    "end": 1798779420000,
     "description": "Homeshoppingprogramma.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/t/carrousel/teleshop-4-tommy-teleshopping-808434232.jpg",
@@ -883,9 +883,9 @@
     "title": "Welmoed",
     "start": 1798836600000,
     "end": 1798839900000,
-    "description": "Talkshow met Welmoed Sijtsma over politiek, de actualiteit en met persoonlijke verhalen die je bijblijven.",
+    "description": "Welmoed Sijtsma neemt het stokje over van Renze Klamer en begint aan haar talkshowavontuur op RTL 4, met haar eigen...",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/w/carrousel/welmoed-817145662.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/s/carrousel/StartWelmoedRTL4.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -893,7 +893,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "tip"
+      ]
     }
   },
   {

@@ -1,10 +1,10 @@
 [
   {
-    "id": "sbs6:1798669800000:1ddldj5",
+    "id": "sbs6:1798669620000:1ddldj5",
     "channel": "sbs6",
     "title": "De bondgenoten",
-    "start": 1798669800000,
-    "end": 1798672800000,
+    "start": 1798669620000,
+    "end": 1798672680000,
     "description": "De deelnemers spelen een groepsopdracht maar komen er niet samen uit wat ze met de prijs moeten doen: opmaken of...",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/d/carrousel/de-bondgenoten-809314842.jpg",
@@ -22,11 +22,11 @@
     }
   },
   {
-    "id": "sbs6:1798672800000:16r3jxd",
+    "id": "sbs6:1798672680000:16r3jxd",
     "channel": "sbs6",
     "title": "Shownieuws",
-    "start": 1798672800000,
-    "end": 1798674300000,
+    "start": 1798672680000,
+    "end": 1798674060000,
     "description": "Het laatste nieuws uit de wereld van showbizz en entertainment.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/s/carrousel/shownieuws-809314932.jpg",
@@ -44,10 +44,10 @@
     }
   },
   {
-    "id": "sbs6:1798674300000:1k6yy12",
+    "id": "sbs6:1798674060000:1k6yy12",
     "channel": "sbs6",
     "title": "Hart van Nederland",
-    "start": 1798674300000,
+    "start": 1798674060000,
     "end": 1798693200000,
     "description": "'Waar praat Nederland vandaag over?",
     "category": [
@@ -502,7 +502,7 @@
     "channel": "sbs6",
     "title": "Nieuws van de dag",
     "start": 1798713000000,
-    "end": 1798716000000,
+    "end": 1798715700000,
     "description": "Opinie- en actualiteitenprogramma waarin verslaggevers en opiniemakers van De Telegraaf en 'Hart van Nederland' het...",
     "category": [
       "Actueel"
@@ -518,6 +518,28 @@
       "labels": [
         "program",
         "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "sbs6:1798715700000:vg1ir",
+    "channel": "sbs6",
+    "title": "Man bijt hond",
+    "start": 1798715700000,
+    "end": 1798716000000,
+    "description": "'Man bijt hond' brengt alledaags nieuws en laat zien wat Nederland bezighoudt.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v398/upload/m/carrousel/man-bijt-hond-817502672.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
         "rerun"
       ]
     }
@@ -705,7 +727,7 @@
     "title": "De bondgenoten",
     "start": 1798741800000,
     "end": 1798745400000,
-    "description": "Een maand lang hebben de bondgenoten elkaar nodig om kans te maken op honderdduizend euro.",
+    "description": "De deelnemers moeten voor een verdienopdracht een snelle rekensom maken.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/d/carrousel/de-bondgenoten-809314842.jpg",
     "icon": null,

@@ -700,7 +700,7 @@
     "channel": "vtm",
     "title": "Het Weer",
     "start": 1798720200000,
-    "end": 1798720800000,
+    "end": 1798720500000,
     "description": "Blik op het weer in Vlaanderen en daarbuiten.",
     "category": [
       "Weer"
@@ -724,11 +724,11 @@
     }
   },
   {
-    "id": "vtm:1798720800000:16mtysc",
+    "id": "vtm:1798720500000:16mtysc",
     "channel": "vtm",
     "title": "Familie",
-    "start": 1798720800000,
-    "end": 1798722900000,
+    "start": 1798720500000,
+    "end": 1798722600000,
     "description": "Quintens schuldgevoel blijft hem parten spelen. Hanne en Jan proberen een manier te bedenken om hem op te beuren. Véronique zit met veel onbeantwoorde vragen over Lars.",
     "category": [
       "Dramaserie",
@@ -754,11 +754,11 @@
     }
   },
   {
-    "id": "vtm:1798722900000:1hc6pms",
+    "id": "vtm:1798722600000:1hc6pms",
     "channel": "vtm",
     "title": "Wittekerke",
-    "start": 1798722900000,
-    "end": 1798727700000,
+    "start": 1798722600000,
+    "end": 1798726800000,
     "description": "Geert vraagt Georges om met Felicia, de vrouw van Tuur, te praten, maar zij weigert hulp. Bart ontdekt dat zijn auto gestolen is en vertelt dit aan Bob. Ondertussen stelt Ruytjens voor Simons dagboek over zijn ziekte te publiceren.",
     "category": [
       "Dramaserie",
@@ -784,11 +784,41 @@
     }
   },
   {
-    "id": "vtm:1798727700000:ykm3bi",
+    "id": "vtm:1798726800000:lm0wc0",
+    "channel": "vtm",
+    "title": "America's Funniest Home Videos",
+    "start": 1798726800000,
+    "end": 1798728000000,
+    "description": "Amerikaanse show rond grappige, waargebeurde videobeelden, ingestuurd door de kijkers. Elke week kan het studiopubliek aangeven welke clip zij het grappigst vinden.",
+    "category": [
+      "Reality",
+      "Comedy"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F184249~~2FSH032754760000~~2F597921388%2Cimi%3A781257455a468b98b4d55d9588957a0cd6b1f794/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 54760000,
+    "episode": 597921388,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F184249~~2FSH032754760000~~2F597921388,imi:781257455a468b98b4d55d9588957a0cd6b1f794",
+      "episodeName": null,
+      "genres": [
+        "Reality",
+        "Comedy"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F23d499dc-3bb4-4f13-bf32-2deb42a4a973"
+    }
+  },
+  {
+    "id": "vtm:1798728000000:ykm3bi",
     "channel": "vtm",
     "title": "Lisa",
-    "start": 1798727700000,
-    "end": 1798729500000,
+    "start": 1798728000000,
+    "end": 1798730100000,
     "description": "Katja confronteert Dorine en Gert met wat ze gezien heeft. Ze eist in ruil voor haar zwijgen dat Jonas CEO wordt van Massa. Renée rouwt om Mark, en omringt zich met zijn spullen.",
     "category": [
       "Dramaserie",
@@ -814,10 +844,10 @@
     }
   },
   {
-    "id": "vtm:1798729500000:xg2buj",
+    "id": "vtm:1798730100000:xg2buj",
     "channel": "vtm",
     "title": "Vrederechters",
-    "start": 1798729500000,
+    "start": 1798730100000,
     "end": 1798733700000,
     "description": "Vrederechter Katrien Demeestere belandt in verhitte conflicten: een kraaiende haan verdeelt de straat, een ontsnapte slang zorgt voor paniek en een huurder verdedigt zich fel tegen zware verwijten. Waar komt er toch nog beweging in de zaak?",
     "category": [
@@ -846,7 +876,7 @@
     "channel": "vtm",
     "title": "Spoed",
     "start": 1798733700000,
-    "end": 1798737300000,
+    "end": 1798737600000,
     "description": "Na een lange werkdag komen zes mensen in de bedrijfslift vast te zitten. Pas de volgende ochtend komt er hulp van directeur Walter Verhaeren. Hij schakelt direct de hulpdiensten in, maar intussen heeft een van de werknemers een hartaanval gekregen.",
     "category": [
       "Dramaserie",
@@ -872,10 +902,10 @@
     }
   },
   {
-    "id": "vtm:1798737300000:1yzzth5",
+    "id": "vtm:1798737600000:1yzzth5",
     "channel": "vtm",
     "title": "Single Bells",
-    "start": 1798737300000,
+    "start": 1798737600000,
     "end": 1798740000000,
     "description": "Op oudejaarsavond vreest Mina dat Patrick zijn belofte breekt. Bonnie overwint haar plankenkoorts met Thomas' hulp, terwijl Roel na het lezen van Patricks brief beseft dat hij anders is dan zijn vader en toch kinderen wil.",
     "category": [
@@ -992,7 +1022,7 @@
     "channel": "vtm",
     "title": "Home Alone 2: Lost in New York",
     "start": 1798745700000,
-    "end": 1798753800000,
+    "end": 1798753500000,
     "description": "De kleine Kevin zou de kerstvakantie met zijn ouders in Miami doorbrengen, maar de jongen stapt op het verkeerde vliegtuig en landt in New York. Hij weet niet echt hoe hij het moet redden in deze grote stad. Gelukkig heeft hij de kredietkaart van zijn vader op zak die onmiddellijk heel wat deuren opent. Zo neemt hij een kamer in het peperdure Plaza Hotel. De twee inbrekers Harry en Marv hebben toevallig ook hun werkterrein naar de Big Apple verlegd.",
     "category": [
       "Kids",
@@ -1018,10 +1048,10 @@
     }
   },
   {
-    "id": "vtm:1798753800000:swwoo2",
+    "id": "vtm:1798753500000:swwoo2",
     "channel": "vtm",
     "title": "Happy New Year",
-    "start": 1798753800000,
+    "start": 1798753500000,
     "end": 1798757100000,
     "description": "Ruben Van Gucht en Ingeborg blikken samen met bekende gasten terug op 2026 en vooruit naar 2027. Op het feestmenu: opvallende fragmenten, spelletjes, grappige anekdotes en livemuziek. Met onder anderen Jens Dendoncker, Dina Tersago en Aaron Blommaert.",
     "category": [

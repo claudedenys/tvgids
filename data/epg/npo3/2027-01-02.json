@@ -1,32 +1,88 @@
 [
   {
-    "id": "npo3:1798844400000:103yziw",
+    "id": "npo3:1798848000000:3ry3dj",
     "channel": "npo3",
-    "title": "Serious Request",
-    "start": 1798844400000,
-    "end": 1798866000000,
-    "description": "Jaarlijks terugkerende actie van 3FM waarbij geld wordt ingezameld voor diverse goede doelen.",
+    "title": "Sluipschutters",
+    "start": 1798848000000,
+    "end": 1798849800000,
+    "description": "Van markt tot manege, van speedboot tot catwalk, van sauna tot sekspaleis. De Sluipschutters verplaatsen zich in moordend tempo. Als poppendokter, lijkschouwer, lifeguard, vechtsportleraar, graafmachinist of naaktloper.",
     "category": [
-      "Actua",
-      "Goede doelen"
+      "Comedy",
+      "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F18157073~~2FEP028417790004%2Cimi%3A0420d9257b7e9a000bbf48e38c952ac60ed3910d/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F18524752~~2FEP021727170025%2Cimi%3Ad5e991e04665394277bee51ed81ffd47def2e2d8/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 17790000,
-    "episode": 2020041304,
+    "season": 1,
+    "episode": 7,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F18157073~~2FEP028417790004,imi:0420d9257b7e9a000bbf48e38c952ac60ed3910d",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F18524752~~2FEP021727170025,imi:d5e991e04665394277bee51ed81ffd47def2e2d8",
+      "episodeName": "Aflevering 7",
       "genres": [
-        "Actua",
-        "Goede doelen"
+        "Comedy",
+        "Entertainment"
       ],
-      "productionDate": "2027",
+      "productionDate": "2013",
       "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F14929915~~2FSH028417790000"
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F444ddd29-aaa0-4203-8d4a-8718d5c7f583"
+    }
+  },
+  {
+    "id": "npo3:1798849800000:1f7l3c7",
+    "channel": "npo3",
+    "title": "Een huis vol",
+    "start": 1798849800000,
+    "end": 1798853100000,
+    "description": "De familie Bal vertrekt op huwelijksreis naar Parijs. Bij de familie De Lange is het tijd voor de kapper. En we maken kennis met twee nieuwe grote gezinnen: de families Vianen en Kooiman.",
+    "category": [
+      "Reality"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34822049~~2FEP028173800254%2Cimi%3A1c4a3f368273c22932451215174abda896328588/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 23,
+    "episode": 1,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34822049~~2FEP028173800254,imi:1c4a3f368273c22932451215174abda896328588",
+      "episodeName": "Een nieuw begin",
+      "genres": [
+        "Reality"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F5b484454-2aec-472f-9fc5-9ca930a23ef6"
+    }
+  },
+  {
+    "id": "npo3:1798853100000:1f7l3c7",
+    "channel": "npo3",
+    "title": "Een huis vol",
+    "start": 1798853100000,
+    "end": 1798866000000,
+    "description": "De familie Bal ontdekt Parijs. René Vianen gaat na ouderschapsverlof weer aan het werk. Melissa de Lange gaat met haar moeder en 2 kinderen naar een concert en de familie Kooiman vertrekt op vakantie.",
+    "category": [
+      "Reality"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34822053~~2FEP028173800255%2Cimi%3A6e369dfadb27b3e6b24329b346bff681723e2f43/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 23,
+    "episode": 2,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34822053~~2FEP028173800255,imi:6e369dfadb27b3e6b24329b346bff681723e2f43",
+      "episodeName": "Alle hens aan dek",
+      "genres": [
+        "Reality"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F5b484454-2aec-472f-9fc5-9ca930a23ef6"
     }
   },
   {
@@ -35,86 +91,54 @@
     "title": "De T van Tannaz",
     "start": 1798866000000,
     "end": 1798876800000,
-    "description": "Radioprogramma dat weekendenergie met interactieve rubrieken brengt. Deel je favoriete muziek in 'De Deeltrack', herken vertaalde liedjes in het spel 'Google Translate' en ontdek het verband tussen de vragen in 'Het Geheel'.",
+    "description": "Weekendochtendshow van NPO Radio 2. De beste muziek, opvallende verhalen, actualiteit en natuurlijk volop ruimte voor jou als luisteraar.",
     "category": [
-      "Entertainment",
-      "Spelprogramma"
+      "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F29054701~~2FSH054837140000~~2Fspecial%2Cimi%3A1791846e8f3167d64be93eafac7acec93de8e88b/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34996503~~2FEP067966980001%2Cimi%3A4a5735bd8a4add20932eed2d5274eb51f54556bb/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": null,
-    "episode": null,
+    "season": 1,
+    "episode": 1,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F29054701~~2FSH054837140000~~2Fspecial,imi:1791846e8f3167d64be93eafac7acec93de8e88b",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34996503~~2FEP067966980001,imi:4a5735bd8a4add20932eed2d5274eb51f54556bb",
+      "episodeName": "Aflevering 1",
       "genres": [
-        "Entertainment",
-        "Spelprogramma"
+        "Entertainment"
       ],
-      "productionDate": null,
+      "productionDate": "2027",
       "isSportsTeamEvent": false,
-      "parentSeriesId": null
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34996495~~2FSH067966980000"
     }
   },
   {
     "id": "npo3:1798876800000:bk72gh",
     "channel": "npo3",
-    "title": "RINKELDEKINKEL",
+    "title": "Rinkeldekinkel",
     "start": 1798876800000,
-    "end": 1798887600000,
-    "description": "De weekend-ochtendshow van Jeroen van Inkel. Met items zoals 'kledingadvies' en 'RINKELSCOPEN'.",
-    "category": [
-      "Talkshow"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F23316989~~2FSH045215050000~~2F591811691%2Cimi%3Ab60a0d7688248bc453102a40a44e89220aaa0660/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 15050000,
-    "episode": 591811691,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F23316989~~2FSH045215050000~~2F591811691,imi:b60a0d7688248bc453102a40a44e89220aaa0660",
-      "episodeName": null,
-      "genres": [
-        "Talkshow"
-      ],
-      "productionDate": null,
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F23316989~~2FSH045215050000"
-    }
-  },
-  {
-    "id": "npo3:1798887600000:9hltb6",
-    "channel": "npo3",
-    "title": "Vacant",
-    "start": 1798887600000,
     "end": 1798889400000,
-    "description": "Dagelijkse uitzendingen van deze publieke televisiezender voor Nederlanders en Vlamingen in het buitenland.",
+    "description": null,
     "category": [
-      "Entertainment",
-      "Actua"
+      "Entertainment"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F12940686~~2FSH024408910000~~2F591811692%2Cimi%3A7c7414ddf124bf4a8b8761d20c9aa2b18879c0ae/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34996531~~2FEP067967060001%2Cimi%3A7cf6d75be4f8eaf23bf6120c55156df4a979721f/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 8910000,
-    "episode": 591811692,
+    "season": 1,
+    "episode": 1,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F12940686~~2FSH024408910000~~2F591811692,imi:7c7414ddf124bf4a8b8761d20c9aa2b18879c0ae",
-      "episodeName": null,
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34996531~~2FEP067967060001,imi:7cf6d75be4f8eaf23bf6120c55156df4a979721f",
+      "episodeName": "Aflevering 1",
       "genres": [
-        "Entertainment",
-        "Actua"
+        "Entertainment"
       ],
-      "productionDate": null,
+      "productionDate": "2027",
       "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F12940686~~2FSH024408910000"
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F34996526~~2FSH067967060000"
     }
   },
   {
@@ -152,7 +176,7 @@
     "channel": "npo3",
     "title": "NOS Sport: NK Shorttrack",
     "start": 1798892100000,
-    "end": 1798896900000,
+    "end": 1798895100000,
     "description": "Verslag van het Odido NK Shorttrack in Leeuwarden.",
     "category": [
       "Sport",
@@ -178,11 +202,11 @@
     }
   },
   {
-    "id": "npo3:1798896900000:12eepid",
+    "id": "npo3:1798895100000:12eepid",
     "channel": "npo3",
     "title": "NOS Sport: NK Shorttrack",
-    "start": 1798896900000,
-    "end": 1798901400000,
+    "start": 1798895100000,
+    "end": 1798896900000,
     "description": "Verslag van het Odido NK Shorttrack in Leeuwarden.",
     "category": [
       "Sport",
@@ -208,11 +232,11 @@
     }
   },
   {
-    "id": "npo3:1798901400000:6ls6kh",
+    "id": "npo3:1798896900000:6ls6kh",
     "channel": "npo3",
     "title": "NOS Sport: Schaatsen",
-    "start": 1798901400000,
-    "end": 1798909200000,
+    "start": 1798896900000,
+    "end": 1798902000000,
     "description": "Verslag van het NK Marathonschaatsen voor mannen en vrouwen in Heerenveen.",
     "category": [
       "Sport",
@@ -238,11 +262,41 @@
     }
   },
   {
-    "id": "npo3:1798909200000:1yhl5x1",
+    "id": "npo3:1798902000000:6ls6kh",
+    "channel": "npo3",
+    "title": "NOS Sport: Schaatsen",
+    "start": 1798902000000,
+    "end": 1798908300000,
+    "description": "Verslag van het NK Marathonschaatsen voor mannen en vrouwen in Heerenveen.",
+    "category": [
+      "Sport",
+      "Competitieschaatsen"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34911668~~2FEP053510110096%2Cimi%3A9b4d62bf0b3858fba2980a39f869dbeee89108e7/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 10110000,
+    "episode": 2027010296,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34911668~~2FEP053510110096,imi:9b4d62bf0b3858fba2980a39f869dbeee89108e7",
+      "episodeName": "NK Marathonschaatsen",
+      "genres": [
+        "Sport",
+        "Competitieschaatsen"
+      ],
+      "productionDate": "2027",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F492270~~2FSH053510110000"
+    }
+  },
+  {
+    "id": "npo3:1798908300000:1yhl5x1",
     "channel": "npo3",
     "title": "NOS Sportjaar 2026",
-    "start": 1798909200000,
-    "end": 1798913100000,
+    "start": 1798908300000,
+    "end": 1798911900000,
     "description": "Een terugblik op de mooiste, meest bijzondere en spraakmakende momenten uit het sportjaar 2026. Een jaar vol hoogtepunten, verrassingen, onvergetelijke prestaties en sportief drama.",
     "category": [
       "Sport"
@@ -266,11 +320,41 @@
     }
   },
   {
+    "id": "npo3:1798911900000:kph3yu",
+    "channel": "npo3",
+    "title": "Draadstaal",
+    "start": 1798911900000,
+    "end": 1798913100000,
+    "description": "Satirisch sketchprogramma waarin Jeroen van Koningsbrugge en Dennis van de Ven in de huid kruipen van onbekende Nederlanders. Ze geven een stem aan de Nederlanders die zich een weg banen door allerlei persoonlijke en maatschappelijke crises.",
+    "category": [
+      "Comedy",
+      "Cabaret"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34953186~~2FEP027972900154%2Cimi%3Ad8a599dbbd1307d9b82ba17baefbbc76ce326c7f/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 18,
+    "episode": 1,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34953186~~2FEP027972900154,imi:d8a599dbbd1307d9b82ba17baefbbc76ce326c7f",
+      "episodeName": "Aflevering 1",
+      "genres": [
+        "Comedy",
+        "Cabaret"
+      ],
+      "productionDate": "2027",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F2589821b-65b1-497a-8159-d2e5598da8a9"
+    }
+  },
+  {
     "id": "npo3:1798913100000:47fvz4",
     "channel": "npo3",
     "title": "Blauw",
     "start": 1798913100000,
-    "end": 1798915800000,
+    "end": 1798915860000,
     "description": "Sanne en Jip starten met de opleiding tot politieagent. Tegelijkertijd wordt Suzanne op de proef gesteld tijdens een chaotische Koningsnacht. David laat zijn werk zien op Scheveningen.",
     "category": [
       "Reality",
@@ -296,10 +380,10 @@
     }
   },
   {
-    "id": "npo3:1798915800000:1ttndez",
+    "id": "npo3:1798915860000:1ttndez",
     "channel": "npo3",
     "title": "Socutera",
-    "start": 1798915800000,
+    "start": 1798915860000,
     "end": 1798916400000,
     "description": "Het UAF zet zich in voor de belangen van gevluchte studenten en professionals in Nederland. Samen met onderwijsinstellingen, werkgevers en gemeenten creëren zij kansen op het gebied van studie en werk.",
     "category": [
@@ -414,7 +498,7 @@
     "channel": "npo3",
     "title": "Queen: Live in Budapest",
     "start": 1798927800000,
-    "end": 1798933800000,
+    "end": 1798933500000,
     "description": "Het concert vond plaats op 27 juli 1986 en maakte deel uit van de Magic Tour, de laatste met frontman Freddie Mercury. Alle klassiekers van de band passeren de revue. Drie jaar voor de val van de Berlijnse Muur was dit het eerste westerse rockconcert in een stadion achter het IJzeren Gordijn. De autoriteiten en de Hongaarse filmindustrie vonden het concert zo belangrijk dat zij kosten noch moeite spaarden om het optreden in de beste omstandigheden te filmen en te bewaren voor het nageslacht.",
     "category": [
       "Film",
