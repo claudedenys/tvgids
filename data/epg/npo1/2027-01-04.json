@@ -51,7 +51,7 @@
     "channel": "npo1",
     "title": "Pauw & De Wit",
     "start": 1799020200000,
-    "end": 1799023500000,
+    "end": 1799023200000,
     "description": "Talkshow over de actualiteit.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/p/carrousel/pauw-de-wit-815871362.jpg",
@@ -69,11 +69,36 @@
     }
   },
   {
+    "id": "npo1:1799023200000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1799023200000,
+    "end": 1799023500000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-812434802.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
     "id": "npo1:1799023500000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1799023500000,
-    "end": 1799023800000,
+    "end": 1799038200000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -89,31 +114,6 @@
       "labels": [
         "program",
         "live",
-        "actueel",
-        "rerun"
-      ]
-    }
-  },
-  {
-    "id": "npo1:1799023800000:1qmbii9",
-    "channel": "npo1",
-    "title": "NOS Journaal",
-    "start": 1799023800000,
-    "end": 1799038200000,
-    "description": "Met het laatste nieuws en de weersverwachting.",
-    "category": [
-      "Actueel"
-    ],
-    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-812434802.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": [
-        "program",
         "actueel",
         "rerun"
       ]
@@ -1194,29 +1194,10 @@
     "channel": "npo1",
     "title": "Politieke partijen",
     "start": 1799081820000,
-    "end": 1799081940000,
-    "description": "Zendtijd voor politieke partijen in Nederland.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/p/carrousel/politieke-partijen-813894672.jpg",
-    "icon": null,
-    "source": "tvgids.nl",
-    "season": null,
-    "episode": null,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "labels": []
-    }
-  },
-  {
-    "id": "npo1:1799081940000:12b58co",
-    "channel": "npo1",
-    "title": "Politieke partijen",
-    "start": 1799081940000,
     "end": 1799082000000,
     "description": "Zendtijd voor politieke partijen in Nederland.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/p/carrousel/politieke-partijen-813894672.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/p/carrousel/politieke-partijen-818470922.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -1224,7 +1205,10 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "rerun"
+      ]
     }
   },
   {

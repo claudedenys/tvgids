@@ -93,26 +93,26 @@
     "title": "Premier League Review",
     "start": 1798870800000,
     "end": 1798873920000,
-    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "description": "Een samenvatting van de beste wedstrijden uit de Engelse competitie.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34838987~~2FEP055411400080%2Cimi%3A4a2a7c0f2084c35b4ea0b7d7a35d946bbfeb29af/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34838976~~2FEP055411400079%2Cimi%3A6fdc0c7fdfd2005ea6fa5302e627f0e8d0ba6d32/posterTile",
     "icon": null,
     "source": "telenet.tv",
-    "season": 102027,
-    "episode": 2027010180,
+    "season": 102026,
+    "episode": 2026122979,
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34838987~~2FEP055411400080,imi:4a2a7c0f2084c35b4ea0b7d7a35d946bbfeb29af",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34838976~~2FEP055411400079,imi:6fdc0c7fdfd2005ea6fa5302e627f0e8d0ba6d32",
       "episodeName": null,
       "genres": [
         "Sport",
         "Voetbal"
       ],
-      "productionDate": "2027",
+      "productionDate": "2026",
       "isSportsTeamEvent": false,
       "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F277249~~2FSH055411400000"
     }
@@ -418,11 +418,71 @@
     }
   },
   {
-    "id": "playsports1:1798917900000:1dvjy1m",
+    "id": "playsports1:1798917900000:cvkqdu",
+    "channel": "playsports1",
+    "title": "Play Sports Awards 2026",
+    "start": 1798917900000,
+    "end": 1798919940000,
+    "description": "Vijf Play Sports-duo's herbeleven de strafste, grappigste en meest memorabele momenten van 2026. Samen beslissen ze wie een Play Sports Award verdient.",
+    "category": [
+      "Sport",
+      "Awards"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial%2Cimi%3A71d2676fad98cdc3003dc6ed9cacc67d3fa03807/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial,imi:71d2676fad98cdc3003dc6ed9cacc67d3fa03807",
+      "episodeName": null,
+      "genres": [
+        "Sport",
+        "Awards"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1798919940000:12mk2vp",
+    "channel": "playsports1",
+    "title": "The Big Interview",
+    "start": 1798919940000,
+    "end": 1798921500000,
+    "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
+    "category": [
+      "Sport",
+      "Interview"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004%2Cimi%3Ab77d60f2b19197a8df97ba5efc71c78584579ace/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 63370000,
+    "episode": 2026121004,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004,imi:b77d60f2b19197a8df97ba5efc71c78584579ace",
+      "episodeName": "Senne Lammens",
+      "genres": [
+        "Sport",
+        "Interview"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": false,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F9754235~~2FSH050563370000"
+    }
+  },
+  {
+    "id": "playsports1:1798921500000:1dvjy1m",
     "channel": "playsports1",
     "title": "Meester Tacticus",
-    "start": 1798917900000,
-    "end": 1798918980000,
+    "start": 1798921500000,
+    "end": 1798922640000,
     "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
     "category": [
       "Sport",
@@ -448,47 +508,17 @@
     }
   },
   {
-    "id": "playsports1:1798918980000:12mk2vp",
-    "channel": "playsports1",
-    "title": "The Big Interview",
-    "start": 1798918980000,
-    "end": 1798920540000,
-    "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
-    "category": [
-      "Sport",
-      "Interview"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004%2Cimi%3A4ec96ae8c9b496390eeb1b65b071768d8fcf4c3e/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 63370000,
-    "episode": 2026121004,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F34654522~~2FEP050563370004,imi:4ec96ae8c9b496390eeb1b65b071768d8fcf4c3e",
-      "episodeName": "Senne Lammens",
-      "genres": [
-        "Sport",
-        "Interview"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": false,
-      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F9754235~~2FSH050563370000"
-    }
-  },
-  {
-    "id": "playsports1:1798920540000:1prlzbg",
+    "id": "playsports1:1798922640000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798920540000,
-    "end": 1798921260000,
+    "start": 1798922640000,
+    "end": 1798923360000,
     "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585666~~2FEP033946612613%2Cimi%3A95879c55c13edb600a05e9b4a7c522e4845b140a/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585666~~2FEP033946612613%2Cimi%3A4d99cf1d7f1f5019ddee09f55828aa82113f3a5a/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -496,7 +526,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585666~~2FEP033946612613,imi:95879c55c13edb600a05e9b4a7c522e4845b140a",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585666~~2FEP033946612613,imi:4d99cf1d7f1f5019ddee09f55828aa82113f3a5a",
       "episodeName": "Brighton & Hove Albion - Manchester United",
       "genres": [
         "Sport",
@@ -508,17 +538,17 @@
     }
   },
   {
-    "id": "playsports1:1798921260000:1prlzbg",
+    "id": "playsports1:1798923360000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798921260000,
-    "end": 1798927740000,
+    "start": 1798923360000,
+    "end": 1798929840000,
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585519~~2FEP033946612595%2Cimi%3Ab98eb5800e44d7cd08e10a1e738d2eaedb5aeeed/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585519~~2FEP033946612595%2Cimi%3Ae62ca85a944b812afb138c158a062cfb795f112e/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -526,7 +556,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585519~~2FEP033946612595,imi:b98eb5800e44d7cd08e10a1e738d2eaedb5aeeed",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585519~~2FEP033946612595,imi:e62ca85a944b812afb138c158a062cfb795f112e",
       "episodeName": "Coventry City - Chelsea",
       "genres": [
         "Sport",
@@ -538,17 +568,17 @@
     }
   },
   {
-    "id": "playsports1:1798927740000:1prlzbg",
+    "id": "playsports1:1798929840000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798927740000,
-    "end": 1798934040000,
+    "start": 1798929840000,
+    "end": 1798936080000,
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590%2Cimi%3Ad5d70cbc4b3d53d4f5a4da448afee41113b33e05/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590%2Cimi%3A001ce69552b831f6327434ac4700210a54fd0640/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -556,7 +586,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590,imi:d5d70cbc4b3d53d4f5a4da448afee41113b33e05",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590,imi:001ce69552b831f6327434ac4700210a54fd0640",
       "episodeName": "Crystal Palace - Arsenal",
       "genres": [
         "Sport",

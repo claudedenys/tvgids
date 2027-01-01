@@ -268,11 +268,41 @@
     }
   },
   {
-    "id": "playsports3:1798903500000:3tkxx5",
+    "id": "playsports3:1798903500000:cvkqdu",
+    "channel": "playsports3",
+    "title": "Play Sports Awards 2026",
+    "start": 1798903500000,
+    "end": 1798905600000,
+    "description": "Vijf Play Sports-duo's herbeleven de strafste, grappigste en meest memorabele momenten van 2026. Samen beslissen ze wie een Play Sports Award verdient.",
+    "category": [
+      "Sport",
+      "Awards"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial%2Cimi%3A7980f17beeaaeaf9bd1be0ee9616202ab2a3b2e4/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial,imi:7980f17beeaaeaf9bd1be0ee9616202ab2a3b2e4",
+      "episodeName": null,
+      "genres": [
+        "Sport",
+        "Awards"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports3:1798905600000:3tkxx5",
     "channel": "playsports3",
     "title": "MIDMID",
-    "start": 1798903500000,
-    "end": 1798909800000,
+    "start": 1798905600000,
+    "end": 1798911840000,
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "category": [
       "Voetbal",
@@ -298,11 +328,11 @@
     }
   },
   {
-    "id": "playsports3:1798909800000:1prlzbg",
+    "id": "playsports3:1798911840000:1prlzbg",
     "channel": "playsports3",
     "title": "Premier League",
-    "start": 1798909800000,
-    "end": 1798910460000,
+    "start": 1798911840000,
+    "end": 1798912500000,
     "description": "Vanuit het Hill Dickinson Stadium in Liverpool, Engeland.",
     "category": [
       "Sport",
@@ -328,11 +358,11 @@
     }
   },
   {
-    "id": "playsports3:1798910460000:16v40h",
+    "id": "playsports3:1798912500000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1798910460000,
-    "end": 1798917000000,
+    "start": 1798912500000,
+    "end": 1798918980000,
     "description": "Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
       "Sport",
@@ -358,11 +388,11 @@
     }
   },
   {
-    "id": "playsports3:1798917000000:16v40h",
+    "id": "playsports3:1798918980000:16v40h",
     "channel": "playsports3",
     "title": "UEFA Conference League",
-    "start": 1798917000000,
-    "end": 1798923480000,
+    "start": 1798918980000,
+    "end": 1798925460000,
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "category": [
       "Sport",
@@ -388,11 +418,11 @@
     }
   },
   {
-    "id": "playsports3:1798923480000:1va4v2m",
+    "id": "playsports3:1798925460000:1va4v2m",
     "channel": "playsports3",
     "title": "Eredivisie",
-    "start": 1798923480000,
-    "end": 1798929900000,
+    "start": 1798925460000,
+    "end": 1798931880000,
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "category": [
       "Sport",
@@ -408,36 +438,6 @@
     "meta": {
       "eventId": "crid:~~2F~~2Fgn.tv~~2F33561427~~2FEP035850992093,imi:5617ff299fedba22982a8b2b6c9ca87436e32363",
       "episodeName": "Go Ahead Eagles - Ajax",
-      "genres": [
-        "Sport",
-        "Voetbal"
-      ],
-      "productionDate": "2026",
-      "isSportsTeamEvent": true,
-      "parentSeriesId": "crid:~~2F~~2Ftelenet.be~~2F0770c295-8f16-4a1c-8111-205c40cb9f73"
-    }
-  },
-  {
-    "id": "playsports3:1798929900000:1va4v2m",
-    "channel": "playsports3",
-    "title": "Eredivisie",
-    "start": 1798929900000,
-    "end": 1798936200000,
-    "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
-    "category": [
-      "Sport",
-      "Voetbal"
-    ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33561476~~2FEP035850992095%2Cimi%3Ae2eca94f1e46a53ba21dc225bc940eaee9cd1277/posterTile",
-    "icon": null,
-    "source": "telenet.tv",
-    "season": 50990000,
-    "episode": 2026122095,
-    "actors": [],
-    "live": false,
-    "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33561476~~2FEP035850992095,imi:e2eca94f1e46a53ba21dc225bc940eaee9cd1277",
-      "episodeName": "PSV - PEC Zwolle",
       "genres": [
         "Sport",
         "Voetbal"

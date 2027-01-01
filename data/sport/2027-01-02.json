@@ -33,7 +33,7 @@
     "start": 1798870800000,
     "end": 1798873920000,
     "status": "aankomend",
-    "description": "Deskundigen bespreken de prestaties van professionele voetbalclubs en spelers, wedstrijdstatistieken en de mooiste doelpunten in de Premier League, een Engels topvoetbaltoernooi.",
+    "description": "Een samenvatting van de beste wedstrijden uit de Engelse competitie.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -161,17 +161,17 @@
     ]
   },
   {
-    "id": "sport:playsports1:1798917900000:1dvjy1m",
+    "id": "sport:playsports1:1798917900000:cvkqdu",
     "externalId": null,
-    "title": "De offensieve puzzel van Man. United",
+    "title": "Play Sports Awards 2026",
     "home": null,
     "away": null,
     "competition": null,
-    "sport": "Voetbal",
+    "sport": null,
     "start": 1798917900000,
-    "end": 1798918980000,
+    "end": 1798919940000,
     "status": "aankomend",
-    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
+    "description": "Vijf Play Sports-duo's herbeleven de strafste, grappigste en meest memorabele momenten van 2026. Samen beslissen ze wie een Play Sports Award verdient.",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -184,17 +184,40 @@
     ]
   },
   {
-    "id": "sport:playsports1:1798918980000:12mk2vp",
+    "id": "sport:playsports1:1798919940000:12mk2vp",
     "externalId": null,
     "title": "Senne Lammens",
     "home": null,
     "away": null,
     "competition": null,
     "sport": null,
-    "start": 1798918980000,
-    "end": 1798920540000,
+    "start": 1798919940000,
+    "end": 1798921500000,
     "status": "aankomend",
     "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 1"
+    ],
+    "channels": [
+      "Play Sports 1"
+    ],
+    "channelIds": [
+      "playsports1"
+    ]
+  },
+  {
+    "id": "sport:playsports1:1798921500000:1dvjy1m",
+    "externalId": null,
+    "title": "De offensieve puzzel van Man. United",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": "Voetbal",
+    "start": 1798921500000,
+    "end": 1798922640000,
+    "status": "aankomend",
+    "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
     "source": "epg",
     "platforms": [
       "Play Sports 1"
@@ -379,6 +402,29 @@
     "end": 1798903500000,
     "status": "aankomend",
     "description": "Verslag van de races gereden in het Superprestige veldrijden.",
+    "source": "epg",
+    "platforms": [
+      "Play Sports 3"
+    ],
+    "channels": [
+      "Play Sports 3"
+    ],
+    "channelIds": [
+      "playsports3"
+    ]
+  },
+  {
+    "id": "sport:playsports3:1798903500000:cvkqdu",
+    "externalId": null,
+    "title": "Play Sports Awards 2026",
+    "home": null,
+    "away": null,
+    "competition": null,
+    "sport": null,
+    "start": 1798903500000,
+    "end": 1798905600000,
+    "status": "aankomend",
+    "description": "Vijf Play Sports-duo's herbeleven de strafste, grappigste en meest memorabele momenten van 2026. Samen beslissen ze wie een Play Sports Award verdient.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"
@@ -1334,15 +1380,15 @@
     ]
   },
   {
-    "id": "sport:match:1798920540000:brighton & hove albion - manchester united",
+    "id": "sport:match:1798922640000:brighton & hove albion - manchester united",
     "externalId": null,
     "title": "Brighton & Hove Albion - Manchester United",
     "home": "Brighton & Hove Albion",
     "away": "Manchester United",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798920540000,
-    "end": 1798921260000,
+    "start": 1798922640000,
+    "end": 1798923360000,
     "status": "aankomend",
     "description": "Vanuit het American Express Community Stadium in Brighton and Hove, East Sussex, Engeland.",
     "source": "epg",
@@ -1357,15 +1403,15 @@
     ]
   },
   {
-    "id": "sport:match:1798921260000:coventry city - chelsea",
+    "id": "sport:match:1798923360000:coventry city - chelsea",
     "externalId": null,
     "title": "Coventry City - Chelsea",
     "home": "Coventry City",
     "away": "Chelsea",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798921260000,
-    "end": 1798927740000,
+    "start": 1798923360000,
+    "end": 1798929840000,
     "status": "aankomend",
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "source": "epg",
@@ -1380,15 +1426,15 @@
     ]
   },
   {
-    "id": "sport:match:1798927740000:crystal palace - arsenal",
+    "id": "sport:match:1798929840000:crystal palace - arsenal",
     "externalId": null,
     "title": "Crystal Palace - Arsenal",
     "home": "Crystal Palace",
     "away": "Arsenal",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798927740000,
-    "end": 1798934040000,
+    "start": 1798929840000,
+    "end": 1798936080000,
     "status": "aankomend",
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "source": "epg",
@@ -1541,15 +1587,15 @@
     ]
   },
   {
-    "id": "sport:match:1798903500000:2026-special",
+    "id": "sport:match:1798905600000:2026-special",
     "externalId": null,
     "title": "2026-Special",
     "home": "2026",
     "away": "Special",
     "competition": null,
     "sport": "Voetbal",
-    "start": 1798903500000,
-    "end": 1798909800000,
+    "start": 1798905600000,
+    "end": 1798911840000,
     "status": "aankomend",
     "description": "Wekelijkse podcast waarin Evert Winkelmans en Joris Brys een vooraanstaand figuur uit de Belgische voetbalwereld ontvangen. Deze week: 2026-Special.",
     "source": "epg",
@@ -1564,15 +1610,15 @@
     ]
   },
   {
-    "id": "sport:match:1798909800000:everton - manchester city",
+    "id": "sport:match:1798911840000:everton - manchester city",
     "externalId": null,
     "title": "Everton - Manchester City",
     "home": "Everton",
     "away": "Manchester City",
     "competition": "Premier League",
     "sport": "Voetbal",
-    "start": 1798909800000,
-    "end": 1798910460000,
+    "start": 1798911840000,
+    "end": 1798912500000,
     "status": "aankomend",
     "description": "Vanuit het Hill Dickinson Stadium in Liverpool, Engeland.",
     "source": "epg",
@@ -1587,15 +1633,15 @@
     ]
   },
   {
-    "id": "sport:match:1798910460000:atalanta - mjallby aif",
+    "id": "sport:match:1798912500000:atalanta - mjallby aif",
     "externalId": null,
     "title": "Atalanta - Mjällby AIF",
     "home": "Atalanta",
     "away": "Mjällby AIF",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798910460000,
-    "end": 1798917000000,
+    "start": 1798912500000,
+    "end": 1798918980000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Atalanta - Mjällby AIF, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1610,15 +1656,15 @@
     ]
   },
   {
-    "id": "sport:match:1798917000000:panathinaikos - brighton & hove albion",
+    "id": "sport:match:1798918980000:panathinaikos - brighton & hove albion",
     "externalId": null,
     "title": "Panathinaikos - Brighton & Hove Albion",
     "home": "Panathinaikos",
     "away": "Brighton & Hove Albion",
     "competition": "UEFA Conference League",
     "sport": "Voetbal",
-    "start": 1798917000000,
-    "end": 1798923480000,
+    "start": 1798918980000,
+    "end": 1798925460000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Panathinaikos - Brighton & Hove Albion, gespeeld in de competitiefase van de UEFA Conference League.",
     "source": "epg",
@@ -1633,40 +1679,17 @@
     ]
   },
   {
-    "id": "sport:match:1798923480000:go ahead eagles - ajax",
+    "id": "sport:match:1798925460000:go ahead eagles - ajax",
     "externalId": null,
     "title": "Go Ahead Eagles - Ajax",
     "home": "Go Ahead Eagles",
     "away": "Ajax",
     "competition": "Eredivisie",
     "sport": "Voetbal",
-    "start": 1798923480000,
-    "end": 1798929900000,
+    "start": 1798925460000,
+    "end": 1798931880000,
     "status": "aankomend",
     "description": "Verslag van de wedstrijd Go Ahead Eagles - Ajax uit de 17e speelronde van de VriendenLoterij Eredivisie.",
-    "source": "epg",
-    "platforms": [
-      "Play Sports 3"
-    ],
-    "channels": [
-      "Play Sports 3"
-    ],
-    "channelIds": [
-      "playsports3"
-    ]
-  },
-  {
-    "id": "sport:match:1798929900000:psv - pec zwolle",
-    "externalId": null,
-    "title": "PSV - PEC Zwolle",
-    "home": "PSV",
-    "away": "PEC Zwolle",
-    "competition": "Eredivisie",
-    "sport": "Voetbal",
-    "start": 1798929900000,
-    "end": 1798936200000,
-    "status": "aankomend",
-    "description": "Verslag van de wedstrijd PSV - PEC Zwolle uit de 17e speelronde van de VriendenLoterij Eredivisie.",
     "source": "epg",
     "platforms": [
       "Play Sports 3"

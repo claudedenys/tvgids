@@ -1,16 +1,46 @@
 [
   {
-    "id": "playsports1:1798934040000:1prlzbg",
+    "id": "playsports1:1798929840000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1798934040000,
-    "end": 1798940220000,
+    "start": 1798929840000,
+    "end": 1798936080000,
+    "description": "Vanuit Selhurst Park in Londen, Engeland.",
+    "category": [
+      "Sport",
+      "Voetbal"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590%2Cimi%3A001ce69552b831f6327434ac4700210a54fd0640/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": 46610000,
+    "episode": 2026122790,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585498~~2FEP033946612590,imi:001ce69552b831f6327434ac4700210a54fd0640",
+      "episodeName": "Crystal Palace - Arsenal",
+      "genres": [
+        "Sport",
+        "Voetbal"
+      ],
+      "productionDate": "2026",
+      "isSportsTeamEvent": true,
+      "parentSeriesId": "crid:~~2F~~2Fgn.tv~~2F3605402~~2FSH033946610000"
+    }
+  },
+  {
+    "id": "playsports1:1798936080000:1prlzbg",
+    "channel": "playsports1",
+    "title": "Premier League",
+    "start": 1798936080000,
+    "end": 1798942260000,
     "description": "Vanuit Old Trafford in Manchester, Engeland.",
     "category": [
       "Sport",
       "Voetbal"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585495~~2FEP033946612589%2Cimi%3A4668bafb5c1648ca9b654c910e7b1a4903be0356/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F33585495~~2FEP033946612589%2Cimi%3Ade0de64d6310c89d47e29240e8bb32fcbe4f709b/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": 46610000,
@@ -18,7 +48,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585495~~2FEP033946612589,imi:4668bafb5c1648ca9b654c910e7b1a4903be0356",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F33585495~~2FEP033946612589,imi:de0de64d6310c89d47e29240e8bb32fcbe4f709b",
       "episodeName": "Manchester United - Nottingham Forest",
       "genres": [
         "Sport",
@@ -30,16 +60,16 @@
     }
   },
   {
-    "id": "playsports1:1798940220000:xykime",
+    "id": "playsports1:1798942260000:xykime",
     "channel": "playsports1",
     "title": "Play Sports",
-    "start": 1798940220000,
+    "start": 1798942260000,
     "end": 1798956900000,
     "description": "Ontdek het aanbod van Play Sports en beleef de strafste sportmomenten.",
     "category": [
       "Sport"
     ],
-    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3A77a3b7ce1b749756afb35861489609c2bb351980/posterTile",
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial%2Cimi%3Ab6657e0e7996c2641f9e0893b80aca8c10341567/posterTile",
     "icon": null,
     "source": "telenet.tv",
     "season": null,
@@ -47,7 +77,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:77a3b7ce1b749756afb35861489609c2bb351980",
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F30742527~~2FSH059347680000~~2Fspecial,imi:b6657e0e7996c2641f9e0893b80aca8c10341567",
       "episodeName": null,
       "genres": [
         "Sport"
@@ -332,7 +362,7 @@
     "channel": "playsports1",
     "title": "The Premier Show",
     "start": 1799000700000,
-    "end": 1799001900000,
+    "end": 1799001960000,
     "description": "In The Premier Show zetten Ruben Van Gucht en Caro Houbreghts elke zondag de mooiste affiche van de Premier League in de spotlights. Met hun gasten fileren ze de topper van het weekend en bespreken ze wat er leeft in de beste competitie ter wereld.",
     "category": [
       "Sport",
@@ -358,11 +388,41 @@
     }
   },
   {
-    "id": "playsports1:1799001900000:12mk2vp",
+    "id": "playsports1:1799001960000:cvkqdu",
+    "channel": "playsports1",
+    "title": "Play Sports Awards 2026",
+    "start": 1799001960000,
+    "end": 1799003940000,
+    "description": "Vijf Play Sports-duo's herbeleven de strafste, grappigste en meest memorabele momenten van 2026. Samen beslissen ze wie een Play Sports Award verdient.",
+    "category": [
+      "Sport",
+      "Awards"
+    ],
+    "image": "https://staticqbr-prod-be.gnp.cloud.telenet.tv/image-service/intent/crid%3A~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial%2Cimi%3Ad459e15d39c313055d376f08043706ea0f28a95a/posterTile",
+    "icon": null,
+    "source": "telenet.tv",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "eventId": "crid:~~2F~~2Fgn.tv~~2F35015131~~2FSH067998600000~~2Fspecial,imi:d459e15d39c313055d376f08043706ea0f28a95a",
+      "episodeName": null,
+      "genres": [
+        "Sport",
+        "Awards"
+      ],
+      "productionDate": null,
+      "isSportsTeamEvent": false,
+      "parentSeriesId": null
+    }
+  },
+  {
+    "id": "playsports1:1799003940000:12mk2vp",
     "channel": "playsports1",
     "title": "The Big Interview",
-    "start": 1799001900000,
-    "end": 1799003460000,
+    "start": 1799003940000,
+    "end": 1799005500000,
     "description": "Manchester United-doelmannen Edwin van der Sar en Senne Lammens vergelijken hun uiteenlopende wegen naar Old Trafford en bespreken de unieke druk die gepaard gaat met het dragen van het beroemde shirt met rugnummer één.",
     "category": [
       "Sport",
@@ -388,11 +448,11 @@
     }
   },
   {
-    "id": "playsports1:1799003460000:1dvjy1m",
+    "id": "playsports1:1799005500000:1dvjy1m",
     "channel": "playsports1",
     "title": "Meester Tacticus",
-    "start": 1799003460000,
-    "end": 1799004540000,
+    "start": 1799005500000,
+    "end": 1799006580000,
     "description": "Man. United gaf de voorbije jaren miljoenen uit aan versterkingen, maar het offensieve plaatje op Old Trafford lijkt nog altijd niet te kloppen. Welke tactische oplossingen zijn er en waarom brengen die voorlopig weinig soelaas onder Pochettino?",
     "category": [
       "Sport",
@@ -418,11 +478,11 @@
     }
   },
   {
-    "id": "playsports1:1799004540000:1prlzbg",
+    "id": "playsports1:1799006580000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1799004540000,
-    "end": 1799005260000,
+    "start": 1799006580000,
+    "end": 1799007300000,
     "description": "Vanuit het Emirates Stadium in Londen, Engeland.",
     "category": [
       "Sport",
@@ -448,11 +508,11 @@
     }
   },
   {
-    "id": "playsports1:1799005260000:1prlzbg",
+    "id": "playsports1:1799007300000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1799005260000,
-    "end": 1799011800000,
+    "start": 1799007300000,
+    "end": 1799013840000,
     "description": "Vanuit de Coventry Building Society Arena in Coventry, Engeland.",
     "category": [
       "Sport",
@@ -478,11 +538,11 @@
     }
   },
   {
-    "id": "playsports1:1799011800000:1prlzbg",
+    "id": "playsports1:1799013840000:1prlzbg",
     "channel": "playsports1",
     "title": "Premier League",
-    "start": 1799011800000,
-    "end": 1799017980000,
+    "start": 1799013840000,
+    "end": 1799020080000,
     "description": "Vanuit Selhurst Park in Londen, Engeland.",
     "category": [
       "Sport",
