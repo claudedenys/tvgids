@@ -98,11 +98,11 @@
     }
   },
   {
-    "id": "npo1:1798873800000:1c293u9",
+    "id": "npo1:1798869600000:1c293u9",
     "channel": "npo1",
     "title": "Nederland in beweging",
-    "start": 1798873800000,
-    "end": 1798875000000,
+    "start": 1798869600000,
+    "end": 1798870800000,
     "description": "Beweeg mee met 'Nederland in beweging'.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nederland-in-beweging-810637372.jpg",
@@ -120,11 +120,30 @@
     }
   },
   {
-    "id": "npo1:1798875000000:q2xm3k",
+    "id": "npo1:1798870800000:1bmphks",
+    "channel": "npo1",
+    "title": "Sterren NL top 25",
+    "start": 1798870800000,
+    "end": 1798872900000,
+    "description": "Overzicht van de populairste Nederlandstalige hits.",
+    "category": [],
+    "image": "https://tvgidsassets.nl/v398/upload/s/carrousel/sterren-nl-top-25-818015592.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": []
+    }
+  },
+  {
+    "id": "npo1:1798872900000:q2xm3k",
     "channel": "npo1",
     "title": "Close up",
-    "start": 1798875000000,
-    "end": 1798878600000,
+    "start": 1798872900000,
+    "end": 1798876800000,
     "description": "Nicolas van Poucke veroverde als dertienjarig wonderkind het Concertgebouw en speelt al van jongs af aan concerten...",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/c/carrousel/close-up-811342312.jpg",
@@ -142,14 +161,16 @@
     }
   },
   {
-    "id": "npo1:1798878600000:1cw8yh7",
+    "id": "npo1:1798876800000:1qmbii9",
     "channel": "npo1",
-    "title": "Bert & breakfast",
-    "start": 1798878600000,
-    "end": 1798881900000,
-    "description": "Bert Visscher loopt stage bij een B&B op een Groningse boerderij en theatercollega Martin van Waardenberg komt langs.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/b/carrousel/bert-breakfast-810273212.jpg",
+    "title": "NOS Journaal",
+    "start": 1798876800000,
+    "end": 1798877400000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -159,20 +180,21 @@
     "meta": {
       "labels": [
         "program",
-        "rerun",
-        "audiodescription"
+        "actueel"
       ]
     }
   },
   {
-    "id": "npo1:1798881900000:16qakvm",
+    "id": "npo1:1798877400000:1qmbii9",
     "channel": "npo1",
-    "title": "Als ik het zing",
-    "start": 1798881900000,
-    "end": 1798885200000,
-    "description": "Artiesten vertolken de nummers die hun leven hebben gevormd: hun persoonlijke lijfliederen.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/a/carrousel/als-ik-het-zing-811342432.jpg",
+    "title": "NOS Journaal",
+    "start": 1798877400000,
+    "end": 1798878000000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -182,19 +204,22 @@
     "meta": {
       "labels": [
         "program",
+        "actueel",
         "rerun"
       ]
     }
   },
   {
-    "id": "npo1:1798885200000:19x9q02",
+    "id": "npo1:1798878000000:1qmbii9",
     "channel": "npo1",
-    "title": "Narrow escapes",
-    "start": 1798885200000,
-    "end": 1798888800000,
-    "description": "Voor Debs en Mick breekt op het Shropshire Union Canal een bijzondere dag aan.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/narrow-escapes-811342462.jpg",
+    "title": "NOS Journaal",
+    "start": 1798878000000,
+    "end": 1798878600000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -202,18 +227,24 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
     }
   },
   {
-    "id": "npo1:1798888800000:1bmphks",
+    "id": "npo1:1798878600000:1qmbii9",
     "channel": "npo1",
-    "title": "Sterren NL top 25",
-    "start": 1798888800000,
-    "end": 1798891200000,
-    "description": "Overzicht van de populairste Nederlandstalige hits.",
-    "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/s/carrousel/sterren-nl-top-25-818015592.jpg",
+    "title": "NOS Journaal",
+    "start": 1798878600000,
+    "end": 1798879200000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -221,7 +252,358 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": []
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798879200000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798879200000,
+    "end": 1798879800000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798879800000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798879800000,
+    "end": 1798880400000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798880400000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798880400000,
+    "end": 1798881300000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798881300000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798881300000,
+    "end": 1798881900000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798881900000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798881900000,
+    "end": 1798882500000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798882500000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798882500000,
+    "end": 1798884000000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798884000000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798884000000,
+    "end": 1798884600000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798884600000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798884600000,
+    "end": 1798885200000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798885200000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798885200000,
+    "end": 1798885800000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798885800000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798885800000,
+    "end": 1798886400000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798886400000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798886400000,
+    "end": 1798887000000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798887000000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798887000000,
+    "end": 1798887600000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818831102.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798887600000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798887600000,
+    "end": 1798889400000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": null,
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel"
+      ]
+    }
+  },
+  {
+    "id": "npo1:1798889400000:1qmbii9",
+    "channel": "npo1",
+    "title": "NOS Journaal",
+    "start": 1798889400000,
+    "end": 1798891200000,
+    "description": "Met het laatste nieuws en de weersverwachting.",
+    "category": [
+      "Actueel"
+    ],
+    "image": "https://tvgidsassets.nl/v398/upload/n/carrousel/nos-journaal-818860082.jpg",
+    "icon": null,
+    "source": "tvgids.nl",
+    "season": null,
+    "episode": null,
+    "actors": [],
+    "live": false,
+    "meta": {
+      "labels": [
+        "program",
+        "actueel",
+        "rerun"
+      ]
     }
   },
   {
@@ -275,7 +657,7 @@
     "channel": "npo1",
     "title": "Martin Clunes: Islands of the Pacific",
     "start": 1798894800000,
-    "end": 1798898100000,
+    "end": 1798897800000,
     "description": "Martin Clunes is in Papoea-Nieuw-Guinea en woont tussen de zelfvoorzienende boeren van de Trobriand-eilanden.",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/m/carrousel/martin-clunes-islands-of-the-pacific-811342592.jpg",
@@ -293,10 +675,10 @@
     }
   },
   {
-    "id": "npo1:1798898100000:pip8e7",
+    "id": "npo1:1798897800000:pip8e7",
     "channel": "npo1",
     "title": "Op weg naar Santiago",
-    "start": 1798898100000,
+    "start": 1798897800000,
     "end": 1798900800000,
     "description": "Acht bekende pelgrims staan in de Spaanse havenstad Ferrol klaar voor hun eerste stappen op de Camino Inglés, met als...",
     "category": [],
@@ -342,7 +724,7 @@
     "channel": "npo1",
     "title": "NOS Journaal",
     "start": 1798905600000,
-    "end": 1798905900000,
+    "end": 1798906200000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -362,10 +744,10 @@
     }
   },
   {
-    "id": "npo1:1798905900000:soaqlx",
+    "id": "npo1:1798906200000:soaqlx",
     "channel": "npo1",
     "title": "Missie MAX",
-    "start": 1798905900000,
+    "start": 1798906200000,
     "end": 1798909020000,
     "description": "Jan Slagter reist samen met generaal Onno Eichelsheim, Commandant der Strijdkrachten, naar Litouwen.",
     "category": [],
@@ -544,7 +926,7 @@
     "channel": "npo1",
     "title": "MolTalk",
     "start": 1798922700000,
-    "end": 1798924800000,
+    "end": 1798925400000,
     "description": "In de live-nabeschouwing van Wie is de Mol?",
     "category": [],
     "image": "https://tvgidsassets.nl/v398/upload/m/carrousel/moltalk-811341892.jpg",
@@ -559,14 +941,14 @@
     }
   },
   {
-    "id": "npo1:1798924800000:q48uiu",
+    "id": "npo1:1798925400000:1f3cpph",
     "channel": "npo1",
-    "title": "Even tot hier - Compilatie",
-    "start": 1798924800000,
-    "end": 1798928100000,
-    "description": "Compilatie van 'Even tot hier', met Jeroen Woe en Niels van der Laan.",
+    "title": "Pauw & De Wit",
+    "start": 1798925400000,
+    "end": 1798928700000,
+    "description": "Talkshow over de actualiteit.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/e/carrousel/even-tot-hier-compilatie-811341942.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/p/carrousel/pauw-de-wit-818860242.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -578,11 +960,11 @@
     }
   },
   {
-    "id": "npo1:1798928100000:1qmbii9",
+    "id": "npo1:1798928700000:1qmbii9",
     "channel": "npo1",
     "title": "NOS Journaal",
-    "start": 1798928100000,
-    "end": 1798928700000,
+    "start": 1798928700000,
+    "end": 1798929600000,
     "description": "Met het laatste nieuws en de weersverwachting.",
     "category": [
       "Actueel"
@@ -602,14 +984,14 @@
     }
   },
   {
-    "id": "npo1:1798928700000:izi5ax",
+    "id": "npo1:1798929600000:q48uiu",
     "channel": "npo1",
-    "title": "Flikken Maastricht",
-    "start": 1798928700000,
-    "end": 1798932300000,
-    "description": "Eva en Lars onderzoeken de bedreiging van een wethouder en stuiten op een online platform waarop geweld te koop is.",
+    "title": "Even tot hier - Compilatie",
+    "start": 1798929600000,
+    "end": 1798932900000,
+    "description": "Compilatie van 'Even tot hier', met Jeroen Woe en Niels van der Laan.",
     "category": [],
-    "image": "https://tvgidsassets.nl/v398/upload/f/carrousel/flikken-maastricht-816800052.jpg",
+    "image": "https://tvgidsassets.nl/v398/upload/e/carrousel/even-tot-hier-compilatie-811341942.jpg",
     "icon": null,
     "source": "tvgids.nl",
     "season": null,
@@ -617,11 +999,7 @@
     "actors": [],
     "live": false,
     "meta": {
-      "labels": [
-        "program",
-        "rerun",
-        "audiodescription"
-      ]
+      "labels": []
     }
   }
 ]
